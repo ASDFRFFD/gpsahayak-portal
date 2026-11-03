@@ -204,6 +204,7 @@
         </div>
       </a>
       <div class="header-utils" style="display: flex; gap: 18px; align-items: center;">
+        <button type="button" onclick="openAppDownloadModal(true)" title="GP Sahayak Mobile App डाउनलोड करें" style="border:1px solid rgba(16,185,129,0.4); background:linear-gradient(135deg, #0f766e, #14b8a6); color:#ffffff; cursor:pointer; font-weight:700; padding: 6px 14px; border-radius: 6px; font-size:12px; font-family:'Outfit','Poppins',sans-serif; display:flex; align-items:center; gap:6px; box-shadow: 0 2px 8px rgba(15,118,110,0.25); transition: all 0.2s;"><span style="font-size:14px;">📲</span> <span>डाउनलोड ऐप</span></button>
         <div id="google_translate_element"></div>
         <div class="theme-switch" onclick="document.body.classList.toggle('dark-theme')" style="cursor:pointer; display:flex; align-items:center;">
           <button title="Toggle Dark/Light Mode" style="border:1px solid var(--border); background:var(--white); cursor:pointer; color:var(--text-main); font-weight:700; padding: 6px 12px; border-radius: 6px; font-size:12px; font-family:'Poppins',sans-serif; display:flex; align-items:center; gap:6px; box-shadow: var(--shadow-sm); transition: var(--transition);">🌓 Night Mode</button>
@@ -810,31 +811,8 @@
           }
         </style>
         <div id="home-ticker-inner" style="animation: scrollUp 15s linear infinite; padding-top:12px;">
-          <div style="display:flex; align-items:center; gap:10px; padding:14px 0; border-bottom:1px solid rgba(15,118,110,0.1);">
-            <div style="width:6px; height:6px; background:#14b8a6; border-radius:50%; flex-shrink:0;"></        <!-- Form 2 -->
-        <div style="background: #ffffff; border: 1px solid rgba(0,0,0,0.06); border-radius: 16px; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; transition: all 0.3s ease; box-shadow: 0 2px 10px rgba(0,0,0,0.02);" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.06)'; this.style.borderColor='rgba(37,99,235,0.3)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.02)'; this.style.borderColor='rgba(0,0,0,0.06)';">
-          <div style="display:flex; align-items:center; gap:14px;">
-            <div style="width:40px; height:40px; background:#fef2f2; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#ef4444; font-size:14px; font-weight:800; font-family:'Outfit',sans-serif; letter-spacing:0.5px;">PDF</div>
-            <div>
-              <div style="font-size:15px; font-weight:800; color:#1e293b; font-family:'Outfit',sans-serif;">स्वघोषित प्रमाण पत्र</div>
-              <div style="font-size:12px; color:#64748b; font-weight:600; margin-top:2px;">PDF Document</div>
-            </div>
-          </div>
-          <button style="background: #2563eb; color: #fff; border:none; padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer; transition: background 0.2s; box-shadow: 0 2px 8px rgba(37,99,235,0.3);" onmouseover="this.style.background='#1d4ed8'" onmouseout="this.style.background='#2563eb'" onclick="window.location.href='download.html?file=https://drive.google.com/uc?export%3Ddownload%26id%3D1jPhBkQW-4rg1lJL7kU2DeUuWvqEwIqfY&title=स्वघोषित+प्रमाण+पत्र&type=pdf'">Download</button>
+          <div style="padding:16px 0; color:#9ca3af; font-size:13px; text-align:center;">नवीनतम शासनादेश लोड हो रहे हैं...</div>
         </div>
-
-        <!-- Form 3 -->
-        <div style="background: #ffffff; border: 1px solid rgba(0,0,0,0.06); border-radius: 16px; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; transition: all 0.3s ease; box-shadow: 0 2px 10px rgba(0,0,0,0.02);" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.06)'; this.style.borderColor='rgba(37,99,235,0.3)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 10px rgba(0,0,0,0.02)'; this.style.borderColor='rgba(0,0,0,0.06)';">
-          <div style="display:flex; align-items:center; gap:14px;">
-            <div style="width:40px; height:40px; background:#fef2f2; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#ef4444; font-size:14px; font-weight:800; font-family:'Outfit',sans-serif; letter-spacing:0.5px;">PDF</div>
-            <div>
-              <div style="font-size:15px; font-weight:800; color:#1e293b; font-family:'Outfit',sans-serif;">पंचायत सहायक अनुबंध</div>
-              <div style="font-size:12px; color:#64748b; font-weight:600; margin-top:2px;">PDF Document</div>
-            </div>
-          </div>
-          <button style="background: #f1f5f9; color: #334155; border:1px solid #cbd5e1; padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#e2e8f0'" onmouseout="this.style.background='#f1f5f9'" onclick="window.location.href='download.html?file=https://drive.google.com/uc?export%3Ddownload%26id%3D1Ljt6LW4b-sL9eGVBsHEScyN0obtTfC6H&title=पंचायत+सहायक+अनुबंध&type=pdf'">Download</button>
-        </div>
-
       </div>
     </section>
 
@@ -1497,7 +1475,7 @@
        - "none"          -> छुपाएँ (कोई त्यौहार नहीं)
        ========================================================================== -->
   <script>
-    const ACTIVE_FESTIVAL = "15_august"; // <-- त्यौहार का नाम यहाँ बदलें!
+    const ACTIVE_FESTIVAL = "none"; // <-- त्यौहार का नाम यहाँ बदलें!
 
     const FESTIVAL_PRESETS = {
       "15_august": {
@@ -1714,6 +1692,592 @@
         toggleLeftDbtDrawer(false);
       }
     });
+  </script>
+
+  
+  <!-- ==========================================================================
+       GP SAHAYAK OFFICIAL APP DOWNLOAD POP-UP MODAL & FLOATING TRIGGER
+       ========================================================================== -->
+  <style>
+    /* Popup Backdrop Overlay */
+    .app-popup-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100000;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .app-popup-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* Modal Card Container */
+    .app-popup-card {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 26px 24px 22px;
+      box-shadow: 0 25px 60px -12px rgba(15, 23, 42, 0.35), 0 0 0 1px rgba(15, 118, 110, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      overflow: hidden;
+      transform: scale(0.92) translateY(20px);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+      color: #0f172a;
+      box-sizing: border-box;
+    }
+    .app-popup-overlay.active .app-popup-card {
+      transform: scale(1) translateY(0);
+    }
+
+    /* Dark Mode Card */
+    body.dark-theme .app-popup-card {
+      background: #0f172a;
+      color: #f8fafc;
+      border-color: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 25px 60px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(20, 184, 166, 0.3);
+    }
+
+    /* Close Button */
+    .app-popup-close-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      background: #f1f5f9;
+      color: #64748b;
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      z-index: 10;
+    }
+    .app-popup-close-btn:hover {
+      background: #fee2e2;
+      color: #ef4444;
+      border-color: #fca5a5;
+      transform: rotate(90deg);
+    }
+    body.dark-theme .app-popup-close-btn {
+      background: #1e293b;
+      color: #94a3b8;
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+    body.dark-theme .app-popup-close-btn:hover {
+      background: rgba(239, 68, 68, 0.2);
+      color: #ef4444;
+    }
+
+    /* Top Live Tag */
+    .app-popup-top-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      color: #059669;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+    }
+    body.dark-theme .app-popup-top-tag {
+      background: rgba(16, 185, 129, 0.18);
+      color: #34d399;
+    }
+    .app-pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+      animation: appPulseDot 1.5s infinite;
+    }
+    @keyframes appPulseDot {
+      0% { transform: scale(0.9); opacity: 0.8; }
+      50% { transform: scale(1.3); opacity: 1; }
+      100% { transform: scale(0.9); opacity: 0.8; }
+    }
+
+    /* App Header Meta */
+    .app-popup-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .app-popup-icon-wrap {
+      position: relative;
+      width: 62px;
+      height: 62px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+      padding: 3px;
+      box-shadow: 0 8px 20px rgba(15, 118, 110, 0.28);
+      flex-shrink: 0;
+      box-sizing: border-box;
+    }
+    .app-popup-logo {
+      width: 100%;
+      height: 100%;
+      border-radius: 15px;
+      object-fit: cover;
+      background: #ffffff;
+      display: block;
+    }
+    .app-verified-badge {
+      position: absolute;
+      bottom: -4px;
+      right: -4px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .app-popup-meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .app-popup-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: inherit;
+    }
+    .app-popup-subtitle {
+      margin: 3px 0 6px 0;
+      font-size: 12px;
+      color: #64748b;
+      font-weight: 600;
+    }
+    body.dark-theme .app-popup-subtitle {
+      color: #94a3b8;
+    }
+    .app-popup-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .app-tag-pill {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: #475569;
+    }
+    body.dark-theme .app-tag-pill {
+      background: #1e293b;
+      color: #cbd5e1;
+    }
+    .app-tag-pill.highlight {
+      background: #fef3c7;
+      color: #b45309;
+    }
+    body.dark-theme .app-tag-pill.highlight {
+      background: rgba(245, 158, 11, 0.2);
+      color: #fbbf24;
+    }
+
+    /* Features List */
+    .app-popup-features {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    body.dark-theme .app-popup-features {
+      background: rgba(30, 41, 59, 0.6);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .app-feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .app-feat-icon {
+      font-size: 18px;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+    .app-feat-text strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: inherit;
+      line-height: 1.3;
+    }
+    .app-feat-text span {
+      display: block;
+      font-size: 11.5px;
+      color: #64748b;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+    body.dark-theme .app-feat-text span {
+      color: #94a3b8;
+    }
+
+    /* CTA Buttons */
+    .app-popup-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .app-popup-download-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: linear-gradient(135deg, #0f766e 0%, #0d9488 60%, #14b8a6 100%);
+      color: #ffffff !important;
+      text-decoration: none;
+      padding: 13px 18px;
+      border-radius: 16px;
+      box-shadow: 0 10px 24px rgba(15, 118, 110, 0.35);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      cursor: pointer;
+      box-sizing: border-box;
+    }
+    .app-popup-download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(15, 118, 110, 0.45);
+      background: linear-gradient(135deg, #115e59 0%, #0f766e 60%, #0d9488 100%);
+    }
+    .app-popup-download-btn:active {
+      transform: scale(0.98);
+    }
+    .btn-dl-icon {
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+    .btn-dl-text-group {
+      flex: 1;
+      text-align: left;
+    }
+    .btn-dl-main {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+    }
+    .btn-dl-sub {
+      display: block;
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.85);
+      font-weight: 500;
+      margin-top: 1px;
+    }
+    .btn-dl-arrow {
+      font-size: 16px;
+      font-weight: 900;
+      color: #ffffff;
+      transition: transform 0.2s;
+    }
+    .app-popup-download-btn:hover .btn-dl-arrow {
+      transform: translateX(3px);
+    }
+    .app-popup-dismiss-btn {
+      background: transparent;
+      border: none;
+      padding: 9px 12px;
+      color: #64748b;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 10px;
+      transition: all 0.2s;
+      font-family: inherit;
+    }
+    .app-popup-dismiss-btn:hover {
+      color: #0f172a;
+      background: #f1f5f9;
+    }
+    body.dark-theme .app-popup-dismiss-btn {
+      color: #94a3b8;
+    }
+    body.dark-theme .app-popup-dismiss-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* Footer note */
+    .app-popup-footer {
+      text-align: center;
+      font-size: 11px;
+      color: #94a3b8;
+      font-weight: 500;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed #e2e8f0;
+    }
+    body.dark-theme .app-popup-footer {
+      border-top-color: rgba(255, 255, 255, 0.08);
+      color: #64748b;
+    }
+
+    /* ==========================================================================
+       FLOATING SHORTCUT PILL (Bottom Right)
+       ========================================================================== */
+    .app-floating-pill {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9998;
+      background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+      color: #ffffff;
+      padding: 9px 15px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 24px rgba(15, 118, 110, 0.35), 0 0 0 1px rgba(255,255,255,0.2);
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+      user-select: none;
+    }
+    .app-floating-pill:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 14px 30px rgba(15, 118, 110, 0.45);
+    }
+    .app-floating-pill:active {
+      transform: scale(0.96);
+    }
+    .app-pill-pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+      animation: appPulseDot 1.4s infinite;
+    }
+    .app-pill-icon {
+      font-size: 16px;
+      line-height: 1;
+    }
+    .app-pill-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+    .app-pill-badge {
+      font-size: 9.5px;
+      font-weight: 800;
+      background: rgba(0, 0, 0, 0.25);
+      color: #facc15;
+      padding: 1px 6px;
+      border-radius: 999px;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 480px) {
+      .app-popup-card {
+        padding: 22px 18px 18px;
+        border-radius: 20px;
+      }
+      .app-floating-pill {
+        bottom: 20px;
+        right: 16px;
+        padding: 8px 13px;
+      }
+      .app-pill-label {
+        font-size: 11.5px;
+      }
+    }
+  </style>
+
+  <!-- POP-UP MODAL OVERLAY -->
+  <div id="appDownloadModalOverlay" class="app-popup-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="appPopupTitle">
+    <div class="app-popup-card" role="document">
+      <!-- Close Button -->
+      <button type="button" class="app-popup-close-btn" id="appPopupCloseBtn" onclick="closeAppDownloadModal()" aria-label="बंद करें (Close)" title="बंद करें">✕</button>
+
+      <!-- Top Tag -->
+      <div class="app-popup-top-tag">
+        <span class="app-pulse-dot"></span>
+        <span>✨ OFFICIAL ANDROID APP • v2.0</span>
+      </div>
+
+      <!-- App Header Info -->
+      <div class="app-popup-header">
+        <div class="app-popup-icon-wrap">
+          <img src="images/panchayat_logo.png" alt="GP Sahayak App Icon" class="app-popup-logo" onerror="this.src='https://cdn-icons-png.flaticon.com/512/8145/8145028.png'">
+          <span class="app-verified-badge" title="Official Verified App">✓</span>
+        </div>
+        <div class="app-popup-meta">
+          <h3 id="appPopupTitle" class="app-popup-title">GP Sahayak Mobile App</h3>
+          <p class="app-popup-subtitle">उत्तर प्रदेश ग्राम सचिवालय डिजिटल सेवा</p>
+          <div class="app-popup-tags">
+            <span class="app-tag-pill">⭐ 4.9 रेटिंग</span>
+            <span class="app-tag-pill">📦 22 MB</span>
+            <span class="app-tag-pill highlight">Android 6.0+</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- App Highlights -->
+      <div class="app-popup-features">
+        <div class="app-feature-item">
+          <div class="app-feat-icon">⚡</div>
+          <div class="app-feat-text">
+            <strong>1-टैप फास्ट एक्सेस</strong>
+            <span>e-District, CSC, PFMS व सभी सरकारी पोर्टल सीधे एक ऐप में।</span>
+          </div>
+        </div>
+        <div class="app-feature-item">
+          <div class="app-feat-icon">📴</div>
+          <div class="app-feat-text">
+            <strong>ऑफलाइन स्मार्ट टूल्स</strong>
+            <span>किसान रजिस्ट्री (Farmer ID), सैलरी कैलकुलेटर व लेटरहेड बिना नेट बनाएं।</span>
+          </div>
+        </div>
+        <div class="app-feature-item">
+          <div class="app-feat-icon">🔔</div>
+          <div class="app-feat-text">
+            <strong>शासनादेश व नोटिस अलर्ट</strong>
+            <span>नए सरकारी आदेश व फॉर्म्स का सीधा नोटिफिकेशन अपने मोबाइल पर पाएं।</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Action Buttons -->
+      <div class="app-popup-actions">
+        <a href="GP_Sahayak_v2.apk" download="GP_Sahayak_v2.apk" class="app-popup-download-btn" id="appPopupDownloadBtn" onclick="handleAppDownloadClick()">
+          <span class="btn-dl-icon">📲</span>
+          <span class="btn-dl-text-group">
+            <span class="btn-dl-main">ऐप अभी डाउनलोड करें (APK)</span>
+            <span class="btn-dl-sub">वर्जन 2.0 • 22 MB • 100% सुरक्षित</span>
+          </span>
+          <span class="btn-dl-arrow">➔</span>
+        </a>
+
+        <button type="button" class="app-popup-dismiss-btn" onclick="closeAppDownloadModal()">
+          वेबसाइट पर ही जारी रखें (Continue to Website)
+        </button>
+      </div>
+
+      <!-- Security Trust Footer -->
+      <div class="app-popup-footer">
+        <span>🛡️ Google Play Protect सत्यापित • सुरक्षित व वायरस-मुक्त APK</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING APP DOWNLOAD SHORTCUT PILL -->
+  <div class="app-floating-pill" id="appFloatingPill" onclick="openAppDownloadModal(true)" title="GP Sahayak Mobile App डाउनलोड करें" role="button" tabindex="0">
+    <span class="app-pill-pulse"></span>
+    <span class="app-pill-icon">📱</span>
+    <span class="app-pill-label">App Download</span>
+    <span class="app-pill-badge">v2.0</span>
+  </div>
+
+  <script>
+    // ==========================================================================
+    // GP SAHAYAK OFFICIAL APP POP-UP CONTROLLER
+    // ==========================================================================
+    function openAppDownloadModal(isManual) {
+      const overlay = document.getElementById('appDownloadModalOverlay');
+      if (!overlay) return;
+      overlay.style.display = 'flex';
+      requestAnimationFrame(() => {
+        overlay.classList.add('active');
+        overlay.setAttribute('aria-hidden', 'false');
+      });
+    }
+
+    function closeAppDownloadModal() {
+      const overlay = document.getElementById('appDownloadModalOverlay');
+      if (!overlay) return;
+      overlay.classList.remove('active');
+      overlay.setAttribute('aria-hidden', 'true');
+      setTimeout(() => {
+        overlay.style.display = 'none';
+      }, 320);
+      try {
+        sessionStorage.setItem('gpsahayak_app_modal_dismissed', '1');
+      } catch(e) {}
+    }
+
+    function handleAppDownloadClick() {
+      setTimeout(() => {
+        closeAppDownloadModal();
+      }, 1200);
+    }
+
+    // Auto-display Popup on page load if not dismissed in current session
+    window.addEventListener('load', function () {
+      try {
+        const dismissed = sessionStorage.getItem('gpsahayak_app_modal_dismissed');
+        if (!dismissed) {
+          setTimeout(() => {
+            openAppDownloadModal(false);
+          }, 1000);
+        }
+      } catch (e) {
+        setTimeout(() => {
+          openAppDownloadModal(false);
+        }, 1000);
+      }
+
+      // Close on backdrop click
+      const overlay = document.getElementById('appDownloadModalOverlay');
+      if (overlay) {
+        overlay.addEventListener('click', function (e) {
+          if (e.target === overlay) {
+            closeAppDownloadModal();
+          }
+        });
+      }
+
+      // Close on Escape key
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          const overlay = document.getElementById('appDownloadModalOverlay');
+          if (overlay && overlay.classList.contains('active')) {
+            closeAppDownloadModal();
+          }
+        }
+      });
+    });
+
+    window.openAppDownloadModal = openAppDownloadModal;
+    window.closeAppDownloadModal = closeAppDownloadModal;
   </script>
 
   <script src="notifications.js?v=2" defer></script>
