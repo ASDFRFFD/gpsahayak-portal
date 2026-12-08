@@ -195,12 +195,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://gpsahayak.in/download.html</loc>
-    <lastmod>2026-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://gpsahayak.in/membership.html</loc>
     <lastmod>2026-08-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -235,6 +229,12 @@
   <url>
     <loc>https://gpsahayak.in/privacy.html</loc>
     <lastmod>2026-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://gpsahayak.in/terms.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

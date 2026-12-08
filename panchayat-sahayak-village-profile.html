@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="hi">
 <head>
   <!-- Google AdSense -->
@@ -163,7 +163,7 @@
       <a href="index.html" class="nic-logo-left" style="display: flex; align-items: center; text-decoration: none;">
         <img src="https://cdn-icons-png.flaticon.com/512/8145/8145028.png" alt="पंचायत सहायक पोर्टल लोगो" style="height: 52px; margin-right: 12px;">
         <div class="nic-titles">
-          <h1 style="font-size: 24px; line-height: 1.2; font-weight: 800; color: var(--primary); font-family: 'Poppins', sans-serif;">Panchayat Sahayak Portal</h1>
+          <div class="brand-title" style="font-size: 24px; line-height: 1.2; font-weight: 800; color: var(--primary); font-family: 'Poppins', sans-serif;">Panchayat Sahayak Portal</div>
           <h2 style="font-size: 12px; font-weight: normal; color: var(--text-muted); margin-top: 3px; text-transform: none; letter-spacing: normal;">Independent Informational & Tool Portal</h2>
         </div>
       </a>
@@ -300,7 +300,7 @@
         <!-- ================= VIEW MODE (DASHBOARD) ================= -->
         <div id="view-mode">
             <div class="header-section" style="border-bottom:none; margin-bottom:0;">
-                <h1 class="header-title"></h1>
+                
                 <button class="btn-action btn-secondary" onclick="toggleMode('edit')">✏️ डेटा एडिट करें</button>
             </div>
 
@@ -338,6 +338,25 @@
         </div>
 
     </div>
+
+    <section class="seo-guide-section" style="max-width: 1100px; margin: 28px auto 24px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 28px 24px; line-height: 1.8; color: #334155; box-shadow: 0 4px 16px rgba(0,0,0,0.03);">
+      <h2 style="color: #0f766e; font-size: 21px; font-weight: 800; margin: 0 0 14px 0;">ग्राम पंचायत प्रोफाइल रजिस्टर (Village Profile Tool) — संपूर्ण जानकारी और गाइड</h2>
+      <p>जब भी विकास खंड कार्यालय, जिला पंचायत राज अधिकारी (DPRO), या किसी निरीक्षण अधिकारी द्वारा ग्राम पंचायत का दौरा किया जाता है, तो सबसे पहले पंचायत की आधारभूत जानकारी पूछी जाती है—जैसे कुल जनसंख्या, परिवारों की संख्या, कुल मतदाता, वार्डों की संख्या, BPL/अंत्योदय/पात्र गृहस्थी राशन कार्ड धारक, पेंशन लाभार्थी, PM किसान लाभार्थी, तथा प्राथमिक विद्यालय व आंगनवाड़ी केंद्रों की संख्या।</p>
+      <p>अक्सर यह डेटा अलग-अलग रजिस्टरों में बिखरा रहता है। <strong>Village Profile Register</strong> टूल आपको अपनी पूरी ग्राम पंचायत का एक डिजिटल डैशबोर्ड तैयार करने की सुविधा देता है, जिसे आप कभी भी देख सकते हैं या अपडेट कर सकते हैं।</p>
+
+      <h3 style="color: #0f172a; font-size: 17px; font-weight: 700; margin: 20px 0 10px;">प्रोफाइल रजिस्टर का उपयोग कैसे करें?</h3>
+      <p><strong>1. सामान्य एवं संपर्क जानकारी भरें:</strong> सबसे पहले ग्राम पंचायत, विकास खंड और जनपद का नाम भरें। साथ ही ग्राम प्रधान, पंचायत सचिव और पंचायत सहायक का नाम व मोबाइल नंबर दर्ज करें ताकि आवश्यकता पड़ने पर तुरंत संपर्क किया जा सके।</p>
+      <p><strong>2. जनसांख्यिकी (Census) डेटा जोड़ें:</strong> गाँव की कुल जनसंख्या, पुरुष/महिला संख्या, कुल परिवार, मतदाता और कुल वार्डों की संख्या भरें।</p>
+      <p><strong>3. योजना लाभार्थी और आधारभूत ढांचा दर्ज करें:</strong> अंत्योदय (AAY), पात्र गृहस्थी (PHH), वृद्धावस्था/विधवा/दिव्यांग पेंशन धारक, PM किसान लाभार्थी, स्कूल और आंगनवाड़ी केंद्रों की संख्या भरकर <strong>Save Profile Data</strong> पर क्लिक करें।</p>
+      <p><strong>4. View Mode में डैशबोर्ड देखें:</strong> सेव करने के बाद आप View Mode में अपनी पूरी पंचायत का रंगीन समरी डैशबोर्ड देख सकते हैं और जरूरत पड़ने पर Edit बटन से डेटा अपडेट कर सकते हैं।</p>
+
+      <h3 style="color: #0f172a; font-size: 17px; font-weight: 700; margin: 20px 0 10px;">डेटा सुरक्षा एवं गोपनीयता</h3>
+      <p>यह टूल आपके ब्राउज़र के <strong>IndexedDB (Local Browser Storage)</strong> का उपयोग करता है। इसका अर्थ है कि आपके द्वारा भरा गया ग्राम पंचायत का कोई भी डेटा इंटरनेट पर किसी बाहरी सर्वर पर अपलोड नहीं होता, बल्कि सुरक्षित रूप से आपके अपने डिवाइस में सेव रहता है।</p>
+
+      <h3 style="color: #0f172a; font-size: 17px; font-weight: 700; margin: 20px 0 10px;">अक्सर पूछे जाने वाले प्रश्न (FAQs)</h3>
+      <p><strong>प्रश्न 1: क्या ब्राउज़र बंद करने के बाद मेरा डेटा डिलीट हो जाएगा?</strong><br>नहीं, IndexedDB में सेव किया गया डेटा ब्राउज़र बंद करने के बाद भी सुरक्षित रहता है। केवल तभी हटेगा जब आप ब्राउज़र की साइट डेटा/हिस्ट्री क्लियर करेंगे।</p>
+      <p><strong>प्रश्न 2: क्या मैं इस प्रोफाइल को किसी दूसरे कंप्यूटर पर देख सकता हूँ?</strong><br>चूँकि यह डेटा लोकल डिवाइस पर सेव होता है, इसलिए दूसरे कंप्यूटर पर देखने के लिए आपको वहाँ डेटा दोबारा दर्ज करना होगा।</p>
+    </section>
 
     <div id="toast" class="toast">✅ जानकारी सफलतापूर्वक सुरक्षित कर ली गई है! (Saved)</div>
 

@@ -206,7 +206,8 @@ body { top: 0 !important; }
   height: 60px; 
   object-fit: contain;
 }
-.nic-titles h1 { 
+.nic-titles h1,
+.nic-titles .brand-title { 
   font-size: 24px; 
   font-weight: 800; 
   color: var(--primary); 
@@ -2616,6 +2617,7 @@ body.dark-theme .notification-drawer {
 }
 
 body.dark-theme .nic-titles h1, 
+body.dark-theme .nic-titles .brand-title,
 body.dark-theme .nic-titles h2,
 body.dark-theme .brand-text h1 {
   color: var(--white);
@@ -2982,7 +2984,8 @@ img, svg, video, canvas, iframe {
   .nic-logo-left .emblem { height: 42px; }
   .nic-logo-right { display: none; }
   .nic-header-container { padding: 8px 12px !important; flex-direction: column !important; align-items: flex-start !important; gap: 8px !important; }
-  .nic-titles h1 { font-size: 18px !important; margin-top: 2px; word-break: break-word; }
+  .nic-titles h1,
+  .nic-titles .brand-title { font-size: 18px !important; margin-top: 2px; word-break: break-word; }
   .nic-titles h2 { font-size: 11px !important; }
   
   main.page, main.dl-page, main.page-content, .csc-workspace, .page-container {
@@ -3047,7 +3050,8 @@ img, svg, video, canvas, iframe {
     display: flex !important;
     justify-content: space-between !important;
   }
-  .nic-titles h1 { font-size: 16px !important; }
+  .nic-titles h1,
+  .nic-titles .brand-title { font-size: 16px !important; }
 }
 
 /* ==========================================================================

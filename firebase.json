@@ -4,7 +4,18 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**"
+      "**/node_modules/**",
+      "website/**",
+      "src/**",
+      "public/**",
+      "*.py",
+      "blogs_dump.json",
+      "package.json",
+      "package-lock.json",
+      "tsconfig.json",
+      "next.config.ts",
+      "next-env.d.ts",
+      "eslint.config.mjs"
     ]
   }
 }

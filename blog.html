@@ -651,7 +651,7 @@
       <a href="index.html" class="nic-logo-left" style="display: flex; align-items: center; text-decoration: none;">
         <img src="https://cdn-icons-png.flaticon.com/512/8145/8145028.png" alt="पंचायत सहायक पोर्टल लोगो" style="height: 52px; margin-right: 12px;">
         <div class="nic-titles">
-          <h1 style="font-size: 24px; line-height: 1.2; font-weight: 800; color: var(--primary); font-family: 'Poppins', sans-serif;">Panchayat Sahayak Portal</h1>
+          <div class="brand-title" style="font-size: 24px; line-height: 1.2; font-weight: 800; color: var(--primary); font-family: 'Poppins', sans-serif;">Panchayat Sahayak Portal</div>
           <h2 style="font-size: 12px; font-weight: normal; color: var(--text-muted); margin-top: 3px; text-transform: none; letter-spacing: normal;">Independent Informational & Tool Portal</h2>
         </div>
       </a>
@@ -943,12 +943,12 @@
         <div class="sidebar-widget">
           <h3>ट्रेंडिंग टैग्स</h3>
           <div class="tags-grid">
-            <a href="#" class="tag-pill" onclick="searchNews('पंचायत सहायक')">#पंचायत सहायक</a>
-            <a href="#" class="tag-pill" onclick="searchNews('मानदेय')">#मानदेय</a>
-            <a href="#" class="tag-pill" onclick="searchNews('eGramSwaraj')">#eGramSwaraj</a>
-            <a href="#" class="tag-pill" onclick="searchNews('PFMS')">#PFMS</a>
-            <a href="#" class="tag-pill" onclick="searchNews('शासनादेश')">#शासनादेश</a>
-            <a href="#" class="tag-pill" onclick="searchNews('UP Panchayat')">#UP Panchayat</a>
+            <button type="button" class="tag-pill" style="cursor:pointer;" onclick="searchNews('पंचायत सहायक')">#पंचायत सहायक</button>
+            <button type="button" class="tag-pill" style="cursor:pointer;" onclick="searchNews('मानदेय')">#मानदेय</button>
+            <button type="button" class="tag-pill" style="cursor:pointer;" onclick="searchNews('eGramSwaraj')">#eGramSwaraj</button>
+            <button type="button" class="tag-pill" style="cursor:pointer;" onclick="searchNews('PFMS')">#PFMS</button>
+            <button type="button" class="tag-pill" style="cursor:pointer;" onclick="searchNews('शासनादेश')">#शासनादेश</button>
+            <button type="button" class="tag-pill" style="cursor:pointer;" onclick="searchNews('UP Panchayat')">#UP Panchayat</button>
           </div>
         </div>
 
@@ -1225,15 +1225,7 @@
     function renderPagination() {
       const container = document.getElementById('news-portal-pagination');
       if (!container) return;
-      container.innerHTML = `
-        <a href="#" class="page-num-btn" onclick="event.preventDefault(); alert('यह पहला पेज है।');">&lt; पिछला</a>
-        <a href="#" class="page-num-btn active" onclick="event.preventDefault();">1</a>
-        <a href="#" class="page-num-btn" onclick="event.preventDefault();">2</a>
-        <a href="#" class="page-num-btn" onclick="event.preventDefault();">3</a>
-        <span class="page-dots">...</span>
-        <a href="#" class="page-num-btn" onclick="event.preventDefault();">11</a>
-        <a href="#" class="page-num-btn" onclick="event.preventDefault(); alert('यह आखिरी पेज है।');">अगला &gt;</a>
-      `;
+      container.innerHTML = `<span style="font-size:13px; color:#64748b; font-weight:600;">सभी उपलब्ध लेख ऊपर प्रदर्शित हैं।</span>`;
     }
 
     window.filterCategory = function(category) {
