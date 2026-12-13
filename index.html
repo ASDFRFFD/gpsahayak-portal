@@ -299,6 +299,27 @@
 
   <main class="page" id="home" role="main">
 
+    <!-- CM KAMAL YOJANA SPOTLIGHT BANNER (TOP CLICKABLE BANNER) -->
+    <a href="cm-kamal-yojana/" id="kamalTopBanner" style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; background:linear-gradient(135deg, #0f2942 0%, #0f766e 100%); color:#ffffff; padding:14px 20px; border-radius:14px; margin-bottom:18px; text-decoration:none; box-shadow:0 8px 24px rgba(15,118,110,0.22); border:1px solid rgba(255,255,255,0.18);">
+      <div style="display:flex; align-items:center; gap:14px; flex:1; min-width:260px;">
+        <img src="images/cm-kamal-yojana-up-2026-1200x630.webp" alt="मुख्यमंत्री कमल योजना 2026" width="96" height="54" style="width:88px; height:52px; object-fit:cover; border-radius:8px; border:2px solid rgba(255,255,255,0.35); flex-shrink:0;">
+        <div>
+          <div style="display:inline-flex; align-items:center; gap:6px; background:rgba(249,115,22,0.95); color:#fff; font-size:11px; font-weight:800; padding:2px 9px; border-radius:999px; margin-bottom:5px; letter-spacing:0.3px;">
+            🔥 बड़ी अपडेट • कैबिनेट स्वीकृत (14–15 दिसंबर कैंप)
+          </div>
+          <div style="font-size:16px; font-weight:800; line-height:1.3; color:#ffffff;">
+            मुख्यमंत्री कमल योजना UP 2026 — ₹20,000 सहायता + ₹10 लाख ऋण
+          </div>
+          <div style="font-size:12.5px; color:#e2e8f0; margin-top:2px;">
+            पात्रता चेकर, जरूरी दस्तावेज चेकलिस्ट, कैंप तिथियाँ व फॉर्म जानकारी देखें
+          </div>
+        </div>
+      </div>
+      <span style="background:#ffffff; color:#0f766e; font-weight:800; font-size:13.5px; padding:10px 18px; border-radius:10px; white-space:nowrap; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+        पात्रता व आवेदन देखें →
+      </span>
+    </a>
+
     <section class="welcome-widget" aria-labelledby="hero-title">
       <div class="welcome-main">
         <div class="welcome-header">
@@ -312,7 +333,7 @@
         <div class="welcome-info-grid">
           <div class="info-item">
             <span class="info-label">📅 Last Updated</span>
-            <span class="info-val">15 July 2026</span>
+            <span class="info-val">13 Dec 2026</span>
           </div>
           <div class="info-item">
             <span class="info-label">🔔 Latest Order</span>
@@ -2200,6 +2221,20 @@
     </div>
   </div>
 
+  <!-- CM KAMAL YOJANA FLOATING CLICKABLE POPUP BANNER -->
+  <div id="kamalPopupBanner" role="dialog" aria-label="मुख्यमंत्री कमल योजना 2026 अपडेट" style="display:none; position:fixed; right:18px; bottom:78px; z-index:9998; width:min(360px, calc(100vw - 32px)); background:#ffffff; border:2px solid #0f766e; border-radius:14px; box-shadow:0 16px 40px rgba(15,23,42,0.28); overflow:hidden; font-family:'Poppins','Hind',sans-serif;">
+    <button type="button" id="kamalPopupClose" aria-label="बंद करें" style="position:absolute; top:8px; right:8px; width:28px; height:28px; border-radius:50%; border:none; background:rgba(15,23,42,0.72); color:#fff; font-size:15px; font-weight:700; cursor:pointer; z-index:2; display:grid; place-items:center;">✕</button>
+    <a href="cm-kamal-yojana/" style="display:block; text-decoration:none; color:#0f172a;">
+      <img src="images/cm-kamal-yojana-up-2026-1200x630.webp" alt="CM Kamal Yojana UP 2026" style="width:100%; height:135px; object-fit:cover; display:block;">
+      <div style="padding:12px 14px 14px;">
+        <span style="display:inline-block; background:#fff7ed; color:#c2410c; font-size:11px; font-weight:800; padding:2px 8px; border-radius:999px; margin-bottom:6px; border:1px solid #fed7aa;">नया अपडेट • 14–15 दिसंबर कैंप</span>
+        <div style="font-size:15px; font-weight:800; color:#0f2942; line-height:1.35; margin-bottom:4px;">मुख्यमंत्री कमल योजना 2026 (UP)</div>
+        <p style="font-size:12.5px; color:#475569; margin:0 0 10px; line-height:1.5;">पात्र महिलाओं को ₹20,000 सहायता व ₹5–10 लाख ब्याज-मुक्त ऋण। अपनी पात्रता व दस्तावेज़ चेक करें।</p>
+        <span style="display:block; text-align:center; background:#0f766e; color:#ffffff; font-weight:700; font-size:13px; padding:9px 12px; border-radius:8px;">पूरी जानकारी व पात्रता जाँचें →</span>
+      </div>
+    </a>
+  </div>
+
   <!-- FLOATING APP DOWNLOAD SHORTCUT PILL -->
   <div class="app-floating-pill" id="appFloatingPill" onclick="openAppDownloadModal(true)" title="GP Sahayak Mobile App डाउनलोड करें" role="button" tabindex="0">
     <span class="app-pill-pulse"></span>
@@ -2229,11 +2264,28 @@
       overlay.setAttribute('aria-hidden', 'true');
       setTimeout(() => {
         overlay.style.display = 'none';
+        showKamalPopup();
       }, 320);
       try {
         sessionStorage.setItem('gpsahayak_app_modal_dismissed', '1');
       } catch(e) {}
     }
+
+    function showKamalPopup() {
+      try {
+        if (sessionStorage.getItem('gpsahayak_kamal_popup_closed')) return;
+      } catch(e) {}
+      const pop = document.getElementById('kamalPopupBanner');
+      if (pop) pop.style.display = 'block';
+    }
+
+    document.getElementById('kamalPopupClose')?.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const pop = document.getElementById('kamalPopupBanner');
+      if (pop) pop.style.display = 'none';
+      try { sessionStorage.setItem('gpsahayak_kamal_popup_closed', '1'); } catch(err) {}
+    });
 
     function handleAppDownloadClick() {
       setTimeout(() => {
@@ -2249,6 +2301,8 @@
           setTimeout(() => {
             openAppDownloadModal(false);
           }, 1000);
+        } else {
+          setTimeout(showKamalPopup, 1200);
         }
       } catch (e) {
         setTimeout(() => {
