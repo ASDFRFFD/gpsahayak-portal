@@ -184,78 +184,55 @@
       box-shadow: var(--ck-shadow-md);
     }
 
-    /* Premium Hero Showcase Header */
+    /* Minimal Light Editorial Hero Header (No AI Dark Gradients) */
     .ck-hero-card {
-      background: linear-gradient(135deg, #0b2239 0%, #0d4b5a 58%, #0f766e 100%);
-      color: #ffffff;
-      border-radius: 16px;
-      padding: 26px 26px 24px;
+      background: #ffffff;
+      color: #0f172a;
+      padding: 4px 0 22px;
       margin-bottom: 20px;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 16px 36px -10px rgba(11, 34, 57, 0.35);
-    }
-
-    .ck-hero-card::after {
-      content: "";
-      position: absolute;
-      width: 240px;
-      height: 240px;
-      right: -70px;
-      top: -80px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0) 70%);
-      pointer-events: none;
+      border-bottom: 1px solid var(--ck-border);
     }
 
     .ck-live-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      backdrop-filter: blur(6px);
-      color: #fef3c7;
+      gap: 7px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
       font-size: 12.5px;
       font-weight: 700;
-      padding: 5px 12px;
+      padding: 4px 12px;
       border-radius: 999px;
       margin-bottom: 12px;
     }
 
     .ck-pulse-dot {
-      width: 8px;
-      height: 8px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
-      background: #fbbf24;
-      box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7);
-      animation: pulseDot 2s infinite;
+      background: #d97706;
       flex-shrink: 0;
     }
 
-    @keyframes pulseDot {
-      0% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.75); }
-      70% { box-shadow: 0 0 0 9px rgba(251, 191, 36, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0); }
-    }
-
     .ck-article h1 {
-      font-size: clamp(23px, 3.4vw, 33px);
-      line-height: 1.3;
-      color: #ffffff;
-      margin: 0 0 12px;
-      font-weight: 800;
+      font-size: clamp(24px, 3.5vw, 34px);
+      line-height: 1.32;
+      color: #0f172a;
+      margin: 0 0 10px;
+      font-weight: 700;
       letter-spacing: -0.01em;
     }
 
     .ck-hero-sub {
-      font-size: 15.5px;
+      font-size: 16px;
       line-height: 1.75;
-      color: #e2e8f0;
-      margin: 0 0 18px;
+      color: #475569;
+      margin: 0 0 20px;
+      max-width: 68ch;
     }
 
-    /* 4-Card KPI Strip inside Hero */
+    /* Clean Light KPI Strip */
     .ck-kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -263,50 +240,53 @@
     }
 
     .ck-kpi {
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: 12px;
-      padding: 12px 12px;
-      transition: transform 0.25s var(--ck-ease), background 0.25s var(--ck-ease);
+      background: #fafaf9;
+      border: 1px solid #e2e8f0;
+      border-top: 2px solid var(--ck-teal);
+      border-radius: 10px;
+      padding: 12px 13px;
+      transition: transform 0.2s var(--ck-ease), border-color 0.2s var(--ck-ease), box-shadow 0.2s var(--ck-ease);
     }
 
     .ck-kpi:hover {
       transform: translateY(-2px);
-      background: rgba(255, 255, 255, 0.16);
+      border-color: var(--ck-teal);
+      box-shadow: var(--ck-shadow-sm);
     }
 
     .ck-kpi-label {
       display: block;
       font-size: 11.5px;
-      color: #cbd5e1;
+      color: #64748b;
       font-weight: 600;
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
 
     .ck-kpi-val {
       display: block;
       font-size: 18px;
       font-weight: 800;
-      color: #ffffff;
+      color: #0f2942;
       line-height: 1.25;
     }
 
     .ck-kpi-note {
       display: block;
-      font-size: 11px;
-      color: #fde68a;
-      margin-top: 2px;
+      font-size: 11.5px;
+      color: #0f766e;
+      font-weight: 600;
+      margin-top: 3px;
     }
 
     .ck-lead {
       font-size: 17px;
-      line-height: 1.82;
+      line-height: 1.85;
       color: #1e293b;
-      background: linear-gradient(135deg, #f0fdfa 0%, #f8fafc 100%);
-      border: 1px solid #ccfbf1;
-      border-left: 4px solid var(--ck-teal);
+      background: #fafaf9;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid var(--ck-teal);
       padding: 16px 18px;
-      border-radius: 12px;
+      border-radius: 10px;
       margin: 0 0 18px;
     }
 
@@ -355,21 +335,25 @@
     }
 
     .ck-btn-primary {
-      background: linear-gradient(135deg, #0f766e, #0d9488);
+      background: #0f766e;
       color: #ffffff;
-      border-color: transparent;
-      box-shadow: 0 6px 16px rgba(15, 118, 110, 0.22);
+      border-color: #0f766e;
     }
 
     .ck-btn-primary:hover {
-      box-shadow: 0 10px 22px rgba(15, 118, 110, 0.3);
+      background: #0d5c56;
+      border-color: #0d5c56;
     }
 
     .ck-btn-wa {
-      background: linear-gradient(135deg, #15803d, #16a34a);
+      background: #15803d;
       color: #ffffff;
-      border-color: transparent;
-      box-shadow: 0 6px 16px rgba(21, 128, 61, 0.2);
+      border-color: #15803d;
+    }
+
+    .ck-btn-wa:hover {
+      background: #166534;
+      border-color: #166534;
     }
 
     /* Framed Hero Image */
