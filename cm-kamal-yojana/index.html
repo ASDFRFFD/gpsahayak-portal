@@ -20,12 +20,11 @@
     content="उत्तर प्रदेश मुख्यमंत्री कमल योजना की पात्रता, सहायता राशि की शर्तें, जरूरी दस्तावेज, आवेदन प्रक्रिया, फॉर्म और नवीनतम सरकारी अपडेट जानें।">
   <meta property="og:url" content="https://gpsahayak.in/cm-kamal-yojana/">
   <meta property="og:image" content="https://gpsahayak.in/images/cm-kamal-yojana-up-2026-1200x630.webp">
-  <meta property="og:image:alt"
-    content="उत्तर प्रदेश मुख्यमंत्री कमल योजना 2026 — ग्रामीण व शहरी महिला स्वरोजगार सहायता गाइड">
+  <meta property="og:image:alt" content="उत्तर प्रदेश मुख्यमंत्री कमल योजना 2026 — ग्रामीण व शहरी महिला स्वरोजगार सहायता गाइड">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="article:published_time" content="2026-12-13T11:30:00+05:30">
-  <meta property="article:modified_time" content="2026-12-13T11:30:00+05:30">
+  <meta property="article:modified_time" content="2026-12-13T12:40:00+05:30">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
@@ -54,54 +53,75 @@
 
   <style>
     :root {
-      --ck-navy: #0f2942;
+      --ck-navy: #0b2239;
       --ck-teal: #0f766e;
+      --ck-teal-light: #14b8a6;
       --ck-saffron: #d97706;
+      --ck-gold: #f59e0b;
       --ck-ivory: #fafaf9;
+      --ck-surface: #ffffff;
       --ck-border: #e2e8f0;
       --ck-text: #1e293b;
       --ck-muted: #475569;
+      --ck-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --ck-shadow-md: 0 10px 30px -6px rgba(15, 23, 42, 0.09), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+      --ck-shadow-hover: 0 14px 34px -8px rgba(15, 118, 110, 0.16);
+      --ck-ease: cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     *, *::before, *::after {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      background: #f8fafc;
+      background: linear-gradient(180deg, #f1f5f9 0%, #f8fafc 320px, #f8fafc 100%);
       color: var(--ck-text);
       font-family: 'Noto Sans Devanagari', 'Poppins', system-ui, sans-serif;
       margin: 0;
     }
 
+    /* Top GPU Reading Progress Bar */
+    .ck-read-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3.5px;
+      background: linear-gradient(90deg, var(--ck-teal), var(--ck-teal-light), var(--ck-gold));
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      z-index: 99999;
+      pointer-events: none;
+    }
+
     .ck-wrap {
       width: 100%;
-      max-width: 1180px;
+      max-width: 1200px;
       margin: 0 auto;
-      padding: 18px 16px 48px;
+      padding: 18px 16px 56px;
     }
 
-    @media (max-width: 480px) {
-      .ck-wrap {
-        padding: 12px 10px 36px;
-      }
-    }
-
+    /* Non-Affiliation Disclosure */
     .ck-disclosure-top {
       background: #fffbeb;
       border: 1px solid #fde68a;
       border-left: 4px solid var(--ck-saffron);
-      border-radius: 8px;
-      padding: 10px 14px;
+      border-radius: 10px;
+      padding: 11px 16px;
       font-size: 13.5px;
       color: #78350f;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--ck-shadow-sm);
     }
 
     .ck-breadcrumb {
       font-size: 13px;
       color: var(--ck-muted);
-      margin-bottom: 14px;
+      margin-bottom: 16px;
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
@@ -110,7 +130,7 @@
 
     .ck-breadcrumb a {
       color: var(--ck-teal);
-      font-weight: 600;
+      font-weight: 700;
       text-decoration: none;
     }
 
@@ -120,16 +140,9 @@
 
     .ck-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 290px;
-      gap: 24px;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: 26px;
       align-items: start;
-    }
-
-    @media (max-width: 960px) {
-      .ck-grid {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 16px;
-      }
     }
 
     .ck-article {
@@ -137,115 +150,231 @@
       width: 100%;
       max-width: 100%;
       overflow-wrap: break-word;
-      word-wrap: break-word;
-      background: #ffffff;
+      background: var(--ck-surface);
       border: 1px solid var(--ck-border);
-      border-radius: 14px;
+      border-radius: 18px;
       padding: 28px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+      box-shadow: var(--ck-shadow-md);
     }
 
-    @media (max-width: 600px) {
-      .ck-article {
-        padding: 16px 13px;
-        border-radius: 10px;
-      }
-      .ck-article h1 {
-        font-size: 21px;
-      }
-      .ck-lead {
-        font-size: 15.5px;
-        line-height: 1.72;
-        padding: 12px 13px;
-      }
-      .ck-article h2 {
-        font-size: 18px;
-        margin: 24px 0 10px;
-      }
-      .ck-article p,
-      .ck-article li {
-        font-size: 15.5px;
-        line-height: 1.75;
-      }
+    /* Premium Hero Showcase Header */
+    .ck-hero-card {
+      background: linear-gradient(135deg, #0b2239 0%, #0d4b5a 58%, #0f766e 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 26px 26px 24px;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 16px 36px -10px rgba(11, 34, 57, 0.35);
+    }
+
+    .ck-hero-card::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      right: -70px;
+      top: -80px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0) 70%);
+      pointer-events: none;
+    }
+
+    .ck-live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(6px);
+      color: #fef3c7;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .ck-pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #fbbf24;
+      box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7);
+      animation: pulseDot 2s infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulseDot {
+      0% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.75); }
+      70% { box-shadow: 0 0 0 9px rgba(251, 191, 36, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0); }
     }
 
     .ck-article h1 {
-      font-size: clamp(24px, 3.6vw, 33px);
+      font-size: clamp(23px, 3.4vw, 33px);
       line-height: 1.3;
-      color: var(--ck-navy);
+      color: #ffffff;
       margin: 0 0 12px;
       font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .ck-hero-sub {
+      font-size: 15.5px;
+      line-height: 1.75;
+      color: #e2e8f0;
+      margin: 0 0 18px;
+    }
+
+    /* 4-Card KPI Strip inside Hero */
+    .ck-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .ck-kpi {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 12px 12px;
+      transition: transform 0.25s var(--ck-ease), background 0.25s var(--ck-ease);
+    }
+
+    .ck-kpi:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .ck-kpi-label {
+      display: block;
+      font-size: 11.5px;
+      color: #cbd5e1;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .ck-kpi-val {
+      display: block;
+      font-size: 18px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+
+    .ck-kpi-note {
+      display: block;
+      font-size: 11px;
+      color: #fde68a;
+      margin-top: 2px;
     }
 
     .ck-lead {
       font-size: 17px;
-      line-height: 1.8;
+      line-height: 1.82;
       color: #1e293b;
-      background: #f0fdfa;
+      background: linear-gradient(135deg, #f0fdfa 0%, #f8fafc 100%);
+      border: 1px solid #ccfbf1;
       border-left: 4px solid var(--ck-teal);
-      padding: 14px 16px;
-      border-radius: 8px;
-      margin: 0 0 16px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      margin: 0 0 18px;
     }
 
     .ck-meta-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px 18px;
+      gap: 10px 18px;
       align-items: center;
       font-size: 13px;
       color: var(--ck-muted);
-      padding-bottom: 16px;
+      padding-bottom: 14px;
       border-bottom: 1px solid var(--ck-border);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .ck-share-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 9px;
       margin-bottom: 18px;
     }
 
     .ck-btn {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
-      padding: 9px 14px;
-      border-radius: 8px;
+      padding: 9px 15px;
+      border-radius: 10px;
       font-size: 13.5px;
       font-weight: 700;
       border: 1px solid var(--ck-border);
-      background: #fff;
+      background: #ffffff;
       color: var(--ck-text);
       cursor: pointer;
       text-decoration: none;
       font-family: inherit;
-      min-height: 40px;
+      min-height: 42px;
+      transition: transform 0.2s var(--ck-ease), box-shadow 0.2s var(--ck-ease), border-color 0.2s;
     }
 
-    .ck-btn-primary {
-      background: var(--ck-teal);
-      color: #fff;
+    .ck-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--ck-shadow-sm);
       border-color: var(--ck-teal);
     }
 
+    .ck-btn-primary {
+      background: linear-gradient(135deg, #0f766e, #0d9488);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 6px 16px rgba(15, 118, 110, 0.22);
+    }
+
+    .ck-btn-primary:hover {
+      box-shadow: 0 10px 22px rgba(15, 118, 110, 0.3);
+    }
+
     .ck-btn-wa {
-      background: #15803d;
-      color: #fff;
-      border-color: #15803d;
+      background: linear-gradient(135deg, #15803d, #16a34a);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 6px 16px rgba(21, 128, 61, 0.2);
+    }
+
+    /* Framed Hero Image */
+    .ck-figure {
+      margin: 0 0 20px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--ck-border);
+      background: #f8fafc;
+      box-shadow: var(--ck-shadow-sm);
     }
 
     .ck-hero-img {
       width: 100%;
       height: auto;
-      border-radius: 12px;
-      border: 1px solid var(--ck-border);
       display: block;
-      margin-bottom: 18px;
       aspect-ratio: 16 / 9;
       object-fit: cover;
       background: #e2e8f0;
+      transition: transform 0.6s var(--ck-ease);
+    }
+
+    .ck-figure:hover .ck-hero-img {
+      transform: scale(1.015);
+    }
+
+    .ck-figcaption {
+      padding: 9px 14px;
+      font-size: 12.5px;
+      color: var(--ck-muted);
+      background: #f8fafc;
+      border-top: 1px solid var(--ck-border);
     }
 
     .ck-badge {
@@ -258,58 +387,51 @@
       border-radius: 999px;
     }
 
-    .b-green {
-      background: #dcfce7;
-      color: #166534;
-    }
-
-    .b-amber {
-      background: #fef3c7;
-      color: #92400e;
-    }
-
-    .b-red {
-      background: #fee2e2;
-      color: #991b1b;
-    }
+    .b-green { background: #dcfce7; color: #166534; }
+    .b-amber { background: #fef3c7; color: #92400e; }
+    .b-red { background: #fee2e2; color: #991b1b; }
 
     .ck-jumps {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin: 16px 0 22px;
+      margin: 18px 0 24px;
     }
 
     .ck-jumps a {
       font-size: 13px;
       font-weight: 700;
-      padding: 7px 12px;
+      padding: 7px 14px;
       border-radius: 999px;
       background: #f1f5f9;
       color: var(--ck-navy);
       text-decoration: none;
       border: 1px solid #cbd5e1;
+      transition: all 0.2s var(--ck-ease);
     }
 
     .ck-jumps a:hover {
       background: var(--ck-teal);
-      color: #fff;
+      color: #ffffff;
       border-color: var(--ck-teal);
+      transform: translateY(-1px);
     }
 
     .ck-article h2 {
       font-size: 21px;
       color: var(--ck-navy);
-      margin: 30px 0 12px;
-      padding-left: 12px;
+      margin: 34px 0 14px;
+      padding-left: 13px;
       border-left: 4px solid var(--ck-teal);
       line-height: 1.35;
+      font-weight: 800;
     }
 
     .ck-article h3 {
-      font-size: 17px;
+      font-size: 17.5px;
       color: #0f172a;
-      margin: 20px 0 8px;
+      margin: 22px 0 9px;
+      font-weight: 700;
     }
 
     .ck-article p,
@@ -331,14 +453,64 @@
       padding-left: 20px;
     }
 
+    /* Smooth Bento Cards for Benefits */
+    .ck-bento-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0 20px;
+    }
+
+    .ck-bento-card {
+      background: #ffffff;
+      border: 1px solid var(--ck-border);
+      border-top: 4px solid var(--ck-teal);
+      border-radius: 14px;
+      padding: 18px 16px;
+      box-shadow: var(--ck-shadow-sm);
+      transition: transform 0.25s var(--ck-ease), box-shadow 0.25s var(--ck-ease);
+    }
+
+    .ck-bento-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--ck-shadow-hover);
+    }
+
+    .ck-bento-card.navy { border-top-color: var(--ck-navy); }
+    .ck-bento-card.gold { border-top-color: var(--ck-gold); }
+
+    .ck-bento-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ck-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .ck-bento-num {
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--ck-navy);
+      margin: 4px 0 6px;
+    }
+
+    .ck-bento-card p {
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 0;
+      color: var(--ck-muted);
+    }
+
+    /* Smooth Tables */
     .ck-table-wrap {
       width: 100%;
       max-width: 100%;
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
-      margin: 14px 0 20px;
+      margin: 14px 0 22px;
       border: 1px solid var(--ck-border);
-      border-radius: 10px;
+      border-radius: 12px;
+      box-shadow: var(--ck-shadow-sm);
     }
 
     .ck-table {
@@ -351,57 +523,41 @@
       background: #f1f5f9;
       color: var(--ck-navy);
       text-align: left;
-      padding: 11px 14px;
+      padding: 12px 14px;
       font-weight: 700;
       border-bottom: 1px solid var(--ck-border);
     }
 
     .ck-table td {
-      padding: 11px 14px;
+      padding: 12px 14px;
       border-bottom: 1px solid #f1f5f9;
       vertical-align: top;
       overflow-wrap: anywhere;
     }
 
-    @media (max-width: 640px) {
-      .ck-table {
-        font-size: 13.5px;
-      }
-      .ck-table th,
-      .ck-table td {
-        padding: 9px 10px;
-      }
-      .ck-share-row .ck-btn {
-        flex: 1 1 auto;
-        justify-content: center;
-        font-size: 13px;
-        padding: 8px 10px;
-      }
-      .ck-header-actions {
-        width: 100%;
-      }
-      .ck-header-actions .ck-btn {
-        flex: 1;
-        justify-content: center;
-        padding: 7px 10px;
-        font-size: 12.5px;
-      }
+    .ck-table tbody tr {
+      transition: background 0.15s ease;
+    }
+
+    .ck-table tbody tr:hover {
+      background: #f8fafc;
     }
 
     .ck-box {
       border: 1px solid var(--ck-border);
-      border-radius: 12px;
-      padding: 18px;
-      background: #f8fafc;
+      border-radius: 14px;
+      padding: 20px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
       margin: 16px 0;
+      box-shadow: var(--ck-shadow-sm);
     }
 
     .ck-warn {
       background: #fef2f2;
       border: 1px solid #fecaca;
       border-left: 4px solid #dc2626;
-      border-radius: 10px;
-      padding: 14px 16px;
+      border-radius: 12px;
+      padding: 15px 18px;
       margin: 16px 0;
     }
 
@@ -409,15 +565,69 @@
       background: #eff6ff;
       border: 1px solid #bfdbfe;
       border-left: 4px solid #2563eb;
-      border-radius: 10px;
-      padding: 14px 16px;
+      border-radius: 12px;
+      padding: 15px 18px;
       margin: 16px 0;
     }
 
-    /* Interactive Tools */
-    .ck-q {
-      margin-bottom: 14px;
+    /* Visual Vertical Timeline */
+    .ck-timeline {
+      position: relative;
+      padding-left: 28px;
+      margin: 18px 0 22px;
     }
+
+    .ck-timeline::before {
+      content: "";
+      position: absolute;
+      left: 9px;
+      top: 6px;
+      bottom: 6px;
+      width: 2px;
+      background: #cbd5e1;
+    }
+
+    .ck-tl-item {
+      position: relative;
+      background: #ffffff;
+      border: 1px solid var(--ck-border);
+      border-radius: 12px;
+      padding: 13px 16px;
+      margin-bottom: 12px;
+      box-shadow: var(--ck-shadow-sm);
+      transition: transform 0.2s var(--ck-ease), border-color 0.2s;
+    }
+
+    .ck-tl-item:hover {
+      transform: translateX(3px);
+      border-color: var(--ck-teal);
+    }
+
+    .ck-tl-dot {
+      position: absolute;
+      left: -25px;
+      top: 16px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid var(--ck-teal);
+    }
+
+    .ck-tl-dot.done { background: #16a34a; border-color: #dcfce7; }
+    .ck-tl-dot.upcoming { background: #f59e0b; border-color: #fef3c7; }
+
+    .ck-tl-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    /* Interactive Checker & Checklist */
+    .ck-q { margin-bottom: 14px; }
 
     .ck-q label {
       display: block;
@@ -429,32 +639,51 @@
 
     .ck-q select {
       width: 100%;
-      padding: 10px 12px;
-      border-radius: 8px;
-      border: 1px solid #cbd5e1;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
       font-size: 15px;
       font-family: inherit;
-      background: #fff;
-      min-height: 44px;
+      background: #ffffff;
+      min-height: 46px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .ck-q select:focus {
+      outline: none;
+      border-color: var(--ck-teal);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
     }
 
     .ck-result {
-      padding: 16px;
-      border-radius: 10px;
-      margin-top: 14px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      margin-top: 16px;
       display: none;
+      animation: fadeSlideUp 0.35s var(--ck-ease);
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     .ck-check-item {
       display: flex;
       align-items: flex-start;
-      gap: 10px;
-      padding: 10px 12px;
-      background: #fff;
+      gap: 11px;
+      padding: 11px 14px;
+      background: #ffffff;
       border: 1px solid var(--ck-border);
-      border-radius: 8px;
-      margin-bottom: 8px;
+      border-radius: 10px;
+      margin-bottom: 9px;
       cursor: pointer;
+      transition: border-color 0.2s, background 0.2s, transform 0.15s;
+    }
+
+    .ck-check-item:hover {
+      border-color: var(--ck-teal);
+      background: #f0fdfa;
     }
 
     .ck-check-item input {
@@ -466,7 +695,7 @@
     }
 
     .ck-progress {
-      height: 10px;
+      height: 11px;
       background: #e2e8f0;
       border-radius: 999px;
       overflow: hidden;
@@ -475,11 +704,12 @@
 
     .ck-progress-bar {
       height: 100%;
-      background: var(--ck-teal);
+      background: linear-gradient(90deg, var(--ck-teal), var(--ck-teal-light));
       width: 0%;
-      transition: width 0.2s;
+      transition: width 0.35s var(--ck-ease);
     }
 
+    /* Sticky Scroll-Spy Sidebar */
     .ck-sidebar {
       position: sticky;
       top: 18px;
@@ -489,106 +719,187 @@
     }
 
     .ck-toc {
-      background: #fff;
+      background: #ffffff;
       border: 1px solid var(--ck-border);
-      border-radius: 12px;
-      padding: 16px;
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: var(--ck-shadow-sm);
     }
 
     .ck-toc h3 {
       margin: 0 0 10px;
       font-size: 15px;
       color: var(--ck-navy);
+      font-weight: 800;
     }
 
     .ck-toc a {
       display: block;
-      padding: 6px 8px;
+      padding: 7px 10px;
       font-size: 13.5px;
+      font-weight: 600;
       color: var(--ck-muted);
       text-decoration: none;
-      border-radius: 6px;
+      border-radius: 8px;
+      border-left: 3px solid transparent;
+      transition: all 0.2s var(--ck-ease);
     }
 
-    .ck-toc a:hover {
+    .ck-toc a:hover,
+    .ck-toc a.active {
       background: #f0fdfa;
       color: var(--ck-teal);
+      border-left-color: var(--ck-teal);
     }
 
     .ck-mobile-toc {
       display: none;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
-    @media (max-width: 960px) {
-      .ck-sidebar {
-        position: static;
-      }
-
-      .ck-toc-desktop {
-        display: none;
-      }
-
-      .ck-mobile-toc {
-        display: block;
-      }
-    }
-
+    /* Smooth FAQ Accordions */
     details.ck-faq {
       border: 1px solid var(--ck-border);
-      border-radius: 10px;
+      border-radius: 12px;
       margin-bottom: 10px;
-      background: #fff;
+      background: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    details.ck-faq[open] {
+      border-color: var(--ck-teal);
+      box-shadow: var(--ck-shadow-sm);
     }
 
     details.ck-faq summary {
-      padding: 13px 16px;
+      padding: 14px 16px;
       font-weight: 700;
       font-size: 15.5px;
       cursor: pointer;
       color: var(--ck-navy);
       list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
     }
 
     details.ck-faq summary::-webkit-details-marker {
       display: none;
     }
 
-    details.ck-faq div {
-      padding: 0 16px 14px;
-      font-size: 15.5px;
-      color: #334155;
-      line-height: 1.75;
+    details.ck-faq summary::after {
+      content: "+";
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ck-teal);
+      transition: transform 0.25s var(--ck-ease);
+      flex-shrink: 0;
     }
 
-    .ck-ad-slot {
-      margin: 22px 0;
-      text-align: center;
-      min-height: 90px;
+    details.ck-faq[open] summary::after {
+      content: "−";
+      transform: rotate(180deg);
+    }
+
+    details.ck-faq div {
+      padding: 0 16px 15px;
+      font-size: 15.5px;
+      color: #334155;
+      line-height: 1.78;
+      animation: fadeSlideUp 0.25s var(--ck-ease);
+    }
+
+    /* Progressive Reveal Below Fold */
+    .ck-anim-ready .ck-reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.5s var(--ck-ease), transform 0.5s var(--ck-ease);
+    }
+
+    .ck-anim-ready .ck-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Floating Back-to-Top Button */
+    .ck-top-btn {
+      position: fixed;
+      right: 18px;
+      bottom: 20px;
+      z-index: 9990;
+      background: var(--ck-navy);
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 0.25s, transform 0.25s;
+    }
+
+    .ck-top-btn.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 960px) {
+      .ck-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+      }
+      .ck-sidebar { position: static; }
+      .ck-toc-desktop { display: none; }
+      .ck-mobile-toc { display: block; }
+      .ck-bento-3 { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 720px) {
+      .ck-kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .ck-wrap { padding: 12px 10px 44px; }
+      .ck-article { padding: 14px 12px; border-radius: 14px; }
+      .ck-hero-card { padding: 18px 15px; border-radius: 12px; }
+      .ck-article h1 { font-size: 21px; }
+      .ck-hero-sub { font-size: 14.5px; }
+      .ck-kpi-val { font-size: 16px; }
+      .ck-lead { font-size: 15.5px; line-height: 1.72; padding: 13px 14px; }
+      .ck-article h2 { font-size: 18px; margin: 26px 0 11px; }
+      .ck-article p, .ck-article li { font-size: 15.5px; line-height: 1.75; }
+      .ck-table { font-size: 13.5px; }
+      .ck-table th, .ck-table td { padding: 9px 10px; }
+      .ck-share-row .ck-btn { flex: 1 1 auto; font-size: 13px; padding: 8px 10px; }
+      .ck-header-actions { width: 100%; }
+      .ck-header-actions .ck-btn { flex: 1; padding: 7px 10px; font-size: 12.5px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
     }
 
     @media print {
-
-      .no-print,
-      header,
-      nav,
-      footer,
-      .ck-sidebar,
-      .ck-ad-slot,
-      .ck-share-row,
-      .ck-jumps {
+      .no-print, header, nav, footer, .ck-sidebar, .ck-share-row, .ck-jumps, .ck-read-progress, .ck-top-btn {
         display: none !important;
       }
-
-      .ck-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .ck-article {
-        border: none;
-        box-shadow: none;
-        padding: 0;
-      }
+      .ck-grid { grid-template-columns: 1fr; }
+      .ck-article { border: none; box-shadow: none; padding: 0; }
+      .ck-hero-card { background: #ffffff !important; color: #000000 !important; border: 1px solid #000; box-shadow: none; }
+      .ck-hero-card h1, .ck-hero-card p, .ck-kpi-val, .ck-kpi-label { color: #000 !important; }
     }
   </style>
 
@@ -648,7 +959,7 @@
         "primaryImageOfPage": { "@id": "https://gpsahayak.in/cm-kamal-yojana/#primaryimage" },
         "breadcrumb": { "@id": "https://gpsahayak.in/cm-kamal-yojana/#breadcrumb" },
         "datePublished": "2026-12-13T11:30:00+05:30",
-        "dateModified": "2026-12-13T11:30:00+05:30"
+        "dateModified": "2026-12-13T12:40:00+05:30"
       },
       {
         "@type": "Article",
@@ -659,7 +970,7 @@
         "author": { "@id": "https://gpsahayak.in/#author" },
         "publisher": { "@id": "https://gpsahayak.in/#organization" },
         "datePublished": "2026-12-13T11:30:00+05:30",
-        "dateModified": "2026-12-13T11:30:00+05:30",
+        "dateModified": "2026-12-13T12:40:00+05:30",
         "inLanguage": "hi-IN",
         "articleSection": "सरकारी योजनाएं",
         "mainEntityOfPage": { "@id": "https://gpsahayak.in/cm-kamal-yojana/#webpage" },
@@ -712,11 +1023,13 @@
 </head>
 
 <body>
+  <div class="ck-read-progress no-print" id="ckProgressBar" aria-hidden="true"></div>
+
   <header class="nic-header no-print">
     <div class="nic-header-container"
       style="display:flex; justify-content:space-between; align-items:center; width:100%; flex-wrap:wrap; gap:10px;">
       <a href="../index.html" class="nic-logo-left" style="display:flex; align-items:center; text-decoration:none;">
-        <img src="../images/panchayat_logo.png" alt="GP Sahayak लोगो" style="height:48px; margin-right:12px;">
+        <img src="../images/panchayat_logo.png" alt="GP Sahayak लोगो" style="height:46px; margin-right:12px;">
         <div class="nic-titles">
           <div class="brand-title"
             style="font-size:22px; line-height:1.2; font-weight:800; color:var(--primary); font-family:'Poppins',sans-serif;">
@@ -748,14 +1061,44 @@
 
     <div class="ck-grid">
       <article class="ck-article">
-        <!-- 2. H1, Opening Summary, Author, Dates, Share/Print -->
-        <h1>मुख्यमंत्री कमल योजना 2026 (CM Kamal Yojana UP)</h1>
+        <!-- 2. Premium Hero Card + KPI Strip -->
+        <div class="ck-hero-card">
+          <div class="ck-live-pill">
+            <span class="ck-pulse-dot" aria-hidden="true"></span>
+            <span>कैबिनेट स्वीकृत (12 दिसंबर 2026) • प्रथम कैंप 14–15 दिसंबर से</span>
+          </div>
+          <h1>मुख्यमंत्री कमल योजना 2026 (CM Kamal Yojana UP)</h1>
+          <p class="ck-hero-sub">
+            उत्तर प्रदेश की महिलाओं को स्वरोजगार व आर्थिक आत्मनिर्भरता से जोड़ने वाली प्रमुख पहल — जानें ₹20,000
+            अनुदान की दोनों किस्तें, ₹10 लाख तक ब्याज-मुक्त ऋण, पात्रता चेकर और ग्राम पंचायत कैंप प्रक्रिया।
+          </p>
+          <div class="ck-kpi-grid">
+            <div class="ck-kpi">
+              <span class="ck-kpi-label">कुल अनुदान (Grant)</span>
+              <span class="ck-kpi-val">₹20,000</span>
+              <span class="ck-kpi-note">₹10,000 × 2 किस्तें</span>
+            </div>
+            <div class="ck-kpi">
+              <span class="ck-kpi-label">व्यवसाय ऋण (Loan)</span>
+              <span class="ck-kpi-val">₹5–10 लाख</span>
+              <span class="ck-kpi-note">ब्याज व गारंटी मुक्त</span>
+            </div>
+            <div class="ck-kpi">
+              <span class="ck-kpi-label">आयु सीमा (1 Jan 2027)</span>
+              <span class="ck-kpi-val">18–60 वर्ष</span>
+              <span class="ck-kpi-note">UP महिला मतदाता</span>
+            </div>
+            <div class="ck-kpi">
+              <span class="ck-kpi-label">पहला चरण लक्ष्य</span>
+              <span class="ck-kpi-val">3 करोड़</span>
+              <span class="ck-kpi-note">1st किस्त लक्ष्य: 25 Dec</span>
+            </div>
+          </div>
+        </div>
 
         <p class="ck-lead">
           <strong>मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM KAMAL)</strong> उत्तर प्रदेश सरकार द्वारा महिलाओं
-          को स्वरोजगार से जोड़ने के लिए कैबिनेट से स्वीकृत (12 दिसंबर 2026) नई योजना है। इसके अंतर्गत 18–60 वर्ष की
-          पात्र महिला निवासियों को दो किस्तों में कुल <strong>₹20,000</strong> की सहायता तथा व्यवसाय के लिए
-          <strong>₹5–10 लाख</strong> तक का ब्याज-मुक्त ऋण उपलब्ध कराने का प्रस्ताव है। अभी तक कोई अलग ऑनलाइन पब्लिक
+          को स्वरोजगार से जोड़ने के लिए कैबिनेट से स्वीकृत (12 दिसंबर 2026) नई योजना है। अभी तक कोई अलग ऑनलाइन पब्लिक
           पोर्टल जारी नहीं हुआ है; प्रथम चरण के ऑफलाइन पंजीकरण कैंप <strong>14–15 दिसंबर 2026</strong> (कल से) और
           <strong>21–22 दिसंबर 2026</strong> को ग्राम सचिवालय, CSC और नगर निकायों में प्रस्तावित हैं। अगला कदम: नीचे
           अपनी प्रारंभिक पात्रता और दस्तावेज़ चेकलिस्ट तैयार रखें।
@@ -764,8 +1107,7 @@
         <div class="ck-meta-bar">
           <span>✍️ लेखक: <a href="../about.html" style="color:var(--ck-teal); font-weight:700;">GP Sahayak Editorial
               Desk</a></span>
-          <span>📅 प्रकाशित/अद्यतन: <time datetime="2026-12-13T11:30:00+05:30">13 दिसंबर 2026, 11:30 AM
-              IST</time></span>
+          <span>📅 अद्यतन: <time datetime="2026-12-13T12:40:00+05:30">13 दिसंबर 2026, IST</time></span>
           <span>⏱️ पढ़ने का समय: ~8 मिनट</span>
           <span class="ck-badge b-amber">कैंप 14–15 दिसंबर से</span>
         </div>
@@ -779,14 +1121,17 @@
         </div>
 
         <!-- 16. Optimized LCP Feature Image -->
-        <picture>
-          <source type="image/webp"
-            srcset="../images/cm-kamal-yojana-up-2026-1200x630.webp 1200w, ../images/cm-kamal-yojana-up-2026.webp 1600w"
-            sizes="(max-width: 960px) 100vw, 820px">
-          <img src="../images/cm-kamal-yojana-up-2026.webp"
-            alt="उत्तर प्रदेश मुख्यमंत्री कमल योजना 2026 — ग्रामीण व शहरी महिला स्वरोजगार सहायता" width="1600"
-            height="900" class="ck-hero-img" fetchpriority="high" decoding="async">
-        </picture>
+        <figure class="ck-figure">
+          <picture>
+            <source type="image/webp"
+              srcset="../images/cm-kamal-yojana-up-2026-1200x630.webp 1200w, ../images/cm-kamal-yojana-up-2026.webp 1600w"
+              sizes="(max-width: 960px) 100vw, 820px">
+            <img src="../images/cm-kamal-yojana-up-2026.webp"
+              alt="उत्तर प्रदेश मुख्यमंत्री कमल योजना 2026 — ग्रामीण व शहरी महिला स्वरोजगार सहायता" width="1600"
+              height="900" class="ck-hero-img" fetchpriority="high" decoding="async">
+          </picture>
+          <figcaption class="ck-figcaption">प्रतीकात्मक चित्र: उत्तर प्रदेश में महिलाओं को सूक्ष्म उद्यम और स्वरोजगार के लिए वित्तीय संबल।</figcaption>
+        </figure>
 
         <!-- Mobile Collapsible TOC -->
         <details class="ck-mobile-toc ck-toc no-print">
@@ -808,7 +1153,7 @@
         </details>
 
         <!-- 3. नवीनतम अपडेट -->
-        <section id="latest-update">
+        <section id="latest-update" class="ck-reveal">
           <h2>नवीनतम अपडेट (13 दिसंबर 2026 तक की स्थिति)</h2>
           <div class="ck-box">
             <p style="margin-top:0;">
@@ -831,16 +1176,16 @@
 
         <!-- 5. Quick Jumps -->
         <div class="ck-jumps no-print" aria-label="Quick navigation">
-          <a href="#eligibility">पात्रता</a>
-          <a href="#documents">दस्तावेज</a>
-          <a href="#application-process">आवेदन प्रक्रिया</a>
-          <a href="#application-form">फॉर्म PDF</a>
-          <a href="#government-order">शासनादेश</a>
-          <a href="#latest-update">ताज़ा अपडेट</a>
+          <a href="#eligibility-checker">⚡ पात्रता जाँचें</a>
+          <a href="#documents">📋 दस्तावेज चेकलिस्ट</a>
+          <a href="#application-process">📝 आवेदन प्रक्रिया</a>
+          <a href="#application-form">📄 फॉर्म PDF</a>
+          <a href="#government-order">🏛️ शासनादेश</a>
+          <a href="#latest-update">🔔 ताज़ा अपडेट</a>
         </div>
 
         <!-- 4. योजना एक नज़र में + 6. क्या है? + 7. उद्देश्य -->
-        <section id="overview">
+        <section id="overview" class="ck-reveal">
           <h2>मुख्यमंत्री कमल योजना क्या है? (योजना एक नज़र में)</h2>
           <p><strong>CM KAMAL</strong> का पूरा नाम <strong>मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना</strong> है।
             इसका मुख्य उद्देश्य उत्तर प्रदेश की ग्रामीण और शहरी महिलाओं को छोटे व्यवसाय, सिलाई-कढ़ाई, डेयरी, कृषि-आधारित
@@ -861,61 +1206,47 @@
           <div class="ck-table-wrap">
             <table class="ck-table">
               <tbody>
-                <tr>
-                  <th>योजना का नाम</th>
-                  <td>मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM KAMAL Yojana)</td>
-                </tr>
-                <tr>
-                  <th>राज्य</th>
-                  <td>उत्तर प्रदेश (सभी 75 जनपद)</td>
-                </tr>
-                <tr>
-                  <th>नोडल विभाग</th>
-                  <td>महिला एवं बाल विकास विभाग (UP) एवं स्थानीय ग्राम/शहरी प्रशासन</td>
-                </tr>
-                <tr>
-                  <th>मुख्य उद्देश्य</th>
-                  <td>महिलाओं में स्वरोजगार, कौशल विकास और सूक्ष्म उद्यमिता को बढ़ावा देना</td>
-                </tr>
-                <tr>
-                  <th>लक्षित लाभार्थी</th>
-                  <td>प्रथम चरण में लगभग 3 करोड़ महिलाएँ (मीडिया रिपोर्टेड)</td>
-                </tr>
-                <tr>
-                  <th>अनुदान सहायता (Grant)</th>
-                  <td>कुल ₹20,000 (दो किस्तों में ₹10,000 + ₹10,000)</td>
-                </tr>
-                <tr>
-                  <th>ऋण सुविधा (Loan)</th>
-                  <td>₹5 लाख से ₹10 लाख तक ब्याज-मुक्त व गारंटी-मुक्त बैंक ऋण</td>
-                </tr>
-                <tr>
-                  <th>भुगतान माध्यम</th>
-                  <td>DBT द्वारा आधार-सीडेड बैंक खाते में</td>
-                </tr>
-                <tr>
-                  <th>आवेदन कैंप तिथियाँ</th>
-                  <td>14–15 दिसंबर 2026 एवं 21–22 दिसंबर 2026 (प्रथम चरण लक्ष्य)</td>
-                </tr>
-                <tr>
-                  <th>आवेदन शुल्क</th>
-                  <td>निःशुल्क (आवेदक के लिए कोई सरकारी फीस नहीं)</td>
-                </tr>
-                <tr>
-                  <th>आधिकारिक पोर्टल स्थिति</th>
-                  <td><span class="ck-badge b-amber">अलग पब्लिक पोर्टल अभी प्रतीक्षित (संदर्भ: up.gov.in)</span></td>
-                </tr>
+                <tr><th>योजना का नाम</th><td>मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM KAMAL Yojana)</td></tr>
+                <tr><th>राज्य</th><td>उत्तर प्रदेश (सभी 75 जनपद)</td></tr>
+                <tr><th>नोडल विभाग</th><td>महिला एवं बाल विकास विभाग (UP) एवं स्थानीय ग्राम/शहरी प्रशासन</td></tr>
+                <tr><th>मुख्य उद्देश्य</th><td>महिलाओं में स्वरोजगार, कौशल विकास और सूक्ष्म उद्यमिता को बढ़ावा देना</td></tr>
+                <tr><th>लक्षित लाभार्थी</th><td>प्रथम चरण में लगभग 3 करोड़ महिलाएँ (मीडिया रिपोर्टेड)</td></tr>
+                <tr><th>अनुदान सहायता (Grant)</th><td>कुल ₹20,000 (दो किस्तों में ₹10,000 + ₹10,000)</td></tr>
+                <tr><th>ऋण सुविधा (Loan)</th><td>₹5 लाख से ₹10 लाख तक ब्याज-मुक्त व गारंटी-मुक्त बैंक ऋण</td></tr>
+                <tr><th>भुगतान माध्यम</th><td>DBT द्वारा आधार-सीडेड बैंक खाते में</td></tr>
+                <tr><th>आवेदन कैंप तिथियाँ</th><td>14–15 दिसंबर 2026 एवं 21–22 दिसंबर 2026 (प्रथम चरण लक्ष्य)</td></tr>
+                <tr><th>आवेदन शुल्क</th><td>निःशुल्क (आवेदक के लिए कोई सरकारी फीस नहीं)</td></tr>
+                <tr><th>आधिकारिक पोर्टल स्थिति</th><td><span class="ck-badge b-amber">अलग पब्लिक पोर्टल अभी प्रतीक्षित (संदर्भ: up.gov.in)</span></td></tr>
               </tbody>
             </table>
           </div>
         </section>
 
-        <!-- 8. कितना पैसा मिलेगा? -->
-        <section id="benefits">
+        <!-- 8. कितना पैसा मिलेगा? (Bento Cards + Table) -->
+        <section id="benefits" class="ck-reveal">
           <h2>कितना पैसा मिलेगा? (दोनों किस्तें और ₹10 लाख ऋण की शर्तें)</h2>
           <p>कैबिनेट स्वीकृति से जुड़ी प्रमुख मीडिया रिपोर्ट्स (The Hindu, Indian Express, Jagran, Prabhat Khabar) के
             अनुसार वित्तीय सहायता दो भागों में विभाजित है—यह ध्यान रखना जरूरी है कि <strong>सभी को एकमुश्त ₹20,000 नहीं
               मिलेंगे</strong>:</p>
+
+          <div class="ck-bento-3">
+            <div class="ck-bento-card">
+              <span class="ck-bento-tag">चरण 1 • प्रारंभिक अनुदान</span>
+              <div class="ck-bento-num">₹10,000</div>
+              <p>पहली किस्त के रूप में सीधे DBT से बैंक खाते में (लक्ष्य: 25 दिसंबर 2026 से पूर्व)।</p>
+            </div>
+            <div class="ck-bento-card navy">
+              <span class="ck-bento-tag">चरण 2 • प्रशिक्षण बाद अनुदान</span>
+              <div class="ck-bento-num">₹10,000</div>
+              <p>कौशल प्रशिक्षण पूर्ण करने और व्यवसाय के लिए बैंक ऋण स्वीकृति के बाद देय।</p>
+            </div>
+            <div class="ck-bento-card gold">
+              <span class="ck-bento-tag">चरण 3 • व्यवसाय विस्तार ऋण</span>
+              <div class="ck-bento-num">₹5–10 लाख</div>
+              <p>ब्याज-मुक्त व गारंटी-मुक्त बैंक ऋण (व्यवसाय चयन और बैंक स्वीकृति के अधीन)।</p>
+            </div>
+          </div>
+
           <div class="ck-table-wrap">
             <table class="ck-table">
               <thead>
@@ -950,7 +1281,7 @@
         </section>
 
         <!-- 9. पात्रता & 10. Verified Exclusions -->
-        <section id="eligibility">
+        <section id="eligibility" class="ck-reveal">
           <h2>पात्रता एवं अपात्रता (Eligibility &amp; Exclusions)</h2>
           <div class="ck-table-wrap">
             <table class="ck-table">
@@ -1009,7 +1340,7 @@
         </section>
 
         <!-- 11. Interactive Preliminary Eligibility Checker -->
-        <section id="eligibility-checker">
+        <section id="eligibility-checker" class="ck-reveal">
           <h2>प्रारंभिक पात्रता जांचें (Interactive Eligibility Checker)</h2>
           <div class="ck-box no-print" id="checkerBox">
             <p style="font-size:14px; margin-top:0; color:var(--ck-muted);">यह टूल केवल प्रकाशित मीडिया/कैबिनेट नियमों
@@ -1057,7 +1388,7 @@
         </section>
 
         <!-- 12. Documents & Interactive Checklist -->
-        <section id="documents">
+        <section id="documents" class="ck-reveal">
           <h2>जरूरी दस्तावेज और इंटरैक्टिव चेकलिस्ट</h2>
           <p>14–15 दिसंबर या 21–22 दिसंबर के कैंप में जाने से पहले अपने दस्तावेज़ों को चार श्रेणियों में तैयार रखें:</p>
           <ul>
@@ -1098,60 +1429,40 @@
           </div>
         </section>
 
-        <!-- 13. Important Dates (Live Asia/Kolkata Tracker) -->
-        <section id="important-dates">
+        <!-- 13. Important Dates (Visual Timeline + Live Asia/Kolkata Tracker) -->
+        <section id="important-dates" class="ck-reveal">
           <h2>महत्वपूर्ण तिथियाँ (Live Asia/Kolkata Status)</h2>
           <div class="ck-info" id="istDateTracker">
             <strong>आज की तिथि (IST):</strong> <span id="istToday">13 दिसंबर 2026</span> — <span
               id="istStatusText">प्रथम चरण कैंप स्थिति लोड हो रही है...</span>
           </div>
-          <div class="ck-table-wrap">
-            <table class="ck-table">
-              <thead>
-                <tr>
-                  <th>चरण / घटना</th>
-                  <th>तिथि</th>
-                  <th>स्थिति</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>योजना की घोषणा</td>
-                  <td>11 दिसंबर 2026</td>
-                  <td><span class="ck-badge b-green">पूर्ण</span></td>
-                </tr>
-                <tr>
-                  <td>UP कैबिनेट स्वीकृति</td>
-                  <td>12 दिसंबर 2026</td>
-                  <td><span class="ck-badge b-green">पूर्ण</span></td>
-                </tr>
-                <tr>
-                  <td>प्रथम पंजीकरण कैंप विंडो</td>
-                  <td>14–15 दिसंबर 2026</td>
-                  <td id="w1Badge"><span class="ck-badge b-amber">आगामी</span></td>
-                </tr>
-                <tr>
-                  <td>द्वितीय पंजीकरण कैंप विंडो</td>
-                  <td>21–22 दिसंबर 2026</td>
-                  <td id="w2Badge"><span class="ck-badge b-amber">आगामी</span></td>
-                </tr>
-                <tr>
-                  <td>पहली किस्त (₹10,000) लक्ष्य</td>
-                  <td>25 दिसंबर 2026 से पूर्व</td>
-                  <td><span class="ck-badge b-amber">लक्षित</span></td>
-                </tr>
-                <tr>
-                  <td>ऑनलाइन पब्लिक पोर्टल / GO PDF</td>
-                  <td>अभी जारी नहीं</td>
-                  <td><span class="ck-badge b-amber">प्रतीक्षित</span></td>
-                </tr>
-              </tbody>
-            </table>
+
+          <div class="ck-timeline">
+            <div class="ck-tl-item">
+              <span class="ck-tl-dot done" aria-hidden="true"></span>
+              <div class="ck-tl-head"><strong>योजना की घोषणा एवं कैबिनेट स्वीकृति</strong><span class="ck-badge b-green">पूर्ण</span></div>
+              <div style="font-size:14px; color:var(--ck-muted);">11 दिसंबर 2026 को घोषणा तथा 12 दिसंबर 2026 को UP कैबिनेट द्वारा अनुमोदन।</div>
+            </div>
+            <div class="ck-tl-item">
+              <span class="ck-tl-dot upcoming" id="tlW1Dot" aria-hidden="true"></span>
+              <div class="ck-tl-head"><strong>प्रथम पंजीकरण कैंप विंडो (14–15 दिसंबर 2026)</strong><span id="w1Badge"><span class="ck-badge b-amber">आगामी</span></span></div>
+              <div style="font-size:14px; color:var(--ck-muted);">ग्राम सचिवालय, CSC एवं नगर निकाय स्तर पर ऑफलाइन आवेदन कैंप।</div>
+            </div>
+            <div class="ck-tl-item">
+              <span class="ck-tl-dot upcoming" id="tlW2Dot" aria-hidden="true"></span>
+              <div class="ck-tl-head"><strong>द्वितीय पंजीकरण कैंप विंडो (21–22 दिसंबर 2026)</strong><span id="w2Badge"><span class="ck-badge b-amber">आगामी</span></span></div>
+              <div style="font-size:14px; color:var(--ck-muted);">छूटे हुए आवेदकों के लिए दूसरे चरण के कैंप एवं फॉर्म संग्रह।</div>
+            </div>
+            <div class="ck-tl-item" style="margin-bottom:0;">
+              <span class="ck-tl-dot upcoming" aria-hidden="true"></span>
+              <div class="ck-tl-head"><strong>पहली किस्त (₹10,000) DBT लक्ष्य (25 दिसंबर 2026 से पूर्व)</strong><span class="ck-badge b-amber">लक्षित</span></div>
+              <div style="font-size:14px; color:var(--ck-muted);">सत्यापित लाभार्थियों के आधार-लिंक्ड बैंक खातों में प्रथम किस्त अंतरण का लक्ष्य।</div>
+            </div>
           </div>
         </section>
 
         <!-- 14 & 15. आवेदन प्रक्रिया + ग्राम पंचायत में फॉर्म -->
-        <section id="application-process">
+        <section id="application-process" class="ck-reveal">
           <h2>आवेदन कैसे करें? (ग्रामीण, शहरी, SHG व CSC प्रक्रिया)</h2>
           <p>वर्तमान स्थिति (13 दिसंबर 2026) के अनुसार यह योजना <strong>ऑफलाइन व स्थानीय प्रशासनिक कैंप मॉडल</strong> के
             माध्यम से शुरू की जा रही है:</p>
@@ -1176,7 +1487,7 @@
         </section>
 
         <!-- 16 & 17. Official PDF Center & Official Website -->
-        <section id="application-form">
+        <section id="application-form" class="ck-reveal">
           <h2>फॉर्म PDF और आधिकारिक वेबसाइट (Verified Document Center)</h2>
           <div id="official-website" class="ck-warn">
             <strong>⚠️ फर्जी वेबसाइट्स से सावधान:</strong> अभी तक उत्तर प्रदेश सरकार ने मुख्यमंत्री कमल योजना के लिए
@@ -1219,7 +1530,7 @@
         </section>
 
         <!-- 18, 19, 20. Status, List, Installments -->
-        <section id="payment-status">
+        <section id="payment-status" class="ck-reveal">
           <h2>आवेदन स्टेटस, लाभार्थी सूची और किस्त कब आएगी?</h2>
           <h3 id="beneficiary-list">स्टेटस और लाभार्थी सूची (Privacy-Safe Guide)</h3>
           <p>जब तक अलग पोर्टल लॉन्च नहीं होता, आवेदन की स्थिति की पुष्टि आपके ग्राम सचिवालय या ब्लॉक/नगर निकाय कार्यालय
@@ -1235,7 +1546,7 @@
         </section>
 
         <!-- 21 & 22. Mistakes, Grievance, Fraud -->
-        <section id="helpline">
+        <section id="helpline" class="ck-reveal">
           <h2>सामान्य गलतियाँ, शिकायत (Grievance) और फ्रॉड से बचाव</h2>
           <ul>
             <li><strong>DBT / NPCI विफलता:</strong> यदि बैंक खाते में आधार NPCI से मैप नहीं है, तो पैसा अटक सकता है।
@@ -1252,7 +1563,7 @@
         </section>
 
         <!-- 23 & 24. Government Orders & Update Log -->
-        <section id="government-order">
+        <section id="government-order" class="ck-reveal">
           <h2>शासनादेश व अपडेट लॉग (Update History)</h2>
           <p>12 दिसंबर 2026 की कैबिनेट स्वीकृति के बाद विस्तृत विभागीय शासनादेश (GO) जारी होने की प्रक्रिया में है। जैसे
             ही <code>shasanadesh.up.gov.in</code> या <code>up.gov.in</code> पर आधिकारिक PDF अपलोड होगा, इस सेक्शन में
@@ -1264,7 +1575,7 @@
         </section>
 
         <!-- 25. Search-Driven FAQ -->
-        <section id="faq">
+        <section id="faq" class="ck-reveal">
           <h2>अक्सर पूछे जाने वाले प्रश्न (FAQ)</h2>
           <details class="ck-faq">
             <summary>1. क्या सभी महिलाओं को ₹20,000 एक साथ मिलेंगे?</summary>
@@ -1299,7 +1610,7 @@
         </section>
 
         <!-- 26. Sources -->
-        <section id="sources">
+        <section id="sources" class="ck-reveal">
           <h2>स्रोत एवं संदर्भ (Verified Sources)</h2>
           <ul>
             <li><a
@@ -1320,7 +1631,7 @@
         </section>
 
         <!-- 27. Related Useful Services -->
-        <section>
+        <section class="ck-reveal">
           <h2>संबंधित उपयोगी टूल्स एवं योजनाएँ</h2>
           <div style="display:flex; flex-wrap:wrap; gap:10px;">
             <a href="../check-pmkisan-pension-status.html" class="ck-btn ck-rel">💰 PFMS DBT स्टेटस चेक गाइड</a>
@@ -1333,15 +1644,15 @@
         </section>
 
         <!-- 28. Footer Disclosure -->
-        <div class="ck-disclosure-top" style="margin-top:20px; margin-bottom:0;">
+        <div class="ck-disclosure-top" style="margin-top:22px; margin-bottom:0;">
           <strong>अस्वीकरण:</strong> GP Sahayak एक स्वतंत्र सूचनात्मक वेबसाइट है। यह उत्तर प्रदेश सरकार की आधिकारिक
           वेबसाइट नहीं है। अंतिम पात्रता और आवेदन के लिए संबंधित विभाग के आधिकारिक निर्देश देखें।
         </div>
       </article>
 
-      <!-- Desktop Sticky Sidebar -->
+      <!-- Desktop Sticky Scroll-Spy Sidebar -->
       <aside class="ck-sidebar no-print">
-        <nav class="ck-toc ck-toc-desktop" aria-label="Table of contents">
+        <nav class="ck-toc ck-toc-desktop" id="desktopToc" aria-label="Table of contents">
           <h3>📑 विषय सूची</h3>
           <a href="#latest-update">नवीनतम अपडेट</a>
           <a href="#overview">योजना एक नज़र में</a>
@@ -1371,6 +1682,8 @@
     </div>
   </main>
 
+  <button type="button" class="ck-top-btn no-print" id="backToTopBtn" aria-label="ऊपर जाएँ">↑ ऊपर जाएँ</button>
+
   <footer class="premium-footer no-print">
     <div class="footer-bottom"
       style="max-width:var(--maxw); margin:0 auto; padding:18px 16px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
@@ -1398,12 +1711,59 @@
       }
       trackOnce('scheme_page_view');
 
-      // Scroll depth 50 & 90
-      window.addEventListener('scroll', function () {
+      // GPU Reading Progress Bar + Back-to-Top + Scroll Depth Analytics
+      const progressBar = document.getElementById('ckProgressBar');
+      const topBtn = document.getElementById('backToTopBtn');
+      let ticking = false;
+      function onScrollUpdate() {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = docH > 0 ? Math.min(1, Math.max(0, window.scrollY / docH)) : 0;
+        if (progressBar) progressBar.style.transform = `scaleX(${ratio})`;
+        if (topBtn) topBtn.classList.toggle('show', window.scrollY > 450);
+
         const pct = ((window.scrollY + window.innerHeight) / document.documentElement.scrollHeight) * 100;
         if (pct >= 50) trackOnce('scroll_50');
         if (pct >= 90) trackOnce('scroll_90');
+        ticking = false;
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(onScrollUpdate);
+        }
       }, { passive: true });
+
+      if (topBtn) {
+        topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+      }
+
+      // Progressive Reveal + Scroll-Spy Active TOC Link
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('ck-anim-ready');
+        const revealObs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+        document.querySelectorAll('.ck-reveal').forEach(sec => revealObs.observe(sec));
+      }
+
+      const tocLinks = document.querySelectorAll('#desktopToc a');
+      if ('IntersectionObserver' in window && tocLinks.length) {
+        const spyObs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+            }
+          });
+        }, { rootMargin: '-20% 0px -65% 0px' });
+        document.querySelectorAll('article section[id]').forEach(sec => spyObs.observe(sec));
+      }
 
       // Share / Copy / Print
       document.getElementById('waShareBtn').addEventListener('click', () => track('whatsapp_share'));
@@ -1483,11 +1843,14 @@
       const statusEl = document.getElementById('istStatusText');
       const w1 = document.getElementById('w1Badge');
       const w2 = document.getElementById('w2Badge');
+      const tlW1Dot = document.getElementById('tlW1Dot');
+      const tlW2Dot = document.getElementById('tlW2Dot');
       if (ymd < 20261214) {
         statusEl.textContent = 'प्रथम पंजीकरण कैंप 14–15 दिसंबर 2026 से शुरू होंगे।';
       } else if (ymd <= 20261215) {
         statusEl.textContent = 'प्रथम पंजीकरण कैंप विंडो (14–15 दिसंबर) आज सक्रिय है।';
         w1.innerHTML = '<span class="ck-badge b-green">चालू (Open)</span>';
+        if (tlW1Dot) tlW1Dot.className = 'ck-tl-dot done';
       } else if (ymd < 20261221) {
         statusEl.textContent = 'प्रथम कैंप विंडो समाप्त; द्वितीय विंडो 21–22 दिसंबर 2026 को होगी।';
         w1.innerHTML = '<span class="ck-badge b-red">समाप्त</span>';
@@ -1495,6 +1858,7 @@
         statusEl.textContent = 'द्वितीय पंजीकरण कैंप विंडो (21–22 दिसंबर) आज सक्रिय है।';
         w1.innerHTML = '<span class="ck-badge b-red">समाप्त</span>';
         w2.innerHTML = '<span class="ck-badge b-green">चालू (Open)</span>';
+        if (tlW2Dot) tlW2Dot.className = 'ck-tl-dot done';
       } else {
         statusEl.textContent = 'प्रारंभिक दिसंबर कैंप तिथियाँ समाप्त; अगले विभागीय आदेश की जाँच करें।';
         w1.innerHTML = '<span class="ck-badge b-red">समाप्त</span>';
