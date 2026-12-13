@@ -1,0 +1,61 @@
+{
+  "slug": "cm-kamal-yojana",
+  "url": "https://gpsahayak.in/cm-kamal-yojana/",
+  "nameHi": "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना",
+  "shortName": "CM KAMAL Yojana UP",
+  "state": "Uttar Pradesh",
+  "department": "महिला एवं बाल विकास विभाग (Women & Child Development Department, UP) एवं स्थानीय प्रशासन (ग्राम सचिवालय / नगर निकाय)",
+  "status": "camps_scheduled",
+  "statusLabelHi": "कैबिनेट स्वीकृत — प्रथम चरण ऑफलाइन कैंप 14–15 दिसंबर 2026",
+  "verifiedAt": "2026-12-13T11:25:00+05:30",
+  "publishedAt": "2026-12-13T11:30:00+05:30",
+  "modifiedAt": "2026-12-13T11:30:00+05:30",
+  "dates": {
+    "announced": "2026-12-11",
+    "cabinetApproved": "2026-12-12",
+    "window1Start": "2026-12-14",
+    "window1End": "2026-12-15",
+    "window2Start": "2026-12-21",
+    "window2End": "2026-12-22",
+    "firstInstallmentTarget": "2026-12-25"
+  },
+  "benefits": {
+    "totalGrantInr": 20000,
+    "installment1Inr": 10000,
+    "installment2Inr": 10000,
+    "loanMinInr": 500000,
+    "loanMaxInr": 1000000,
+    "loanTerms": "ब्याज मुक्त एवं गारंटी मुक्त (Interest-free & Collateral-free)",
+    "targetBeneficiaries": "प्रथम चरण में लगभग 3 करोड़ महिलाएँ",
+    "paymentMode": "DBT (आधार-लिंक्ड बैंक खाते में)"
+  },
+  "eligibility": {
+    "gender": "केवल महिला",
+    "residence": "उत्तर प्रदेश की स्थायी निवासी एवं UP मतदाता सूची (Voter List) में नाम",
+    "ageMin": 18,
+    "ageMax": 60,
+    "ageCutoffDate": "2027-01-01",
+    "familyLimit": "एक परिवार से एक महिला",
+    "exclusions": [
+      "केंद्र/राज्य सरकार या PSU की नियमित (स्थायी) कर्मचारी",
+      "स्थायी सरकारी कर्मचारी की पत्नी",
+      "आयकरदाता (आवेदिका या पति)",
+      "निर्वाचित जनप्रतिनिधि या उनकी पत्नी"
+    ],
+    "contractualNote": "आशा, आंगनवाड़ी, SHG सदस्य व संविदा/मानदेय कर्मी स्थायी सरकारी कर्मचारी की श्रेणी में नहीं आते; अंतिम पुष्टि आधिकारिक शासनादेश व जिला सत्यापन के अधीन है।"
+  },
+  "application": {
+    "mode": "ऑफलाइन / स्थानीय कैंप (ग्राम सचिवालय, CSC एवं शहरी निकाय)",
+    "fee": "निःशुल्क (आवेदक के लिए कोई सरकारी शुल्क नहीं; ऑपरेटर/सहायक प्रोत्साहन ₹25 प्रति फॉर्म शासन द्वारा देय रिपोर्टेड)",
+    "officialPortalStatus": "अभी कोई अलग ऑनलाइन पब्लिक पोर्टल या टोल-फ्री हेल्पलाइन लॉन्च नहीं हुई है। फर्जी वेबसाइट्स से सावधान रहें।",
+    "officialReferenceUrl": "https://up.gov.in"
+  },
+  "citations": [
+    { "publisher": "The Hindu / Indian Express / Times of India", "date": "2026-12-12", "note": "UP Cabinet approval of CM KAMAL Yojana, ₹20,000 grant in 2 instalments, ₹5-10 lakh loan, 3 crore women target." },
+    { "publisher": "Jagran Josh / Hindustan Times / Prabhat Khabar", "date": "2026-12-12", "note": "18-60 age as of 1 Jan 2027, 14-15 Dec & 21-22 Dec 2026 camp windows, 1st instalment target before 25 Dec 2026." },
+    { "publisher": "The Quint / GovtSchemes / Amar Ujala", "date": "2026-12-12", "note": "Women & Child Development Department oversight, Gram Sachivalaya/CSC/ULB offline camps, no standalone portal yet." }
+  ],
+  "history": [
+    { "date": "2026-12-13", "change": "प्रारंभिक सत्यापित गाइड, पात्रता चेकर, दस्तावेज़ चेकलिस्ट और 14–15 व 21–22 दिसंबर कैंप समय-सारणी प्रकाशित।" }
+  ]
+}
