@@ -47,7 +47,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
 
@@ -80,8 +80,17 @@
     body {
       background: linear-gradient(180deg, #f1f5f9 0%, #f8fafc 320px, #f8fafc 100%);
       color: var(--ck-text);
-      font-family: 'Noto Sans Devanagari', 'Poppins', system-ui, sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
       margin: 0;
+    }
+
+    .ck-article h1,
+    .ck-article h2 {
+      font-family: 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', serif;
+      letter-spacing: 0.005em;
     }
 
     /* Top GPU Reading Progress Bar */
@@ -418,28 +427,49 @@
     }
 
     .ck-article h2 {
-      font-size: 21px;
+      font-size: 23px;
       color: var(--ck-navy);
-      margin: 34px 0 14px;
-      padding-left: 13px;
+      margin: 36px 0 14px;
+      padding-left: 14px;
       border-left: 4px solid var(--ck-teal);
-      line-height: 1.35;
-      font-weight: 800;
+      line-height: 1.42;
+      font-weight: 700;
     }
 
     .ck-article h3 {
-      font-size: 17.5px;
+      font-size: 18px;
       color: #0f172a;
-      margin: 22px 0 9px;
+      margin: 24px 0 10px;
       font-weight: 700;
+      line-height: 1.45;
     }
 
     .ck-article p,
     .ck-article li {
       font-size: 17px;
-      line-height: 1.82;
+      line-height: 1.9;
       color: #334155;
       overflow-wrap: anywhere;
+    }
+
+    .ck-article > section > p,
+    .ck-article > section > ul,
+    .ck-article > section > ol {
+      max-width: 72ch;
+    }
+
+    .ck-article li::marker {
+      color: var(--ck-teal);
+      font-weight: 700;
+    }
+
+    .ck-article code {
+      background: #f1f5f9;
+      color: var(--ck-navy);
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      font-weight: 600;
     }
 
     .ck-article a,
