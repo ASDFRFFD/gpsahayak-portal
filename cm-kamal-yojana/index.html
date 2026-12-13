@@ -114,6 +114,24 @@
       padding: 18px 16px 56px;
     }
 
+    .ck-ico {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      vertical-align: middle;
+    }
+
+    .ck-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
     /* Non-Affiliation Disclosure */
     .ck-disclosure-top {
       background: #fffbeb;
@@ -1069,17 +1087,17 @@
         </div>
       </a>
       <div class="ck-header-actions" style="display:flex; gap:10px; align-items:center;">
-        <a href="../index.html" class="ck-btn">🏠 होम</a>
-        <a href="../gram-panchayat-yojana-list.html" class="ck-btn">📋 सभी योजनाएं</a>
+        <a href="../index.html" class="ck-btn"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> होम</a>
+        <a href="../gram-panchayat-yojana-list.html" class="ck-btn"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg> सभी योजनाएं</a>
       </div>
     </div>
   </header>
 
   <main class="ck-wrap">
     <!-- 28. Top Non-Affiliation Disclosure -->
-    <div class="ck-disclosure-top" role="note">
-      <strong>⚠️ महत्वपूर्ण सूचना:</strong> GP Sahayak एक स्वतंत्र सूचनात्मक वेबसाइट है। यह उत्तर प्रदेश सरकार की
-      आधिकारिक वेबसाइट नहीं है। अंतिम पात्रता और आवेदन के लिए संबंधित विभाग के आधिकारिक निर्देश देखें।
+    <div class="ck-disclosure-top" role="note" style="display:flex; align-items:flex-start; gap:10px;">
+      <svg class="ck-ico" style="margin-top:2px; color:#b45309;" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <div><strong>महत्वपूर्ण सूचना:</strong> GP Sahayak एक स्वतंत्र सूचनात्मक वेबसाइट है। यह उत्तर प्रदेश सरकार की आधिकारिक वेबसाइट नहीं है। अंतिम पात्रता और आवेदन के लिए संबंधित विभाग के आधिकारिक निर्देश देखें।</div>
     </div>
 
     <!-- 1. Breadcrumb -->
@@ -1130,19 +1148,17 @@
         </p>
 
         <div class="ck-meta-bar">
-          <span>✍️ लेखक: <a href="../about.html" style="color:var(--ck-teal); font-weight:700;">GP Sahayak Editorial
-              Desk</a></span>
-          <span>✅ सत्यापित अपडेट: <time datetime="2026-12-13T12:40:00+05:30">13 दिसंबर 2026, 12:40 PM IST</time></span>
-          <span>⏱️ पढ़ने का समय: ~8 मिनट</span>
+          <span class="ck-meta-item"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> लेखक: <a href="../about.html" style="color:var(--ck-teal); font-weight:700;">GP Sahayak Editorial Desk</a></span>
+          <span class="ck-meta-item"><svg class="ck-ico" style="color:#15803d;" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> सत्यापित अपडेट: <time datetime="2026-12-13T12:40:00+05:30">13 दिसंबर 2026, 12:40 PM IST</time></span>
+          <span class="ck-meta-item"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> पढ़ने का समय: ~8 मिनट</span>
           <span class="ck-badge b-amber">कैंप 14–15 दिसंबर से</span>
         </div>
 
         <div class="ck-share-row no-print">
           <a id="waShareBtn" class="ck-btn ck-btn-wa" target="_blank" rel="noopener noreferrer"
-            href="https://wa.me/?text=CM%20Kamal%20Yojana%20UP%202026%20%E2%80%94%20%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BE%2C%20%E2%82%B920%2C000%20%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%2014%E2%80%9315%20%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0%20%E0%A4%95%E0%A5%88%E0%A4%82%E0%A4%AA%20%E0%A4%97%E0%A4%BE%E0%A4%87%E0%A4%A1%3A%20https%3A%2F%2Fgpsahayak.in%2Fcm-kamal-yojana%2F">WhatsApp
-            पर शेयर करें</a>
-          <button type="button" class="ck-btn" id="copyLinkBtn">🔗 लिंक कॉपी करें</button>
-          <button type="button" class="ck-btn" id="printBtn">🖨️ चेकलिस्ट प्रिंट करें</button>
+            href="https://wa.me/?text=CM%20Kamal%20Yojana%20UP%202026%20%E2%80%94%20%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BE%2C%20%E2%82%B920%2C000%20%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A4%BE%20%E0%A4%94%E0%A4%B0%2014%E2%80%9315%20%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0%20%E0%A4%95%E0%A5%88%E0%A4%82%E0%A4%AA%20%E0%A4%97%E0%A4%BE%E0%A4%87%E0%A4%A1%3A%20https%3A%2F%2Fgpsahayak.in%2Fcm-kamal-yojana%2F"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg> WhatsApp पर शेयर करें</a>
+          <button type="button" class="ck-btn" id="copyLinkBtn"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> लिंक कॉपी करें</button>
+          <button type="button" class="ck-btn" id="printBtn"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> चेकलिस्ट प्रिंट करें</button>
         </div>
 
         <!-- 16. Optimized LCP Feature Image -->
@@ -1160,8 +1176,7 @@
 
         <!-- Mobile Collapsible TOC -->
         <details class="ck-mobile-toc ck-toc no-print">
-          <summary style="font-weight:700; cursor:pointer; color:var(--ck-navy);">📑 इस गाइड में क्या-क्या है (विषय सूची
-            खोलें)</summary>
+          <summary style="font-weight:700; cursor:pointer; color:var(--ck-navy); display:flex; align-items:center; gap:8px;"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg> इस गाइड में क्या-क्या है (विषय सूची खोलें)</summary>
           <div style="margin-top:8px;">
             <a href="#latest-update">1. नवीनतम अपडेट</a>
             <a href="#overview">2. योजना एक नज़र में</a>
@@ -1201,12 +1216,12 @@
 
         <!-- 5. Quick Jumps -->
         <div class="ck-jumps no-print" aria-label="Quick navigation">
-          <a href="#eligibility-checker">⚡ पात्रता जाँचें</a>
-          <a href="#documents">📋 दस्तावेज चेकलिस्ट</a>
-          <a href="#application-process">📝 आवेदन प्रक्रिया</a>
-          <a href="#application-form">📄 फॉर्म PDF</a>
-          <a href="#government-order">🏛️ शासनादेश</a>
-          <a href="#latest-update">🔔 ताज़ा अपडेट</a>
+          <a href="#eligibility-checker">पात्रता जाँचें</a>
+          <a href="#documents">दस्तावेज चेकलिस्ट</a>
+          <a href="#application-process">आवेदन प्रक्रिया</a>
+          <a href="#application-form">फॉर्म PDF</a>
+          <a href="#government-order">शासनादेश</a>
+          <a href="#latest-update">ताज़ा अपडेट</a>
         </div>
 
         <!-- 4. योजना एक नज़र में + 6. क्या है? + 7. उद्देश्य -->
@@ -1428,7 +1443,7 @@
 
           <div class="ck-box" id="docChecklistBox">
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-              <strong>📋 मेरी दस्तावेज़ तैयारी चेकलिस्ट</strong>
+              <strong style="display:inline-flex; align-items:center; gap:7px;"><svg class="ck-ico" style="color:var(--ck-teal);" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg> मेरी दस्तावेज़ तैयारी चेकलिस्ट</strong>
               <span id="docProgressText" style="font-size:13px; font-weight:700; color:var(--ck-teal);">0 / 6
                 तैयार</span>
             </div>
@@ -1514,10 +1529,9 @@
         <!-- 16 & 17. Official PDF Center & Official Website -->
         <section id="application-form" class="ck-reveal">
           <h2>फॉर्म PDF और आधिकारिक वेबसाइट (Verified Document Center)</h2>
-          <div id="official-website" class="ck-warn">
-            <strong>⚠️ फर्जी वेबसाइट्स से सावधान:</strong> अभी तक उत्तर प्रदेश सरकार ने मुख्यमंत्री कमल योजना के लिए
-            <strong>कोई अलग .gov.in पोर्टल या मोबाइल ऐप लॉन्च नहीं किया है</strong>। Google पर दिखने वाली निजी `.com` /
-            `.in` वेबसाइट्स पर आधार, OTP या पंजीकरण शुल्क कतई न दें।
+          <div id="official-website" class="ck-warn" style="display:flex; align-items:flex-start; gap:10px;">
+            <svg class="ck-ico" style="margin-top:2px; color:#dc2626;" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <div><strong>फर्जी वेबसाइट्स से सावधान:</strong> अभी तक उत्तर प्रदेश सरकार ने मुख्यमंत्री कमल योजना के लिए <strong>कोई अलग .gov.in पोर्टल या मोबाइल ऐप लॉन्च नहीं किया है</strong>। Google पर दिखने वाली निजी `.com` / `.in` वेबसाइट्स पर आधार, OTP या पंजीकरण शुल्क कतई न दें।</div>
           </div>
           <div class="ck-table-wrap">
             <table class="ck-table">
@@ -1659,12 +1673,11 @@
         <section class="ck-reveal">
           <h2>संबंधित उपयोगी टूल्स एवं योजनाएँ</h2>
           <div style="display:flex; flex-wrap:wrap; gap:10px;">
-            <a href="../check-pmkisan-pension-status.html" class="ck-btn ck-rel">💰 PFMS DBT स्टेटस चेक गाइड</a>
-            <a href="../panchayat-sahayak-image-tools.html" class="ck-btn ck-rel">🖼️ पासपोर्ट फोटो (&lt;50KB)
-              रिसाइज़र</a>
-            <a href="../panchayat-sahayak-pdf-tools.html" class="ck-btn ck-rel">📄 दस्तावेज़ PDF मर्ज/कंप्रेस टूल</a>
-            <a href="../edistrict-swaghoshna-patra.html" class="ck-btn ck-rel">📝 e-District स्वघोषणा-पत्र</a>
-            <a href="../gram-panchayat-yojana-list.html" class="ck-btn ck-rel">🏘️ सभी ग्राम पंचायत योजनाएं</a>
+            <a href="../check-pmkisan-pension-status.html" class="ck-btn ck-rel"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> PFMS DBT स्टेटस चेक गाइड</a>
+            <a href="../panchayat-sahayak-image-tools.html" class="ck-btn ck-rel"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg> पासपोर्ट फोटो (&lt;50KB) रिसाइज़र</a>
+            <a href="../panchayat-sahayak-pdf-tools.html" class="ck-btn ck-rel"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> दस्तावेज़ PDF मर्ज/कंप्रेस टूल</a>
+            <a href="../edistrict-swaghoshna-patra.html" class="ck-btn ck-rel"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> e-District स्वघोषणा-पत्र</a>
+            <a href="../gram-panchayat-yojana-list.html" class="ck-btn ck-rel"><svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg> सभी ग्राम पंचायत योजनाएं</a>
           </div>
         </section>
 
@@ -1678,7 +1691,7 @@
       <!-- Desktop Sticky Scroll-Spy Sidebar -->
       <aside class="ck-sidebar no-print">
         <nav class="ck-toc ck-toc-desktop" id="desktopToc" aria-label="Table of contents">
-          <h3>📑 विषय सूची</h3>
+          <h3 style="display:flex; align-items:center; gap:7px;"><svg class="ck-ico" style="color:var(--ck-teal);" viewBox="0 0 24 24" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg> विषय सूची</h3>
           <a href="#latest-update">नवीनतम अपडेट</a>
           <a href="#overview">योजना एक नज़र में</a>
           <a href="#benefits">₹20,000 + ₹10 लाख ऋण</a>
@@ -1695,7 +1708,7 @@
         </nav>
 
         <div class="ck-toc">
-          <h3>⚡ त्वरित सहायता</h3>
+          <h3 style="display:flex; align-items:center; gap:7px;"><svg class="ck-ico" style="color:var(--ck-saffron);" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> त्वरित सहायता</h3>
           <p style="font-size:13px; color:var(--ck-muted); margin:0 0 10px;">फॉर्म भरने से पहले अपने दस्तावेज़ और फोटो
             साइज तैयार करें:</p>
           <a href="#eligibility-checker" style="font-weight:700; color:var(--ck-teal);">→ पात्रता जाँचें</a>
@@ -1794,9 +1807,10 @@
       document.getElementById('waShareBtn').addEventListener('click', () => track('whatsapp_share'));
       document.getElementById('copyLinkBtn').addEventListener('click', function () {
         navigator.clipboard?.writeText('https://gpsahayak.in/cm-kamal-yojana/');
-        this.textContent = '✅ लिंक कॉपी हो गया';
+        const origHtml = this.innerHTML;
+        this.textContent = 'लिंक कॉपी हो गया ✓';
         track('copy_link');
-        setTimeout(() => { this.textContent = '🔗 लिंक कॉपी करें'; }, 2200);
+        setTimeout(() => { this.innerHTML = origHtml; }, 2200);
       });
       document.getElementById('printBtn').addEventListener('click', () => { track('print_checklist'); window.print(); });
 
