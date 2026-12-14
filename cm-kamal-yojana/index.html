@@ -356,6 +356,28 @@
       border-color: #166534;
     }
 
+    .ck-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 16px;
+    }
+
+    .ck-hero-actions .ck-btn {
+      padding: 11px 18px;
+      font-size: 14.5px;
+      font-weight: 700;
+      border-radius: 10px;
+    }
+
+    .ck-hero-actions-note {
+      width: 100%;
+      font-size: 12.5px;
+      color: #475569;
+      margin: 0;
+    }
+
     /* Framed Hero Image */
     .ck-figure {
       margin: 0 0 20px;
@@ -914,6 +936,7 @@
       .ck-share-row .ck-btn { flex: 1 1 auto; font-size: 13px; padding: 8px 10px; }
       .ck-header-actions { width: 100%; }
       .ck-header-actions .ck-btn { flex: 1; padding: 7px 10px; font-size: 12.5px; }
+      .ck-hero-actions .ck-btn { width: 100%; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1104,6 +1127,17 @@
           <p class="ck-hero-sub">
             उत्तर प्रदेश की पात्र महिलाओं के लिए ₹20,000 स्वरोजगार अनुदान व ₹10 लाख तक ब्याज-मुक्त ऋण की संपूर्ण और प्रमाणित गाइड।
           </p>
+          <div class="ck-hero-actions no-print">
+            <a href="https://cmkamal.up.gov.in/" target="_blank" rel="noopener noreferrer" class="ck-btn ck-btn-primary ck-outbound">
+              <svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span>आधिकारिक वेबसाइट: cmkamal.up.gov.in ↗</span>
+            </a>
+            <a href="https://cmkamal.up.gov.in/Status.aspx" target="_blank" rel="noopener noreferrer" class="ck-btn ck-outbound">
+              <svg class="ck-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <span>आवेदन स्थिति देखें (Status) ↗</span>
+            </a>
+            <p class="ck-hero-actions-note">सरकारी पोर्टल पर ऑनलाइन पंजीकरण <strong>15 दिसंबर 2026, पूर्वाह्न 11:30 बजे</strong> से प्रारंभ होगा।</p>
+          </div>
           <div class="ck-kpi-grid">
             <div class="ck-kpi">
               <span class="ck-kpi-label">कुल अनुदान (Grant)</span>
