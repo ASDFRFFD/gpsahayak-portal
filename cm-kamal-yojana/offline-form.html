@@ -454,42 +454,46 @@
       .control-actions .btn { width: 100%; }
     }
 
-    /* Crisp A4 Print Styles */
+    /* Crisp A4 Print Styles — Full Single-Page A4 Fit */
     @page {
       size: A4 portrait;
-      margin: 7mm 9mm;
+      margin: 7mm 8mm;
     }
 
     @media print {
-      body { background: #fff !important; color: #000 !important; font-size: 10.2px; line-height: 1.32; }
+      body { background: #fff !important; color: #000 !important; font-size: 10.6px; line-height: 1.38; }
       .no-print { display: none !important; }
       .wrap { max-width: 100%; padding: 0; margin: 0; }
       .form-sheet {
-        border: 1.2px solid #000;
+        border: 1.4px solid #000;
         border-radius: 0;
         box-shadow: none;
-        padding: 8px 10px;
+        padding: 10px 12px;
+        min-height: 274mm;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
       }
-      .sheet-head { padding-bottom: 6px; margin-bottom: 7px; flex-wrap: nowrap; align-items: center; }
-      .sheet-title { font-size: 15px; }
-      .sheet-sub { font-size: 10.8px; }
-      .sheet-meta-box { padding: 4px 8px; font-size: 10.2px; min-width: 185px; }
-      .sec-block { margin-bottom: 6px; }
-      .sec-bar { background: #f1f5f9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 10.8px; padding: 3px 7px; }
-      .sec-body { padding: 5px 8px; font-size: 10.5px; }
-      .row-grid { gap: 6px 12px; margin-bottom: 5px; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-      .row-grid-4 { gap: 5px 8px; margin-bottom: 5px; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
-      .field-label { font-size: 10px; margin-bottom: 1px; }
-      .line-input { padding: 2px 1px; font-size: 10.5px; height: 17px; }
+      .sheet-head { padding-bottom: 7px; margin-bottom: 0; flex-wrap: nowrap; align-items: center; }
+      .sheet-title { font-size: 16px; }
+      .sheet-sub { font-size: 11.2px; }
+      .sheet-meta-box { padding: 5px 9px; font-size: 10.6px; min-width: 195px; }
+      .sec-block { margin-bottom: 0; }
+      .sec-bar { background: #f1f5f9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 11.2px; padding: 4px 8px; }
+      .sec-body { padding: 7px 9px; font-size: 10.8px; }
+      .row-grid { gap: 8px 14px; margin-bottom: 6px; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+      .row-grid-4 { gap: 6px 10px; margin-bottom: 6px; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+      .field-label { font-size: 10.5px; margin-bottom: 2px; }
+      .line-input { padding: 3px 2px; font-size: 11px; height: 20px; }
       .line-input::placeholder { opacity: 0 !important; color: transparent !important; }
-      .dbox { width: 18px; height: 20px; font-size: 10.5px; }
-      .opts-inline { gap: 3px 12px; margin: 2px 0; }
-      .opt-item { font-size: 10.3px; }
-      .decl-list li { font-size: 9.8px; line-height: 1.3; padding: 2px 0; }
-      .sign-grid { grid-template-columns: 1.4fr 1fr 1.2fr !important; margin-top: 3px; }
-      .sign-box { margin-top: 18px; font-size: 10px; }
-      .office-box { padding: 4px 7px; margin-top: 5px; font-size: 10px; }
-      .sheet-footer { margin-top: 6px; padding-top: 4px; font-size: 9.5px; }
+      .dbox { width: 19px; height: 22px; font-size: 11px; }
+      .opts-inline { gap: 4px 14px; margin: 3px 0; }
+      .opt-item { font-size: 10.6px; }
+      .decl-list li { font-size: 10.4px; line-height: 1.38; padding: 3px 0; }
+      .sign-grid { grid-template-columns: 1.4fr 1fr 1.2fr !important; margin-top: 5px; }
+      .sign-box { margin-top: 22px; font-size: 10.4px; }
+      .office-box { padding: 6px 8px; margin-top: 6px; font-size: 10.4px; }
+      .sheet-footer { margin-top: 2px; padding-top: 5px; font-size: 9.8px; }
     }
   </style>
 </head>
@@ -519,7 +523,7 @@
         <p style="margin:0; font-size:13px; color:var(--muted);">आधिकारिक पोर्टल के सभी 4 चरणों के अनुसार तैयार — सीधे PDF डाउनलोड करें या स्क्रीन पर भरकर A4 प्रिंट निकालें।</p>
       </div>
       <div class="control-actions">
-        <a href="./cm-kamal-yojana-offline-form.pdf" download="CM-KAMAL-Yojana-Offline-Form-UP.pdf" class="btn btn-primary" id="downloadPdfBtn">⬇ PDF डाउनलोड करें</a>
+        <a href="./cm-kamal-yojana-offline-form.pdf?v=2" download="CM-KAMAL-Yojana-Offline-Form-UP.pdf" class="btn btn-primary" id="downloadPdfBtn">⬇ PDF डाउनलोड करें</a>
         <button type="button" class="btn btn-navy" id="printFormBtn">प्रिंट करें (A4)</button>
         <button type="button" class="btn" id="resetFormBtn">फॉर्म साफ (Reset) करें</button>
       </div>
