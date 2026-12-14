@@ -5,14 +5,16 @@
   "shortName": "CM KAMAL Yojana UP",
   "state": "Uttar Pradesh",
   "department": "महिला एवं बाल विकास विभाग (Women & Child Development Department, UP) एवं स्थानीय प्रशासन (ग्राम सचिवालय / नगर निकाय)",
-  "status": "camps_scheduled",
-  "statusLabelHi": "कैबिनेट स्वीकृत — प्रथम चरण ऑफलाइन कैंप 14–15 दिसंबर 2026",
-  "verifiedAt": "2026-12-13T12:40:00+05:30",
+  "status": "portal_launched_registration_Dec15",
+  "statusLabelHi": "आधिकारिक पोर्टल लाइव (cmkamal.up.gov.in) • पंजीकरण 15 दिसंबर 2026, 11:30 AM से",
+  "verifiedAt": "2026-12-14T14:35:00+05:30",
   "publishedAt": "2026-12-13T11:30:00+05:30",
-  "modifiedAt": "2026-12-13T12:40:00+05:30",
+  "modifiedAt": "2026-12-14T14:35:00+05:30",
   "dates": {
     "announced": "2026-12-11",
     "cabinetApproved": "2026-12-12",
+    "portalLaunched": "2026-12-14",
+    "registrationStart": "2026-12-15T11:30:00+05:30",
     "window1Start": "2026-12-14",
     "window1End": "2026-12-15",
     "window2Start": "2026-12-21",
@@ -45,17 +47,27 @@
     "contractualNote": "आशा, आंगनवाड़ी, SHG सदस्य व संविदा/मानदेय कर्मी स्थायी सरकारी कर्मचारी की श्रेणी में नहीं आते; अंतिम पुष्टि आधिकारिक शासनादेश व जिला सत्यापन के अधीन है।"
   },
   "application": {
-    "mode": "ऑफलाइन / स्थानीय कैंप (ग्राम सचिवालय, CSC एवं शहरी निकाय)",
+    "mode": "ऑनलाइन (आधार eKYC से कागज़-रहित 5-चरणीय पंजीकरण) + ग्राम सचिवालय / CSC / शहरी निकाय कैंप सहायता",
+    "steps5": [
+      "वोटर आईडी",
+      "आधार eKYC",
+      "फैमिली आईडी",
+      "पता",
+      "eSign"
+    ],
     "fee": "निःशुल्क (आवेदक के लिए कोई सरकारी शुल्क नहीं; ऑपरेटर/सहायक प्रोत्साहन ₹25 प्रति फॉर्म शासन द्वारा देय रिपोर्टेड)",
-    "officialPortalStatus": "अभी कोई अलग ऑनलाइन पब्लिक पोर्टल या टोल-फ्री हेल्पलाइन लॉन्च नहीं हुई है। फर्जी वेबसाइट्स से सावधान रहें।",
-    "officialReferenceUrl": "https://up.gov.in"
+    "officialPortalStatus": "आधिकारिक पोर्टल cmkamal.up.gov.in लॉन्च हो चुका है; ऑनलाइन पंजीकरण दिनांक 15 दिसंबर 2026, पूर्वाह्न 11:30 बजे से प्रारंभ होगा। स्टेटस पेज (Status.aspx) सक्रिय है।",
+    "officialPortalUrl": "https://cmkamal.up.gov.in/",
+    "officialStatusUrl": "https://cmkamal.up.gov.in/Status.aspx",
+    "officialReferenceUrl": "https://cmkamal.up.gov.in/"
   },
   "citations": [
+    { "publisher": "UP Government Official CM-KAMAL Portal", "date": "2026-12-14", "note": "Official portal https://cmkamal.up.gov.in/ live with 5-step paperless registration (Voter ID, Aadhaar eKYC, Family ID, Address, eSign), Status.aspx, and notice that registration begins 15 Dec 2026 at 11:30 AM." },
     { "publisher": "The Hindu / Indian Express / Times of India", "date": "2026-12-12", "note": "UP Cabinet approval of CM KAMAL Yojana, ₹20,000 grant in 2 instalments, ₹5-10 lakh loan, 3 crore women target." },
-    { "publisher": "Jagran Josh / Hindustan Times / Prabhat Khabar", "date": "2026-12-12", "note": "18-60 age as of 1 Jan 2027, 14-15 Dec & 21-22 Dec 2026 camp windows, 1st instalment target before 25 Dec 2026." },
-    { "publisher": "The Quint / GovtSchemes / Amar Ujala", "date": "2026-12-12", "note": "Women & Child Development Department oversight, Gram Sachivalaya/CSC/ULB offline camps, no standalone portal yet." }
+    { "publisher": "Jagran Josh / Hindustan Times / Prabhat Khabar", "date": "2026-12-12", "note": "18-60 age as of 1 Jan 2027, 14-15 Dec & 21-22 Dec 2026 camp windows, 1st instalment target before 25 Dec 2026." }
   ],
   "history": [
+    { "date": "2026-12-14", "change": "आधिकारिक पोर्टल cmkamal.up.gov.in लॉन्च, 5-चरणीय कागज़-रहित ऑनलाइन प्रक्रिया (वोटर आईडी → आधार eKYC → फैमिली आईडी → पता → eSign), Status.aspx स्टेटस लिंक व 15 दिसंबर 11:30 AM पंजीकरण समय जोड़ा गया।" },
     { "date": "2026-12-13", "change": "प्रारंभिक सत्यापित गाइड, पात्रता चेकर, दस्तावेज़ चेकलिस्ट और 14–15 व 21–22 दिसंबर कैंप समय-सारणी प्रकाशित।" }
   ]
 }
