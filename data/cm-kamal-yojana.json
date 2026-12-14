@@ -50,6 +50,7 @@
     "mode": "ऑनलाइन (आधार eKYC से कागज़-रहित 4-चरणीय पंजीकरण) + ग्राम सचिवालय / शहरी निकाय कैंप सहायता",
     "offlineFormUrl": "https://gpsahayak.in/cm-kamal-yojana/offline-form.html",
     "offlineFormPdfUrl": "https://gpsahayak.in/cm-kamal-yojana/cm-kamal-yojana-offline-form.pdf",
+    "noticePosterPdfUrl": "https://gpsahayak.in/cm-kamal-yojana/gram-sachivalaya-notice-poster.pdf",
     "steps4Portal": [
       "चरण 1 — आधार प्रमाणीकरण (12 अंक + UIDAI eKYC + OTP)",
       "चरण 2 — वोटर आईडी (EPIC नंबर / फॉर्म-6 संख्या / दोनों नहीं)",
