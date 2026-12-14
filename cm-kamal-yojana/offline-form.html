@@ -457,27 +457,39 @@
     /* Crisp A4 Print Styles */
     @page {
       size: A4 portrait;
-      margin: 9mm 10mm;
+      margin: 7mm 9mm;
     }
 
     @media print {
-      body { background: #fff !important; color: #000 !important; font-size: 11px; }
+      body { background: #fff !important; color: #000 !important; font-size: 10.2px; line-height: 1.32; }
       .no-print { display: none !important; }
       .wrap { max-width: 100%; padding: 0; margin: 0; }
       .form-sheet {
         border: 1.2px solid #000;
         border-radius: 0;
         box-shadow: none;
-        padding: 10px 12px;
+        padding: 8px 10px;
       }
-      .sec-bar { background: #f1f5f9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 11.5px; padding: 4px 8px; }
-      .sec-body { padding: 6px 9px; }
-      .line-input::placeholder { color: transparent !important; }
-      .dbox { width: 20px; height: 22px; font-size: 11.5px; }
-      .decl-list li { font-size: 10.8px; padding: 2.5px 0; }
-      .sign-grid { grid-template-columns: 1.4fr 1fr 1.2fr !important; }
-      .row-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-      .row-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+      .sheet-head { padding-bottom: 6px; margin-bottom: 7px; flex-wrap: nowrap; align-items: center; }
+      .sheet-title { font-size: 15px; }
+      .sheet-sub { font-size: 10.8px; }
+      .sheet-meta-box { padding: 4px 8px; font-size: 10.2px; min-width: 185px; }
+      .sec-block { margin-bottom: 6px; }
+      .sec-bar { background: #f1f5f9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 10.8px; padding: 3px 7px; }
+      .sec-body { padding: 5px 8px; font-size: 10.5px; }
+      .row-grid { gap: 6px 12px; margin-bottom: 5px; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+      .row-grid-4 { gap: 5px 8px; margin-bottom: 5px; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+      .field-label { font-size: 10px; margin-bottom: 1px; }
+      .line-input { padding: 2px 1px; font-size: 10.5px; height: 17px; }
+      .line-input::placeholder { opacity: 0 !important; color: transparent !important; }
+      .dbox { width: 18px; height: 20px; font-size: 10.5px; }
+      .opts-inline { gap: 3px 12px; margin: 2px 0; }
+      .opt-item { font-size: 10.3px; }
+      .decl-list li { font-size: 9.8px; line-height: 1.3; padding: 2px 0; }
+      .sign-grid { grid-template-columns: 1.4fr 1fr 1.2fr !important; margin-top: 3px; }
+      .sign-box { margin-top: 18px; font-size: 10px; }
+      .office-box { padding: 4px 7px; margin-top: 5px; font-size: 10px; }
+      .sheet-footer { margin-top: 6px; padding-top: 4px; font-size: 9.5px; }
     }
   </style>
 </head>
@@ -498,16 +510,17 @@
 
   <main class="wrap">
     <div class="notice-bar no-print">
-      <strong>अस्वीकरण:</strong> यह GP Sahayak द्वारा ग्राम पंचायत कैंप, CSC ऑपरेटर व आवेदिकाओं की सुविधा के लिए तैयार किया गया <strong>स्वतंत्र ऑफलाइन डेटा संग्रह प्रारूप</strong> है (आधिकारिक सरकारी फॉर्म नहीं)। अंतिम ऑनलाइन पंजीकरण व आधार OTP सत्यापन केवल <a href="https://cmkamal.up.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#78350f; font-weight:700;">cmkamal.up.gov.in</a> पर होगा।
+      <strong>अस्वीकरण:</strong> यह GP Sahayak द्वारा <strong>ग्राम सचिवालय</strong> कैंप, पंचायत सहायक व आवेदिकाओं की सुविधा के लिए तैयार किया गया <strong>स्वतंत्र ऑफलाइन डेटा संग्रह प्रारूप</strong> है (आधिकारिक सरकारी फॉर्म नहीं)। अंतिम ऑनलाइन पंजीकरण व आधार OTP सत्यापन केवल <a href="https://cmkamal.up.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#78350f; font-weight:700;">cmkamal.up.gov.in</a> पर होगा।
     </div>
 
     <div class="control-panel no-print">
       <div>
-        <h1>CM कमल योजना ऑफलाइन फॉर्म (A4 प्रिंट / PDF)</h1>
-        <p style="margin:0; font-size:13px; color:var(--muted);">आधिकारिक पोर्टल के सभी 4 चरणों के अनुसार तैयार — खाली (Blank) प्रिंट करें या स्क्रीन पर भरकर PDF सेव करें।</p>
+        <h1>CM कमल योजना ऑफलाइन फॉर्म (PDF डाउनलोड / A4 प्रिंट)</h1>
+        <p style="margin:0; font-size:13px; color:var(--muted);">आधिकारिक पोर्टल के सभी 4 चरणों के अनुसार तैयार — सीधे PDF डाउनलोड करें या स्क्रीन पर भरकर A4 प्रिंट निकालें।</p>
       </div>
       <div class="control-actions">
-        <button type="button" class="btn btn-primary" id="printFormBtn">प्रिंट करें / PDF डाउनलोड करें</button>
+        <a href="./cm-kamal-yojana-offline-form.pdf" download="CM-KAMAL-Yojana-Offline-Form-UP.pdf" class="btn btn-primary" id="downloadPdfBtn">⬇ PDF डाउनलोड करें</a>
+        <button type="button" class="btn btn-navy" id="printFormBtn">प्रिंट करें (A4)</button>
         <button type="button" class="btn" id="resetFormBtn">फॉर्म साफ (Reset) करें</button>
       </div>
     </div>
@@ -517,13 +530,13 @@
       <div class="sheet-head">
         <div>
           <h2 class="sheet-title">मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM-KAMAL)</h2>
-          <p class="sheet-sub">ऑफलाइन डेटा संग्रह एवं पूर्व-आवेदन प्रारूप (कैंप / CSC / स्वयं सहायता हेतु)</p>
+          <p class="sheet-sub">ऑफलाइन डेटा संग्रह एवं पूर्व-आवेदन प्रारूप (ग्राम सचिवालय / शहरी निकाय / स्वयं सहायता हेतु)</p>
         </div>
         <div class="sheet-meta-box">
           <div><strong>दिनांक:</strong> _____ / _____ / 2026</div>
           <div class="opts-inline" style="margin-top:3px; gap:8px;">
             <label class="opt-item" style="font-size:11px;"><input type="checkbox"> स्वयं आवेदन</label>
-            <label class="opt-item" style="font-size:11px;"><input type="checkbox"> CSC / कैंप सहायता</label>
+            <label class="opt-item" style="font-size:11px;"><input type="checkbox"> ग्राम सचिवालय सहायता</label>
           </div>
         </div>
       </div>
@@ -706,14 +719,14 @@
           </div>
 
           <div class="office-box">
-            <strong>केवल कैंप / CSC ऑपरेटर उपयोग हेतु (ऑनलाइन फीडिंग के बाद भरें):</strong>
+            <strong>केवल ग्राम सचिवालय / कैंप ऑपरेटर उपयोग हेतु (ऑनलाइन फीडिंग के बाद भरें):</strong>
             आवेदन संख्या (Application No.): _____________________________ &nbsp;|&nbsp; ऑपरेटर हस्ताक्षर: ____________________
           </div>
         </div>
       </section>
 
       <div class="sheet-footer">
-        <span>GP Sahayak (gpsahayak.in) — कैंप/CSC पूर्व-तैयारी प्रारूप (गैर-आधिकारिक)</span>
+        <span>GP Sahayak (gpsahayak.in) — ग्राम सचिवालय पूर्व-तैयारी प्रारूप (गैर-आधिकारिक)</span>
         <span>ऑनलाइन प्रविष्टि पोर्टल: cmkamal.up.gov.in (पंजीकरण 15 दिसंबर 2026, 11:30 AM से)</span>
       </div>
     </form>
@@ -722,16 +735,16 @@
     <section class="guide-card no-print">
       <h2>इस ऑफलाइन फॉर्म का उपयोग कैसे करें?</h2>
       <ul>
-        <li><strong>खाली प्रिंट करने के लिए:</strong> ऊपर दिए <em>"प्रिंट करें / PDF डाउनलोड करें"</em> बटन पर क्लिक करें। खाली बॉक्स और लाइनें साफ A4 पेपर पर प्रिंट हो जाएँगी; आप मोबाइल में <strong>Save as PDF</strong> चुनकर इसे व्हाट्सएप/प्रिंटर पर भेज सकते हैं।</li>
-        <li><strong>डिजिटल भरकर प्रिंट करने के लिए:</strong> यदि आप लैपटॉप या मोबाइल पर टाइप करना चाहते हैं, तो बॉक्स में विवरण लिखें और फिर प्रिंट करें — यह जानकारी आपके ब्राउज़र से बाहर किसी सर्वर पर सेव नहीं होती।</li>
-        <li><strong>जरूरी ध्यान रखें:</strong> ग्राम पंचायत कैंप या CSC केंद्र पर जाते समय <strong>आधार पर लगा मोबाइल नंबर (फोन साथ में)</strong> अवश्य ले जाएँ, क्योंकि ऑनलाइन फॉर्म सबमिट करते समय आधार eKYC और अंतिम लॉक के लिए OTP अनिवार्य होगा।</li>
+        <li><strong>सीधे PDF डाउनलोड करने के लिए:</strong> ऊपर दिए हरे <em>"PDF डाउनलोड करें"</em> बटन पर क्लिक करें — साफ-सुथरी A4 PDF फाइल तुरंत आपके मोबाइल या कंप्यूटर में डाउनलोड हो जाएगी।</li>
+        <li><strong>स्क्रीन पर भरकर प्रिंट करने के लिए:</strong> यदि आप लैपटॉप या मोबाइल पर टाइप करना चाहते हैं, तो बॉक्स में विवरण लिखकर <em>"प्रिंट करें (A4)"</em> दबाएँ — यह जानकारी आपके ब्राउज़र से बाहर किसी सर्वर पर सेव नहीं होती।</li>
+        <li><strong>जरूरी ध्यान रखें:</strong> <strong>ग्राम सचिवालय</strong> कैंप में जाते समय <strong>आधार पर लगा मोबाइल नंबर (फोन साथ में)</strong> अवश्य ले जाएँ, क्योंकि ऑनलाइन फॉर्म सबमिट करते समय आधार eKYC और अंतिम लॉक के लिए OTP अनिवार्य होगा।</li>
         <li><strong>ऑनलाइन मुख्य गाइड देखें:</strong> पात्रता, ₹20,000 किस्तों की शर्तें और ₹5–10 लाख ऋण नियम विस्तार से पढ़ने के लिए <a href="./" style="color:var(--teal); font-weight:700;">CM कमल योजना संपूर्ण गाइड</a> पर वापस जाएँ।</li>
       </ul>
 
       <h3 style="font-size:16px; color:var(--navy); margin:16px 0 6px;">ऑफलाइन फॉर्म से जुड़े सामान्य सवाल</h3>
       <details class="faq">
         <summary>1. क्या सिर्फ इस कागज़ी फॉर्म को भरकर जमा करने से आवेदन पूरा हो जाएगा?</summary>
-        <div>नहीं। यह फॉर्म ग्राम पंचायत/CSC कैंप में पहले से सही डेटा इकट्ठा करने और आवेदिका को नियम समझाने के लिए है। डेटा इसी के आधार पर ऑपरेटर या आवेदिका द्वारा आधिकारिक पोर्टल <code>cmkamal.up.gov.in</code> पर ऑनलाइन दर्ज कर OTP से लॉक किया जाएगा।</div>
+        <div>नहीं। यह फॉर्म <strong>ग्राम सचिवालय</strong> में पहले से सही डेटा इकट्ठा करने और आवेदिका को नियम समझाने के लिए है। डेटा इसी के आधार पर ऑपरेटर या आवेदिका द्वारा आधिकारिक पोर्टल <code>cmkamal.up.gov.in</code> पर ऑनलाइन दर्ज कर OTP से लॉक किया जाएगा।</div>
       </details>
       <details class="faq">
         <summary>2. यदि मेरे पास वोटर आईडी (EPIC) नहीं है तो क्या करूँ?</summary>
@@ -749,6 +762,10 @@
       function track(ev) {
         if (typeof window.gtag === 'function') window.gtag('event', ev, { page_path: location.pathname });
       }
+
+      document.getElementById('downloadPdfBtn')?.addEventListener('click', function () {
+        track('offline_form_pdf_download');
+      });
 
       document.getElementById('printFormBtn').addEventListener('click', function () {
         track('offline_form_print');

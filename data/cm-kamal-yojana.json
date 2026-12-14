@@ -7,9 +7,9 @@
   "department": "महिला एवं बाल विकास विभाग (Women & Child Development Department, UP) एवं स्थानीय प्रशासन (ग्राम सचिवालय / नगर निकाय)",
   "status": "portal_launched_registration_Dec15",
   "statusLabelHi": "आधिकारिक पोर्टल लाइव (cmkamal.up.gov.in) • पंजीकरण 15 दिसंबर 2026, 11:30 AM से",
-  "verifiedAt": "2026-12-14T16:25:00+05:30",
+  "verifiedAt": "2026-12-14T16:35:00+05:30",
   "publishedAt": "2026-12-13T11:30:00+05:30",
-  "modifiedAt": "2026-12-14T16:25:00+05:30",
+  "modifiedAt": "2026-12-14T16:35:00+05:30",
   "dates": {
     "announced": "2026-12-11",
     "cabinetApproved": "2026-12-12",
@@ -47,8 +47,9 @@
     "contractualNote": "आधिकारिक पोर्टल स्व-घोषणा बिंदु-4 के अनुसार संविदा/आउटसोर्सिंग/मानदेय कर्मी सरकारी विभाग में कार्यरत होने पर अपात्र हैं; बिंदु-5 के तहत ग्राम पंचायत सदस्य को जनप्रतिनिधि श्रेणी से छूट दी गई है।"
   },
   "application": {
-    "mode": "ऑनलाइन (आधार eKYC से कागज़-रहित 4-चरणीय पंजीकरण) + ग्राम सचिवालय / CSC / शहरी निकाय कैंप सहायता",
+    "mode": "ऑनलाइन (आधार eKYC से कागज़-रहित 4-चरणीय पंजीकरण) + ग्राम सचिवालय / शहरी निकाय कैंप सहायता",
     "offlineFormUrl": "https://gpsahayak.in/cm-kamal-yojana/offline-form.html",
+    "offlineFormPdfUrl": "https://gpsahayak.in/cm-kamal-yojana/cm-kamal-yojana-offline-form.pdf",
     "steps4Portal": [
       "चरण 1 — आधार प्रमाणीकरण (12 अंक + UIDAI eKYC + OTP)",
       "चरण 2 — वोटर आईडी (EPIC नंबर / फॉर्म-6 संख्या / दोनों नहीं)",
@@ -73,6 +74,7 @@
     { "publisher": "Jagran Josh / Hindustan Times / Prabhat Khabar", "date": "2026-12-12", "note": "18-60 age as of 1 Jan 2027, 14-15 Dec & 21-22 Dec 2026 camp windows, 1st instalment target before 25 Dec 2026." }
   ],
   "history": [
+    { "date": "2026-12-14", "change": "ग्राम सचिवालय के अनुरूप आवेदन जानकारी अपडेट की गई और ऑफलाइन फॉर्म का डायरेक्ट A4 PDF डाउनलोड (cm-kamal-yojana-offline-form.pdf) जोड़ा गया।" },
     { "date": "2026-12-14", "change": "लाइव फॉर्म (Apply/Step1.aspx) के वास्तविक 4 चरण, 8-बिंदु स्व-घोषणा (संविदा/मानदेय व ग्राम पंचायत सदस्य अपवाद सहित) और A4 प्रिंटेबल ऑफलाइन फॉर्म (offline-form.html) जोड़ा गया।" },
     { "date": "2026-12-14", "change": "कागज़-रहित आवेदन दस्तावेज़ सूची अपडेट: केवल आधार कार्ड, आधार पर लगा मोबाइल नंबर (OTP हेतु अनिवार्य) और UP वोटर आईडी रखा गया; पासबुक, निवास, पासपोर्ट फोटो, आय/SHG और अलग फैमिली आईडी दस्तावेज़ हटाए गए।" },
     { "date": "2026-12-14", "change": "आधिकारिक पोर्टल cmkamal.up.gov.in लॉन्च, 5-चरणीय कागज़-रहित ऑनलाइन प्रक्रिया, Status.aspx स्टेटस लिंक व 15 दिसंबर 11:30 AM पंजीकरण समय जोड़ा गया।" },
