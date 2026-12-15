@@ -662,7 +662,8 @@
       </a>
       <div class="top-links">
         <a href="./" class="btn">← कमल योजना मुख्य गाइड</a>
-        <a href="https://cmkamal.up.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-navy">cmkamal.up.gov.in खोलें ↗</a>
+        <a href="./pc-data-entry.html" class="btn" style="border-color:#0f766e; color:#0f766e; background:#f0fdfa;">💻 PC ऑटो-सेव फॉर्म</a>
+        <a href="https://cmkamal.up.gov.in/Apply/Aavedan.aspx" target="_blank" rel="noopener noreferrer" class="btn btn-navy">cmkamal.up.gov.in खोलें ↗</a>
       </div>
     </div>
   </header>
@@ -1398,6 +1399,35 @@
       });
 
       renderRegister();
+
+      // Support ?load=<recordId> directly from PC Auto-Save Data Entry page
+      const loadParam = new URLSearchParams(location.search).get('load');
+      if (loadParam) {
+        const rec = loadRecords().find(x => x.id === loadParam);
+        if (rec) {
+          editingId = rec.id;
+          document.getElementById('appName').value = rec.appName || '';
+          document.getElementById('fhName').value = rec.fhName || '';
+          setDigits('aadhaarRow', rec.aadhaar || '');
+          setDigits('mobileRow', rec.mobile || '');
+          setRadio('voterType', rec.voterType || '');
+          document.getElementById('epicNum').value = rec.epicNum || '';
+          document.getElementById('dob').value = rec.dob || '';
+          setRadio('areaType', rec.areaType || '');
+          document.getElementById('dist').value = rec.dist || '';
+          document.getElementById('teh').value = rec.teh || '';
+          document.getElementById('blk').value = rec.blk || '';
+          document.getElementById('gp').value = rec.gp || '';
+          setRadio('marital', rec.marital || '');
+          setRadio('cat', rec.cat || '');
+          document.getElementById('sector').value = rec.sector || '';
+          document.getElementById('business').value = rec.business || '';
+          document.getElementById('confirmName').value = [rec.appName, rec.mobile].filter(Boolean).join(' / ');
+          document.getElementById('saveEntryBtn').textContent = '💾 बदलाव अपडेट करें';
+          document.getElementById('cancelEditBtn').style.display = 'inline-flex';
+          showToast('"' + rec.appName + '" का रिकॉर्ड PC फॉर्म से लोड हो गया — ऊपर "प्रिंट करें (A4)" दबाएँ।', false);
+        }
+      }
     })();
   </script>
 </body>

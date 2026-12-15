@@ -1,0 +1,1174 @@
+<!doctype html>
+<html lang="hi-IN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CM Kamal Yojana PC Auto-Save Data Entry Form: कंप्यूटर डेटा एंट्री व Excel रजिस्टर</title>
+  <meta name="description"
+    content="उत्तर प्रदेश मुख्यमंत्री कमल योजना (CM KAMAL) के लिए कंप्यूटर/लैपटॉप (PC) पर तेज़ डेटा एंट्री फॉर्म — हर अक्षर ऑटो-सेव, 12-अंक आधार व मोबाइल वैलिडेशन, Ctrl+S सेव और 1-क्लिक Excel डाउनलोड।">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://gpsahayak.in/cm-kamal-yojana/pc-data-entry.html">
+  <link rel="icon" type="image/png" href="../images/panchayat_favicon.png">
+
+  <!-- Google AdSense & Analytics -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3320237271717237"
+    crossorigin="anonymous"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1T48Y2LMSJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-1T48Y2LMSJ');
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --navy: #0f2942;
+      --teal: #0f766e;
+      --border: #cbd5e1;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .topbar {
+      background: #fff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 10px 18px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 16.5px;
+    }
+
+    .brand img { height: 36px; width: auto; }
+
+    .autosave-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: #f0fdf4;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+
+    .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #16a34a;
+      display: inline-block;
+    }
+
+    .top-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn:hover { border-color: var(--teal); color: var(--teal); }
+    .btn-primary { background: var(--teal); border-color: var(--teal); color: #fff; }
+    .btn-primary:hover { background: #0d5c56; color: #fff; }
+    .btn-navy { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .btn-navy:hover { background: #1e3a5f; color: #fff; }
+
+    .wrap {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 14px 16px 40px;
+    }
+
+    .notice-bar {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      color: #78350f;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 13px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Two-column PC Workstation Grid */
+    .pc-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.92fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .panel {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+
+    .panel-head h1, .panel-head h2 {
+      margin: 0;
+      font-size: 18px;
+      color: var(--navy);
+    }
+
+    .sec-title {
+      background: #f1f5f9;
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border-left: 4px solid var(--teal);
+      margin: 12px 0 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 14px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px 12px;
+    }
+
+    .field { margin-bottom: 8px; }
+
+    .field label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 4px;
+    }
+
+    .req { color: #b91c1c; }
+
+    .len-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+    }
+
+    .len-badge.ok { color: #15803d; }
+
+    .inp, .sel {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1.4px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      background: #fff;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .inp:focus, .sel:focus {
+      outline: none;
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+    }
+
+    .inp-mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      letter-spacing: 0.8px;
+      font-size: 15px;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .pill-opt {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 10px;
+      border: 1.3px solid #cbd5e1;
+      border-radius: 7px;
+      font-size: 12.8px;
+      font-weight: 600;
+      cursor: pointer;
+      background: #f8fafc;
+    }
+
+    .pill-opt:has(input:checked) {
+      border-color: var(--teal);
+      background: #f0fdfa;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .pill-opt input {
+      accent-color: var(--teal);
+      margin: 0;
+    }
+
+    .sticky-pin {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--teal);
+      background: #f0fdfa;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid #99f6e4;
+    }
+
+    .decl-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 9px 11px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 12.5px;
+      margin-top: 8px;
+      cursor: pointer;
+    }
+
+    .decl-check input { width: 16px; height: 16px; margin-top: 2px; accent-color: var(--teal); flex-shrink: 0; }
+
+    .form-footer-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1.5px solid #e2e8f0;
+    }
+
+    .toast {
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 8px;
+      min-height: 20px;
+    }
+
+    /* Right Column Register */
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+
+    .stat {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      color: var(--navy);
+    }
+
+    .stat.green { background: #f0fdf4; border-color: #86efac; color: #166534; }
+    .stat.amber { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+
+    .pc-file-bar {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      font-size: 12.2px;
+      color: #1e3a8a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .reg-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+
+    .reg-list {
+      max-height: 620px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-right: 2px;
+    }
+
+    .rec-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 10px 12px;
+      background: #fff;
+      font-size: 12.5px;
+    }
+
+    .rec-card.done-card {
+      background: #f0fdf4;
+      border-color: #86efac;
+    }
+
+    .rec-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .copy-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 2px 7px;
+      font-size: 11.8px;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      margin: 2px 4px 2px 0;
+    }
+
+    .copy-chip:hover { border-color: var(--teal); color: var(--teal); background: #f0fdfa; }
+
+    .rec-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px dashed #cbd5e1;
+    }
+
+    .appno-box {
+      padding: 4px 8px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 12px;
+      width: 145px;
+    }
+
+    .status-toggle {
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid;
+      font-family: inherit;
+    }
+
+    .status-toggle.pending { background: #fffbeb; color: #92400e; border-color: #fcd34d; }
+    .status-toggle.done { background: #dcfce7; color: #166534; border-color: #86efac; }
+
+    .mini-btn {
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      color: var(--navy);
+      font-family: inherit;
+    }
+
+    .mini-btn:hover { border-color: var(--teal); color: var(--teal); }
+
+    .guide-strip {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 16px;
+      font-size: 14px;
+    }
+
+    .guide-strip h2 { margin: 0 0 8px; font-size: 17px; color: var(--navy); }
+    .guide-strip ul { margin: 6px 0 0; padding-left: 20px; }
+    .guide-strip li { margin-bottom: 5px; }
+
+    @media (max-width: 980px) {
+      .pc-grid { grid-template-columns: 1fr; }
+      .reg-list { max-height: none; }
+    }
+
+    @media (max-width: 640px) {
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff; }
+      .pc-grid { display: block; }
+      .left-form-col { display: none !important; }
+      .panel { border: none; box-shadow: none; padding: 0; }
+      .reg-list { max-height: none; overflow: visible; }
+      .rec-card { break-inside: avoid; border: 1px solid #000; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <a href="../index.html" class="brand">
+        <img src="../images/panchayat_logo.png" alt="GP Sahayak Logo">
+        <span>GP Sahayak — PC डेटा एंट्री</span>
+      </a>
+
+      <div class="autosave-pill" id="autosaveStatus">
+        <span class="pulse" aria-hidden="true"></span>
+        <span id="autosaveText">ऑटो-सेव सक्रिय (PC ब्राउज़र सुरक्षित)</span>
+      </div>
+
+      <div class="top-links">
+        <a href="./" class="btn">← कमल योजना गाइड</a>
+        <a href="./offline-form.html" class="btn">📄 A4 प्रिंट फॉर्म</a>
+        <a href="https://cmkamal.up.gov.in/Apply/Aavedan.aspx" target="_blank" rel="noopener noreferrer" class="btn btn-navy">आधिकारिक पोर्टल खोलें ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="notice-bar no-print">
+      <div><strong>🔒 100% प्राइवेट PC वर्कस्टेशन:</strong> यहाँ टाइप किया गया हर अक्षर तुरंत आपके अपने कंप्यूटर में ऑटो-सेव होता है — इंटरनेट या हमारे सर्वर पर कुछ भी नहीं जाता। जब <code>cmkamal.up.gov.in</code> चले, तो दाईं ओर से 1-क्लिक कॉपी करके फटाफट एंट्री करें।</div>
+      <div style="font-size:12px; font-weight:700;">शॉर्टकट: <kbd>Ctrl + S</kbd> = तुरंत सेव व अगला फॉर्म</div>
+    </div>
+
+    <div class="pc-grid">
+      <!-- LEFT COLUMN: FAST PC DATA ENTRY FORM -->
+      <section class="panel left-form-col no-print">
+        <div class="panel-head">
+          <h1>💻 CM कमल योजना — PC ऑटो-सेव फॉर्म</h1>
+          <button type="button" class="btn" id="clearDraftBtn" style="padding:5px 10px; font-size:12px;">ड्राफ्ट खाली करें</button>
+        </div>
+
+        <form id="pcForm" autocomplete="off" onsubmit="return false;">
+          <div class="sec-title">
+            <span>चरण 1 — आवेदिका व आधार / मोबाइल (OTP) विवरण</span>
+            <span style="font-size:11px; font-weight:600;">कीबोर्ड से सीधे टाइप करें</span>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="appName">आवेदिका का पूरा नाम (आधार अनुसार) <span class="req">*</span></label>
+              <input type="text" id="appName" class="inp" placeholder="उदा. सुनीता देवी" autofocus>
+            </div>
+            <div class="field">
+              <label for="fhName">पिता / पति का नाम <span class="req">*</span></label>
+              <input type="text" id="fhName" class="inp" placeholder="उदा. रमेश कुमार">
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="aadhaar">आधार संख्या (12 अंक) <span class="req">*</span> <span class="len-badge" id="aadhaarLen">0 / 12</span></label>
+              <input type="text" id="aadhaar" class="inp inp-mono" maxlength="12" inputmode="numeric" placeholder="12 अंक बिना स्पेस के डालें">
+            </div>
+            <div class="field">
+              <label for="mobile">आधार पर लगा मोबाइल नं० (OTP हेतु) <span class="req">*</span> <span class="len-badge" id="mobileLen">0 / 10</span></label>
+              <input type="text" id="mobile" class="inp inp-mono" maxlength="10" inputmode="numeric" placeholder="10 अंकों का मोबाइल नंबर">
+            </div>
+          </div>
+
+          <div class="sec-title">
+            <span>चरण 2 — वोटर आईडी (EPIC) / फॉर्म-6 व आयु</span>
+          </div>
+
+          <div class="field">
+            <label>वोटर आईडी विकल्प <span class="req">*</span></label>
+            <div class="pill-group">
+              <label class="pill-opt"><input type="radio" name="voterType" value="EPIC नंबर उपलब्ध" checked> EPIC नंबर उपलब्ध है</label>
+              <label class="pill-opt"><input type="radio" name="voterType" value="फॉर्म-6 संख्या उपलब्ध"> फॉर्म-6 (22-अंक) संख्या</label>
+              <label class="pill-opt"><input type="radio" name="voterType" value="दोनों उपलब्ध नहीं"> दोनों उपलब्ध नहीं</label>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="epicNum">EPIC नंबर / फॉर्म-6 (22 अंक रेफरेंस नं०)</label>
+              <input type="text" id="epicNum" class="inp inp-mono" placeholder="EPIC या 22 अंकों का फॉर्म-6 नं०">
+            </div>
+            <div class="field">
+              <label for="dob">जन्मतिथि / आयु (1 Jan 2027 को 18–60 वर्ष) <span class="req">*</span></label>
+              <input type="text" id="dob" class="inp" placeholder="उदा. 15/06/1992 या 34 वर्ष">
+            </div>
+          </div>
+
+          <div class="sec-title">
+            <span>चरण 3 — पता, वैवाहिक स्थिति, वर्ग व व्यवसाय</span>
+            <span class="sticky-pin">📌 जनपद/ब्लॉक/पंचायत पिन रहेंगे</span>
+          </div>
+
+          <div class="field">
+            <label>क्षेत्र चुनें <span class="req">*</span></label>
+            <div class="pill-group">
+              <label class="pill-opt"><input type="radio" name="areaType" value="ग्रामीण" checked> ग्रामीण (Rural)</label>
+              <label class="pill-opt"><input type="radio" name="areaType" value="शहरी"> शहरी (Urban)</label>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="dist">जनपद (District) <span class="req">*</span></label>
+              <input type="text" id="dist" class="inp" list="upDistricts" placeholder="टाइप करें या चुनें">
+            </div>
+            <div class="field">
+              <label for="teh">तहसील <span class="req">*</span></label>
+              <input type="text" id="teh" class="inp" placeholder="तहसील का नाम">
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="blk">ब्लॉक / नगर निकाय <span class="req">*</span></label>
+              <input type="text" id="blk" class="inp" placeholder="ब्लॉक या नगर निकाय">
+            </div>
+            <div class="field">
+              <label for="gp">ग्राम पंचायत / ग्राम / वार्ड <span class="req">*</span></label>
+              <input type="text" id="gp" class="inp" placeholder="ग्राम पंचायत या वार्ड">
+            </div>
+          </div>
+
+          <div class="field">
+            <label>वैवाहिक स्थिति <span class="req">*</span></label>
+            <div class="pill-group">
+              <label class="pill-opt"><input type="radio" name="marital" value="विवाहित"> विवाहित</label>
+              <label class="pill-opt"><input type="radio" name="marital" value="अविवाहित"> अविवाहित</label>
+              <label class="pill-opt"><input type="radio" name="marital" value="तलाकशुदा"> तलाकशुदा</label>
+              <label class="pill-opt"><input type="radio" name="marital" value="विधवा"> विधवा</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>वर्ग (Category) <span class="req">*</span></label>
+            <div class="pill-group">
+              <label class="pill-opt"><input type="radio" name="cat" value="सामान्य वर्ग"> सामान्य</label>
+              <label class="pill-opt"><input type="radio" name="cat" value="अन्य पिछड़ा वर्ग"> OBC</label>
+              <label class="pill-opt"><input type="radio" name="cat" value="अनुसूचित जाति"> SC</label>
+              <label class="pill-opt"><input type="radio" name="cat" value="अनुसूचित जनजाति"> ST</label>
+              <label class="pill-opt"><input type="radio" name="cat" value="E.W.S."> E.W.S.</label>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="sector">प्रस्तावित कार्य क्षेत्र (सेक्टर) <span class="req">*</span></label>
+              <input type="text" id="sector" class="inp" list="sectorSuggestions" placeholder="चुनें या टाइप करें">
+            </div>
+            <div class="field">
+              <label for="business">व्यवसाय का नाम <span class="req">*</span></label>
+              <input type="text" id="business" class="inp" placeholder="जैसे सिलाई केंद्र, किराना स्टोर">
+            </div>
+          </div>
+
+          <label class="decl-check">
+            <input type="checkbox" id="declConfirmed">
+            <span><strong>स्व-घोषणा पुष्टि:</strong> आवेदिका UP निवासी हैं, परिवार में सरकारी सेवा नहीं, स्वयं संविदा/आउटसोर्सिंग/मानदेय कर्मी नहीं, आयकरदाता नहीं, ग्राम पंचायत सदस्य को छोड़कर जनप्रतिनिधि नहीं और परिवार से एक ही महिला आवेदन कर रही हैं।</span>
+          </label>
+
+          <div class="form-footer-bar">
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" id="saveBtn" style="padding:11px 18px; font-size:14.5px;">💾 सेव करें व अगला फॉर्म (Ctrl+S)</button>
+              <button type="button" class="btn" id="cancelEditBtn" style="display:none;">संपादन रद्द करें</button>
+            </div>
+          </div>
+          <div id="toastMsg" class="toast" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <!-- RIGHT COLUMN: LIVE AUTO-SAVED REGISTER & PC BACKUP -->
+      <aside class="panel">
+        <div class="panel-head">
+          <h2>📋 PC डेटा कलेक्शन रजिस्टर</h2>
+          <span style="font-size:12px; color:var(--muted);"><code>offline-form.html</code> से सिंक्ड</span>
+        </div>
+
+        <div class="stats-row">
+          <span class="stat">कुल एंट्री: <span id="statTotal">0</span></span>
+          <span class="stat green">पोर्टल पर दर्ज: <span id="statDone">0</span></span>
+          <span class="stat amber">लंबित: <span id="statPending">0</span></span>
+        </div>
+
+        <div class="pc-file-bar no-print">
+          <div>
+            <strong>📂 PC हार्ड-डिस्क ऑटो-फाइल:</strong>
+            <span id="pcFileLabel">कनेक्ट नहीं (वैकल्पिक — Chrome/Edge में एक बार फाइल चुनने पर हर एंट्री सीधे PC में भी सेव होगी)</span>
+          </div>
+          <button type="button" class="btn" id="bindPcFileBtn" style="padding:5px 10px; font-size:12px; border-color:#2563eb; color:#1d4ed8;">PC फाइल जोड़ें</button>
+        </div>
+
+        <div class="reg-actions no-print">
+          <button type="button" class="btn btn-primary" id="exportCsvBtn">⬇ Excel (CSV) डाउनलोड</button>
+          <button type="button" class="btn btn-navy" id="printRegBtn">🖨 रजिस्टर प्रिंट</button>
+          <button type="button" class="btn" id="exportJsonBtn">📤 बैकअप (.json)</button>
+          <label class="btn" for="importJsonInput" style="margin:0;">📥 जोड़ें (Merge)<input type="file" id="importJsonInput" accept=".json" style="display:none;"></label>
+          <button type="button" class="btn" id="clearAllBtn" style="color:#991b1b; border-color:#fecaca;">🗑 साफ</button>
+        </div>
+
+        <div class="grid-2 no-print" style="margin-bottom:10px;">
+          <input type="search" id="searchBox" class="inp" style="padding:7px 10px; font-size:13px;" placeholder="नाम, मोबाइल, आधार या गाँव से खोजें...">
+          <select id="filterBox" class="sel" style="padding:7px 10px; font-size:13px;" aria-label="स्थिति फ़िल्टर">
+            <option value="all">सभी एंट्री दिखाएं</option>
+            <option value="pending">केवल लंबित (पोर्टल एंट्री बाकी)</option>
+            <option value="done">केवल पोर्टल पर दर्ज ✓</option>
+          </select>
+        </div>
+
+        <div class="reg-list" id="regList">
+          <div style="text-align:center; padding:26px 12px; color:#64748b; font-size:13.5px;">अभी कोई एंट्री सेव नहीं है। बाईं ओर फॉर्म भरकर <strong>"💾 सेव करें व अगला फॉर्म"</strong> दबाएँ।</div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="guide-strip no-print">
+      <h2>यह PC ऑटो-सेव फॉर्म आपकी कैसे मदद करता है?</h2>
+      <ul>
+        <li><strong>बिजली कटने या टैब बंद होने पर भी डेटा सुरक्षित:</strong> आप जो भी अक्षर टाइप करते हैं, वह हर सेकंड आपके ब्राउज़र में ऑटो-सेव होता रहता है। दोबारा पेज खोलते ही अधूरा फॉर्म वहीं से मिल जाएगा।</li>
+        <li><strong>लगातार गांव की एंट्री के लिए तेज़ रफ्तार:</strong> एक बार <em>जनपद, तहसील, ब्लॉक व ग्राम पंचायत</em> भरने के बाद जब आप <strong>"सेव करें व अगला फॉर्म (Ctrl+S)"</strong> दबाते हैं, तो पता भरा रहता है — अगली महिला की एंट्री तुरंत शुरू हो जाती है।</li>
+        <li><strong>PC पर स्थायी फाइल बैकअप (Chrome / Edge):</strong> ऊपर <em>"PC फाइल जोड़ें"</em> पर क्लिक करके डेस्कटॉप पर एक <code>.json</code> फाइल बना लें; इसके बाद हर सेव की गई एंट्री सीधे आपके कंप्यूटर की फाइल में भी ऑटो-सेव होती रहेगी।</li>
+        <li><strong>1-क्लिक प्रिंट व Excel:</strong> किसी भी सेव की गई एंट्री के सामने <em>"A4 प्रिंट"</em> दबाने पर उसका भरा हुआ 1-पेज प्रिंट फॉर्म खुल जाएगा, और दिन के अंत में <em>"Excel (CSV) डाउनलोड"</em> से पूरा डेटा एक्सेल में मिल जाएगा।</li>
+      </ul>
+    </section>
+  </main>
+
+  <datalist id="sectorSuggestions">
+    <option value="सिलाई, बुनाई एवं वस्त्र निर्माण">
+    <option value="डेयरी एवं पशुपालन">
+    <option value="किराना एवं खुदरा दुकान">
+    <option value="ब्यूटी पार्लर एवं कॉस्मेटिक">
+    <option value="खाद्य प्रसंस्करण (अचार, पापड़, मसाला)">
+    <option value="कृषि एवं बागवानी आधारित कार्य">
+    <option value="हस्तशिल्प एवं कुटीर उद्योग">
+  </datalist>
+
+  <datalist id="upDistricts">
+    <option value="आगरा"><option value="अलीगढ़"><option value="अम्बेडकर नगर"><option value="अमेठी"><option value="अमरोहा">
+    <option value="औरैया"><option value="अयोध्या"><option value="आजमगढ़"><option value="बागपत"><option value="बहराइच">
+    <option value="बलिया"><option value="बलरामपुर"><option value="बांदा"><option value="बाराबंकी"><option value="बरेली">
+    <option value="बस्ती"><option value="भदोही"><option value="बिजनौर"><option value="बदायूँ"><option value="बुलन्दशहर">
+    <option value="चन्दौली"><option value="चित्रकूट"><option value="देवरिया"><option value="एटा"><option value="इटावा">
+    <option value="फर्रुखाबाद"><option value="फतेहपुर"><option value="फिरोजाबाद"><option value="गौतम बुद्ध नगर"><option value="गाजियाबाद">
+    <option value="गाजीपुर"><option value="गोंडा"><option value="गोरखपुर"><option value="हमीरपुर"><option value="हापुड़">
+    <option value="हरदोई"><option value="हाथरस"><option value="जालौन"><option value="जौनपुर"><option value="झाँसी">
+    <option value="कन्नौज"><option value="कानपुर देहात"><option value="कानपुर नगर"><option value="कासगंज"><option value="कौशाम्बी">
+    <option value="कुशीनगर"><option value="लखीमपुर खीरी"><option value="ललितपुर"><option value="लखनऊ"><option value="महाराजगंज">
+    <option value="महोबा"><option value="मैनपुरी"><option value="मथुरा"><option value="मऊ"><option value="मेरठ">
+    <option value="मिर्जापुर"><option value="मुरादाबाद"><option value="मुजफ्फरनगर"><option value="पीलीभीत"><option value="प्रतापगढ़">
+    <option value="प्रयागराज"><option value="रायबरेली"><option value="रामपुर"><option value="सहारनपुर"><option value="सम्भल">
+    <option value="संत कबीर नगर"><option value="शाहजहाँपुर"><option value="शामली"><option value="श्रावस्ती"><option value="सिद्धार्थनगर">
+    <option value="सीतापुर"><option value="सोनभद्र"><option value="सुल्तानपुर"><option value="उन्नाव"><option value="वाराणसी">
+  </datalist>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'ck_gp_register_v1';
+      const DRAFT_KEY = 'ck_pc_draft_v1';
+      let editingId = null;
+      let pcFileHandle = null;
+
+      function track(ev) {
+        if (typeof window.gtag === 'function') window.gtag('event', ev, { page_path: location.pathname });
+      }
+
+      const textIds = ['appName', 'fhName', 'aadhaar', 'mobile', 'epicNum', 'dob', 'dist', 'teh', 'blk', 'gp', 'sector', 'business'];
+      const radioNames = ['voterType', 'areaType', 'marital', 'cat'];
+
+      function updateDigitBadges() {
+        const a = document.getElementById('aadhaar').value.replace(/\D/g, '');
+        const m = document.getElementById('mobile').value.replace(/\D/g, '');
+        const aEl = document.getElementById('aadhaarLen');
+        const mEl = document.getElementById('mobileLen');
+        aEl.textContent = a.length + ' / 12';
+        aEl.className = 'len-badge' + (a.length === 12 ? ' ok' : '');
+        mEl.textContent = m.length + ' / 10';
+        mEl.className = 'len-badge' + (m.length === 10 ? ' ok' : '');
+      }
+
+      // Digits-only enforcement for Aadhaar & Mobile
+      ['aadhaar', 'mobile'].forEach(id => {
+        document.getElementById(id).addEventListener('input', function () {
+          this.value = this.value.replace(/\D/g, '');
+          updateDigitBadges();
+        });
+      });
+
+      function getRadio(name) {
+        const el = document.querySelector('input[name="' + name + '"]:checked');
+        return el ? el.value : '';
+      }
+      function setRadio(name, val) {
+        document.querySelectorAll('input[name="' + name + '"]').forEach(r => { r.checked = (r.value === val); });
+      }
+
+      function collectDraft() {
+        const d = { declConfirmed: document.getElementById('declConfirmed').checked };
+        textIds.forEach(id => { d[id] = document.getElementById(id).value; });
+        radioNames.forEach(n => { d[n] = getRadio(n); });
+        return d;
+      }
+
+      function markAutosaveTime() {
+        const t = new Date().toLocaleTimeString('hi-IN', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+        document.getElementById('autosaveText').textContent = 'ऑटो-सेव हो गया (' + t + ')';
+      }
+
+      function saveDraftNow() {
+        try {
+          localStorage.setItem(DRAFT_KEY, JSON.stringify(collectDraft()));
+          markAutosaveTime();
+        } catch (e) {}
+      }
+
+      function restoreDraft() {
+        try {
+          const raw = localStorage.getItem(DRAFT_KEY);
+          if (!raw) return;
+          const d = JSON.parse(raw);
+          textIds.forEach(id => { if (d[id] !== undefined) document.getElementById(id).value = d[id]; });
+          radioNames.forEach(n => { if (d[n]) setRadio(n, d[n]); });
+          if (d.declConfirmed) document.getElementById('declConfirmed').checked = true;
+          updateDigitBadges();
+          document.getElementById('autosaveText').textContent = 'पिछला अधूरा ड्राफ्ट ऑटो-लोड हो गया ✓';
+        } catch (e) {}
+      }
+
+      // Bind real-time auto-save on every keystroke/selection
+      document.getElementById('pcForm').addEventListener('input', saveDraftNow);
+      document.getElementById('pcForm').addEventListener('change', saveDraftNow);
+
+      function loadRecords() {
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
+        catch (e) { return []; }
+      }
+      function saveRecords(list) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+        syncToBoundPcFile(list);
+      }
+
+      // Optional File System Access API Auto-Sync directly to a Windows/Mac file on Desktop
+      async function syncToBoundPcFile(list) {
+        if (!pcFileHandle) return;
+        try {
+          const writable = await pcFileHandle.createWritable();
+          await writable.write(JSON.stringify(list, null, 2));
+          await writable.close();
+          document.getElementById('pcFileLabel').textContent = '🟢 कनेक्टेड (' + pcFileHandle.name + ') — हर सेव ऑटो-सिंक!';
+        } catch (e) {
+          document.getElementById('pcFileLabel').textContent = 'फाइल सिंक रुका — पुनः जोड़ें या Excel डाउनलोड करें';
+        }
+      }
+
+      document.getElementById('bindPcFileBtn').addEventListener('click', async function () {
+        if (!window.showSaveFilePicker) {
+          alert('सीधी PC फाइल सिंक केवल डेस्कटॉप Chrome/Edge पर उपलब्ध है। आपका डेटा ब्राउज़र में ऑटो-सेव हो रहा है — आप Excel (CSV) या बैकअप (.json) कभी भी डाउनलोड कर सकती हैं।');
+          return;
+        }
+        try {
+          pcFileHandle = await window.showSaveFilePicker({
+            suggestedName: 'cm-kamal-pc-register.json',
+            types: [{ description: 'JSON Register Backup', accept: { 'application/json': ['.json'] } }]
+          });
+          await syncToBoundPcFile(loadRecords());
+        } catch (e) {}
+      });
+
+      function escHtml(s) {
+        return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function showToast(msg, isErr) {
+        const el = document.getElementById('toastMsg');
+        el.style.color = isErr ? '#b91c1c' : '#15803d';
+        el.textContent = msg;
+      }
+
+      function renderList() {
+        const list = loadRecords();
+        const doneCount = list.filter(x => x.portalStatus === 'done').length;
+        document.getElementById('statTotal').textContent = list.length;
+        document.getElementById('statDone').textContent = doneCount;
+        document.getElementById('statPending').textContent = list.length - doneCount;
+
+        const q = (document.getElementById('searchBox').value || '').trim().toLowerCase();
+        const f = document.getElementById('filterBox').value;
+        const filtered = list.filter(item => {
+          if (f === 'pending' && item.portalStatus === 'done') return false;
+          if (f === 'done' && item.portalStatus !== 'done') return false;
+          if (!q) return true;
+          return [item.appName, item.fhName, item.mobile, item.aadhaar, item.epicNum, item.gp, item.appNo].join(' ').toLowerCase().includes(q);
+        });
+
+        const wrap = document.getElementById('regList');
+        if (!filtered.length) {
+          wrap.innerHTML = '<div style="text-align:center; padding:26px 12px; color:#64748b; font-size:13.5px;">' + (list.length ? 'खोज के अनुसार कोई एंट्री नहीं मिली।' : 'अभी कोई एंट्री सेव नहीं है। बाईं ओर फॉर्म भरकर <strong>"💾 सेव करें व अगला फॉर्म"</strong> दबाएँ।') + '</div>';
+          return;
+        }
+
+        wrap.innerHTML = filtered.map((rec, idx) => {
+          const isDone = rec.portalStatus === 'done';
+          return '<div class="rec-card' + (isDone ? ' done-card' : '') + '">' +
+            '<div class="rec-top">' +
+              '<div><strong>#' + (idx + 1) + ' ' + escHtml(rec.appName) + '</strong> <span style="color:#475569;">(' + escHtml(rec.fhName || '-') + ')</span><div style="font-size:11.5px; color:#64748b;">' + escHtml([rec.gp, rec.blk, rec.dist].filter(Boolean).join(', ') || '-') + ' • ' + escHtml([rec.cat, rec.marital, rec.dob].filter(Boolean).join(' • ')) + '</div></div>' +
+              '<button type="button" class="status-toggle ' + (isDone ? 'done' : 'pending') + '" data-toggle="' + escHtml(rec.id) + '">' + (isDone ? 'पोर्टल पर दर्ज ✓' : 'लंबित') + '</button>' +
+            '</div>' +
+            '<div>' +
+              (rec.aadhaar ? '<button type="button" class="copy-chip" data-copy="' + escHtml(rec.aadhaar) + '">आधार: ' + escHtml(rec.aadhaar) + ' 📋</button>' : '') +
+              (rec.mobile ? '<button type="button" class="copy-chip" data-copy="' + escHtml(rec.mobile) + '">मोबाइल: ' + escHtml(rec.mobile) + ' 📋</button>' : '') +
+              (rec.epicNum ? '<button type="button" class="copy-chip" data-copy="' + escHtml(rec.epicNum) + '">EPIC/F6: ' + escHtml(rec.epicNum) + ' 📋</button>' : '') +
+              (rec.business || rec.sector ? '<div style="font-size:11.8px; color:#0f766e; font-weight:600; margin-top:3px;">व्यवसाय: ' + escHtml([rec.sector, rec.business].filter(Boolean).join(' → ')) + '</div>' : '') +
+            '</div>' +
+            '<div class="rec-bottom no-print">' +
+              '<input type="text" class="appno-box" placeholder="आवेदन संख्या लिखें" value="' + escHtml(rec.appNo || '') + '" data-appno="' + escHtml(rec.id) + '">' +
+              '<button type="button" class="mini-btn" data-edit="' + escHtml(rec.id) + '">✏️ एडिट</button>' +
+              '<a href="./offline-form.html?load=' + encodeURIComponent(rec.id) + '" class="mini-btn">🖨 A4 प्रिंट</a>' +
+              '<button type="button" class="mini-btn" data-del="' + escHtml(rec.id) + '" style="color:#991b1b; border-color:#fecaca;">✕</button>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      function saveFormEntry() {
+        const appName = document.getElementById('appName').value.trim();
+        const aadhaar = document.getElementById('aadhaar').value.trim();
+        const mobile = document.getElementById('mobile').value.trim();
+
+        if (!appName) {
+          showToast('कृपया कम से कम आवेदिका का नाम भरें।', true);
+          document.getElementById('appName').focus();
+          return;
+        }
+        if (aadhaar && aadhaar.length !== 12) {
+          showToast('आधार संख्या 12 अंकों की होनी चाहिए (या खाली छोड़ें)।', true);
+          document.getElementById('aadhaar').focus();
+          return;
+        }
+        if (mobile && mobile.length !== 10) {
+          showToast('मोबाइल नंबर 10 अंकों का होना चाहिए (या खाली छोड़ें)।', true);
+          document.getElementById('mobile').focus();
+          return;
+        }
+
+        const record = {
+          id: editingId || ('ck_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6)),
+          savedAt: new Date().toISOString(),
+          appName: appName,
+          fhName: document.getElementById('fhName').value.trim(),
+          aadhaar: aadhaar,
+          mobile: mobile,
+          voterType: getRadio('voterType'),
+          epicNum: document.getElementById('epicNum').value.trim().toUpperCase(),
+          dob: document.getElementById('dob').value.trim(),
+          areaType: getRadio('areaType'),
+          dist: document.getElementById('dist').value.trim(),
+          teh: document.getElementById('teh').value.trim(),
+          blk: document.getElementById('blk').value.trim(),
+          gp: document.getElementById('gp').value.trim(),
+          marital: getRadio('marital'),
+          cat: getRadio('cat'),
+          sector: document.getElementById('sector').value.trim(),
+          business: document.getElementById('business').value.trim(),
+          portalStatus: 'pending',
+          appNo: ''
+        };
+
+        const list = loadRecords();
+        if (editingId) {
+          const idx = list.findIndex(x => x.id === editingId);
+          if (idx !== -1) {
+            record.portalStatus = list[idx].portalStatus || 'pending';
+            record.appNo = list[idx].appNo || '';
+            list[idx] = record;
+          } else {
+            list.unshift(record);
+          }
+          editingId = null;
+          document.getElementById('cancelEditBtn').style.display = 'none';
+          document.getElementById('saveBtn').textContent = '💾 सेव करें व अगला फॉर्म (Ctrl+S)';
+        } else {
+          list.unshift(record);
+        }
+
+        saveRecords(list);
+        renderList();
+        track('pc_autosave_entry');
+
+        // Reset applicant fields only; keep District/Tehsil/Block/GP/Area sticky!
+        ['appName', 'fhName', 'aadhaar', 'mobile', 'epicNum', 'dob', 'sector', 'business'].forEach(id => {
+          document.getElementById(id).value = '';
+        });
+        document.querySelectorAll('input[name="marital"], input[name="cat"]').forEach(r => { r.checked = false; });
+        document.getElementById('declConfirmed').checked = false;
+        updateDigitBadges();
+        saveDraftNow();
+
+        showToast('✓ "' + appName + '" सेव हो गया! (कुल ' + list.length + ' एंट्री) — अगली एंट्री भरें।', false);
+        document.getElementById('appName').focus();
+      }
+
+      document.getElementById('saveBtn').addEventListener('click', saveFormEntry);
+      document.addEventListener('keydown', function (e) {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+          e.preventDefault();
+          saveFormEntry();
+        }
+      });
+
+      document.getElementById('cancelEditBtn').addEventListener('click', function () {
+        editingId = null;
+        this.style.display = 'none';
+        document.getElementById('saveBtn').textContent = '💾 सेव करें व अगला फॉर्म (Ctrl+S)';
+        ['appName', 'fhName', 'aadhaar', 'mobile', 'epicNum', 'dob', 'sector', 'business'].forEach(id => {
+          document.getElementById(id).value = '';
+        });
+        updateDigitBadges();
+        saveDraftNow();
+      });
+
+      document.getElementById('clearDraftBtn').addEventListener('click', function () {
+        if (!confirm('क्या फॉर्म में लिखे वर्तमान ड्राफ्ट को साफ करना चाहते हैं? (सेव किए गए रजिस्टर रिकॉर्ड सुरक्षित रहेंगे)')) return;
+        editingId = null;
+        document.getElementById('pcForm').reset();
+        updateDigitBadges();
+        localStorage.removeItem(DRAFT_KEY);
+        document.getElementById('autosaveText').textContent = 'ड्राफ्ट साफ किया गया';
+      });
+
+      document.getElementById('regList').addEventListener('click', function (e) {
+        const copyBtn = e.target.closest('[data-copy]');
+        if (copyBtn) {
+          navigator.clipboard?.writeText(copyBtn.getAttribute('data-copy'));
+          const old = copyBtn.textContent;
+          copyBtn.textContent = 'कॉपी हो गया ✓';
+          setTimeout(() => { copyBtn.textContent = old; }, 1100);
+          return;
+        }
+        const toggleBtn = e.target.closest('[data-toggle]');
+        if (toggleBtn) {
+          const id = toggleBtn.getAttribute('data-toggle');
+          const list = loadRecords();
+          const item = list.find(x => x.id === id);
+          if (item) {
+            item.portalStatus = item.portalStatus === 'done' ? 'pending' : 'done';
+            saveRecords(list);
+            renderList();
+          }
+          return;
+        }
+        const editBtn = e.target.closest('[data-edit]');
+        if (editBtn) {
+          const rec = loadRecords().find(x => x.id === editBtn.getAttribute('data-edit'));
+          if (!rec) return;
+          editingId = rec.id;
+          textIds.forEach(id => { document.getElementById(id).value = rec[id] || ''; });
+          radioNames.forEach(n => { if (rec[n]) setRadio(n, rec[n]); });
+          updateDigitBadges();
+          saveDraftNow();
+          document.getElementById('saveBtn').textContent = '💾 बदलाव अपडेट करें (Ctrl+S)';
+          document.getElementById('cancelEditBtn').style.display = 'inline-flex';
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          showToast('"' + rec.appName + '" एडिट मोड में लोड हो गया।', false);
+          return;
+        }
+        const delBtn = e.target.closest('[data-del]');
+        if (delBtn) {
+          if (!confirm('क्या इस एंट्री को रजिस्टर से हटाना चाहते हैं?')) return;
+          saveRecords(loadRecords().filter(x => x.id !== delBtn.getAttribute('data-del')));
+          renderList();
+        }
+      });
+
+      document.getElementById('regList').addEventListener('input', function (e) {
+        const inp = e.target.closest('[data-appno]');
+        if (!inp) return;
+        const list = loadRecords();
+        const item = list.find(x => x.id === inp.getAttribute('data-appno'));
+        if (item) {
+          item.appNo = inp.value.trim();
+          if (item.appNo && item.portalStatus !== 'done') item.portalStatus = 'done';
+          saveRecords(list);
+          document.getElementById('statDone').textContent = list.filter(x => x.portalStatus === 'done').length;
+          document.getElementById('statPending').textContent = list.filter(x => x.portalStatus !== 'done').length;
+        }
+      });
+
+      document.getElementById('searchBox').addEventListener('input', renderList);
+      document.getElementById('filterBox').addEventListener('change', renderList);
+
+      function csvCell(val) {
+        return '"' + String(val ?? '').replace(/"/g, '""') + '"';
+      }
+      document.getElementById('exportCsvBtn').addEventListener('click', function () {
+        const list = loadRecords();
+        if (!list.length) { alert('कम से कम 1 एंट्री सेव होने पर ही Excel डाउनलोड होगा।'); return; }
+        const headers = ['क्र० सं०', 'आवेदिका का नाम', 'पिता/पति का नाम', 'आधार संख्या', 'मोबाइल नंबर (OTP)', 'वोटर विकल्प', 'EPIC / फॉर्म-6 संख्या', 'जन्मतिथि', 'क्षेत्र', 'जनपद', 'तहसील', 'ब्लॉक/निकाय', 'ग्राम पंचायत/वार्ड', 'वैवाहिक स्थिति', 'वर्ग', 'सेक्टर', 'व्यवसाय', 'पोर्टल स्थिति', 'आवेदन संख्या', 'सेव समय'];
+        const rows = list.map((r, i) => [
+          i + 1, r.appName, r.fhName,
+          r.aadhaar ? '="' + r.aadhaar + '"' : '',
+          r.mobile ? '="' + r.mobile + '"' : '',
+          r.voterType, r.epicNum, r.dob, r.areaType, r.dist, r.teh, r.blk, r.gp, r.marital, r.cat, r.sector, r.business,
+          r.portalStatus === 'done' ? 'पोर्टल पर दर्ज' : 'लंबित', r.appNo, r.savedAt
+        ].map(csvCell).join(','));
+        const csv = '\uFEFF' + headers.map(csvCell).join(',') + '\r\n' + rows.join('\r\n');
+        const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'CM-KAMAL-PC-Register.csv';
+        a.click();
+        URL.revokeObjectURL(a.href);
+        track('pc_register_csv_export');
+      });
+
+      document.getElementById('printRegBtn').addEventListener('click', function () {
+        if (!loadRecords().length) { alert('प्रिंट करने के लिए पहले कम से कम 1 एंट्री सेव करें।'); return; }
+        window.print();
+      });
+
+      document.getElementById('exportJsonBtn').addEventListener('click', function () {
+        const list = loadRecords();
+        if (!list.length) { alert('रजिस्टर खाली है।'); return; }
+        const blob = new Blob([JSON.stringify(list, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'cm-kamal-pc-backup.json';
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+
+      document.getElementById('importJsonInput').addEventListener('change', function (e) {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function () {
+          try {
+            const incoming = JSON.parse(reader.result);
+            if (!Array.isArray(incoming)) throw new Error('Invalid');
+            const existing = loadRecords();
+            const seen = new Set(existing.map(x => x.id));
+            let added = 0;
+            incoming.forEach(item => {
+              if (item && item.appName && !seen.has(item.id)) {
+                existing.push(item);
+                seen.add(item.id);
+                added++;
+              }
+            });
+            saveRecords(existing);
+            renderList();
+            alert('✓ ' + added + ' नई एंट्री रजिस्टर में जुड़ गईं!');
+          } catch (err) {
+            alert('सही .json बैकअप फाइल चुनें।');
+          }
+          e.target.value = '';
+        };
+        reader.readAsText(file);
+      });
+
+      document.getElementById('clearAllBtn').addEventListener('click', function () {
+        const list = loadRecords();
+        if (!list.length) return;
+        if (!confirm('सभी ' + list.length + ' एंट्री हटाएँ? पहले Excel डाउनलोड कर लें।')) return;
+        localStorage.removeItem(STORAGE_KEY);
+        renderList();
+      });
+
+      restoreDraft();
+      renderList();
+    })();
+  </script>
+</body>
+
+</html>
