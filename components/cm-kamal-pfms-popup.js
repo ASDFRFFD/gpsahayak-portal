@@ -9,7 +9,8 @@
   var cfg = Object.assign({
     enabled: true,
     delayMs: 1000,
-    sessionKey: 'gpsahayak_cmkamal_pfms_modal_seen_v1',
+    sessionKey: 'gpsahayak_cmkamal_status_modal_v2',
+    officialStatusUrl: 'https://cmkamal.up.gov.in/Status.aspx',
     pfmsUrl: 'https://pfms.gov.in/SitePages/DBT_StatusTracker.aspx',
     guideUrl: '/cm-kamal-yojana/payment-status/'
   }, window.CK_PFMS_POPUP_CONFIG || {});
@@ -83,12 +84,12 @@
           '</svg>' +
         '</div>' +
         '<h2 class="ckps-title" id="ckpsTitle">मुख्यमंत्री कमल योजना</h2>' +
-        '<div class="ckps-badge">₹10,000 की पहली किस्त</div>' +
-        '<p class="ckps-sub">क्या आपके खाते में पैसा आया है?</p>' +
-        '<p class="ckps-desc">अपनी आवेदन संख्या से PFMS पर भुगतान की स्थिति चेक करें।</p>' +
+        '<div class="ckps-badge">नया अपडेट • स्टेटस पोर्टल लाइव</div>' +
+        '<p class="ckps-sub">अपनी आवेदन व भुगतान स्थिति चेक करें</p>' +
+        '<p class="ckps-desc">आवेदन संख्या या मोबाइल नंबर से सीधे आधिकारिक पोर्टल पर स्थिति देखें — PFMS गाइड भी उपलब्ध है।</p>' +
         '<div class="ckps-actions">' +
-          '<a class="ckps-btn-primary" id="ckpsPrimaryBtn" href="' + cfg.pfmsUrl + '" target="_blank" rel="noopener noreferrer">भुगतान स्टेटस चेक करें →</a>' +
-          '<a class="ckps-btn-secondary" id="ckpsGuideBtn" href="' + cfg.guideUrl + '">स्क्रीनशॉट के साथ पूरी प्रक्रिया देखें</a>' +
+          '<a class="ckps-btn-primary" id="ckpsPrimaryBtn" href="' + cfg.officialStatusUrl + '" target="_blank" rel="noopener noreferrer">आधिकारिक स्टेटस चेक करें →</a>' +
+          '<a class="ckps-btn-secondary" id="ckpsGuideBtn" href="' + cfg.guideUrl + '">पूरी प्रक्रिया व PFMS ₹10,000 स्टेटस देखें</a>' +
           '<button type="button" class="ckps-btn-dismiss" id="ckpsDismissBtn">अभी नहीं</button>' +
         '</div>' +
       '</div>';
