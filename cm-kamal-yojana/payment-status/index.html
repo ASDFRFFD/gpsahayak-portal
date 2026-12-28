@@ -23,7 +23,7 @@
   <meta property="og:url" content="https://gpsahayak.in/cm-kamal-yojana/payment-status/">
   <meta property="og:image" content="https://gpsahayak.in/images/cm-kamal-yojana-up-2026-1200x630.webp">
   <meta property="article:published_time" content="2026-12-22T00:45:00+05:30">
-  <meta property="article:modified_time" content="2026-12-25T21:42:00+05:30">
+  <meta property="article:modified_time" content="2026-12-29T03:18:00+05:30">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
@@ -215,10 +215,13 @@
       box-shadow: 0 12px 28px rgba(30, 27, 75, 0.18);
       margin-bottom: 14px;
       display: grid;
-      grid-template-columns: 1.35fr 0.95fr;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
       gap: 16px;
       align-items: center;
+      max-width: 100%;
     }
+
+    .ps-hero > * { min-width: 0; }
 
     .ps-hero-pill {
       display: inline-flex;
@@ -306,8 +309,8 @@
     }
 
     .ps-qrow:last-child { border-bottom: none; padding-bottom: 0; }
-    .ps-qkey { color: var(--ps-muted); font-weight: 700; }
-    .ps-qval { color: var(--ps-indigo); font-weight: 800; text-align: right; }
+    .ps-qkey { color: var(--ps-muted); font-weight: 700; flex-shrink: 0; }
+    .ps-qval { color: var(--ps-indigo); font-weight: 800; text-align: right; min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
 
     /* Sections */
     .ps-section {
@@ -664,16 +667,91 @@
       background: #ffffff;
     }
 
+    /* WhatsApp Channel Banner (Compact, AdSense-safe) */
+    .ps-wa-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+      border: 1.5px solid #86efac;
+      border-left: 5px solid #16a34a;
+      border-radius: 13px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 3px 12px rgba(22, 163, 74, 0.08);
+    }
+
+    .ps-wa-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .ps-wa-left > div:last-child { min-width: 0; }
+
+    .ps-wa-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: #16a34a;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(22, 163, 74, 0.25);
+    }
+
+    .ps-wa-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #14532d;
+      line-height: 1.25;
+      margin: 0 0 2px;
+    }
+
+    .ps-wa-sub {
+      font-size: 12.8px;
+      color: #166534;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .ps-btn-wa {
+      background: #16a34a;
+      border-color: #15803d;
+      color: #ffffff;
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 10px 16px;
+      font-size: 13.5px;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.24);
+    }
+
+    .ps-btn-wa:hover {
+      background: #15803d;
+      border-color: #166534;
+      color: #ffffff;
+    }
+
     @media (max-width: 900px) {
-      .ps-hero { grid-template-columns: 1fr; }
+      .ps-hero { grid-template-columns: minmax(0, 1fr); padding: 15px 14px; }
       .ps-status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     @media (max-width: 720px) {
-      .ps-steps-grid, .ps-status-grid, .ps-direct-grid, .ps-step7-split { grid-template-columns: 1fr; }
+      .ps-steps-grid, .ps-status-grid, .ps-direct-grid, .ps-step7-split { grid-template-columns: minmax(0, 1fr); }
       .ps-real-shot-thumb { max-width: 100%; }
-      .ps-hero h1 { font-size: 20.5px; }
+      .ps-hero h1 { font-size: 20px; }
       .ps-hero-cta .ps-btn { width: 100%; }
+      .ps-wa-banner { flex-direction: column; align-items: stretch; gap: 10px; padding: 12px 13px; }
+      .ps-wa-banner .ps-btn-wa { width: 100%; }
+      .ps-sticky-row { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+      .ps-sticky-row a { padding: 10px 8px; font-size: 12.8px; }
+      .ps-qrow { flex-wrap: wrap; }
       .ps-mobile-sticky { display: block; }
     }
   </style>
@@ -753,7 +831,7 @@
         "headline": "CM Kamal Yojana Status Check 2026: आधिकारिक पोर्टल व PFMS ₹10,000 स्टेटस",
         "description": "मुख्यमंत्री कमल योजना के नए आधिकारिक Status.aspx पोर्टल पर आवेदन सं० / मोबाइल नं० से स्थिति चेक करने तथा PFMS DBT Status Tracker गाइड।",
         "datePublished": "2026-12-22T00:45:00+05:30",
-        "dateModified": "2026-12-25T21:42:00+05:30",
+        "dateModified": "2026-12-29T03:18:00+05:30",
         "inLanguage": "hi-IN",
         "author": { "@type": "Organization", "name": "GP Sahayak" },
         "publisher": { "@type": "Organization", "name": "GP Sahayak", "url": "https://gpsahayak.in/" },
@@ -824,6 +902,26 @@
         </div>
       </aside>
     </section>
+
+    <!-- COMPACT WHATSAPP CHANNEL JOIN BANNER -->
+    <aside class="ps-wa-banner" aria-label="GP SAHAYAK WhatsApp चैनल से जुड़ें">
+      <div class="ps-wa-left">
+        <div class="ps-wa-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L.06 24l6.31-1.65a11.86 11.86 0 0 0 5.69 1.45h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.9 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+        </div>
+        <div>
+          <p class="ps-wa-title">GP SAHAYAK WhatsApp चैनल से जुड़ें</p>
+          <p class="ps-wa-sub">कमल योजना किस्त, PFMS नया अपडेट व UP सरकारी योजनाओं की तेज़ सूचना सीधे WhatsApp पर पाएँ।</p>
+        </div>
+      </div>
+      <a href="https://whatsapp.com/channel/0029Vb9LSX3CXC3IRJJoND43" target="_blank" rel="noopener noreferrer"
+        class="ps-btn ps-btn-wa"
+        onclick="if(typeof gtag==='function'){gtag('event','whatsapp_channel_click',{event_category:'engagement',event_label:'payment_status_top'});}">
+        WhatsApp चैनल जॉइन करें ↗
+      </a>
+    </aside>
 
     <!-- PRIMARY SECTION: OFFICIAL CM-KAMAL STATUS.ASPX GUIDE -->
     <section class="ps-section" id="official-status-guide">
@@ -1133,6 +1231,26 @@
         </div>
       </div>
     </section>
+
+    <!-- BOTTOM WHATSAPP CHANNEL REMINDER -->
+    <aside class="ps-wa-banner" aria-label="नए अपडेट के लिए WhatsApp चैनल फॉलो करें">
+      <div class="ps-wa-left">
+        <div class="ps-wa-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L.06 24l6.31-1.65a11.86 11.86 0 0 0 5.69 1.45h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.9 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+        </div>
+        <div>
+          <p class="ps-wa-title">कोई भी नया अपडेट न छूटे!</p>
+          <p class="ps-wa-sub">GP SAHAYAK WhatsApp चैनल को फॉलो करें — लिस्ट, किस्त और पोर्टल अपडेट सबसे पहले।</p>
+        </div>
+      </div>
+      <a href="https://whatsapp.com/channel/0029Vb9LSX3CXC3IRJJoND43" target="_blank" rel="noopener noreferrer"
+        class="ps-btn ps-btn-wa"
+        onclick="if(typeof gtag==='function'){gtag('event','whatsapp_channel_click',{event_category:'engagement',event_label:'payment_status_bottom'});}">
+        फ़ॉलो करें (WhatsApp) ↗
+      </a>
+    </aside>
   </main>
 
   <footer class="ps-footer">
