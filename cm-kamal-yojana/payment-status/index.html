@@ -23,7 +23,7 @@
   <meta property="og:url" content="https://gpsahayak.in/cm-kamal-yojana/payment-status/">
   <meta property="og:image" content="https://gpsahayak.in/images/cm-kamal-yojana-up-2026-1200x630.webp">
   <meta property="article:published_time" content="2026-12-22T00:45:00+05:30">
-  <meta property="article:modified_time" content="2026-12-29T03:18:00+05:30">
+  <meta property="article:modified_time" content="2026-12-30T18:16:00+05:30">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
@@ -400,7 +400,27 @@
       line-height: 1.5;
     }
 
-    /* Ultra-Compact Screenshot Slot */
+    .ps-step-tip {
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      background: #f8fafc;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .ps-tip-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ps-indigo);
+    }
+
+    /* Ultra-Compact Real Screenshot Preview */
     .ps-shot-slot {
       border: 1.5px dashed #94a3b8;
       border-radius: 9px;
@@ -831,7 +851,7 @@
         "headline": "CM Kamal Yojana Status Check 2026: आधिकारिक पोर्टल व PFMS ₹10,000 स्टेटस",
         "description": "मुख्यमंत्री कमल योजना के नए आधिकारिक Status.aspx पोर्टल पर आवेदन सं० / मोबाइल नं० से स्थिति चेक करने तथा PFMS DBT Status Tracker गाइड।",
         "datePublished": "2026-12-22T00:45:00+05:30",
-        "dateModified": "2026-12-29T03:18:00+05:30",
+        "dateModified": "2026-12-30T18:16:00+05:30",
         "inLanguage": "hi-IN",
         "author": { "@type": "Organization", "name": "GP Sahayak" },
         "publisher": { "@type": "Organization", "name": "GP Sahayak", "url": "https://gpsahayak.in/" },
@@ -1000,9 +1020,8 @@
             </div>
             <p class="ps-step-desc">रसीद या SMS में ऊपर लिखी <code>CMKAMAL...</code> आवेदन संख्या नोट करें।</p>
           </div>
-          <div class="ps-shot-slot" tabindex="0" role="button" data-slot-title="STEP 01 — पावती पर आवेदन संख्या"
-            data-slot-note="गोपनीयता: असली पावती में नाम, आधार व पूरा नंबर स्थायी रूप से छिपाया जाएगा।">
-            <div class="ps-slot-head"><span>📷 स्क्रीनशॉट स्लॉट (01)</span><span>टैप कर देखें ⤢</span></div>
+          <div class="ps-step-tip">
+            <div class="ps-tip-head"><span>त्वरित संकेत (Step 01)</span><span>कहाँ मिलेगा?</span></div>
             <div class="ps-slot-box-mock"><span>आवेदन सं०: <code>CMKAMAL2026XXXX</code></span><span class="ps-red-arrow">⬅ नोट करें</span></div>
           </div>
         </article>
@@ -1016,9 +1035,8 @@
             </div>
             <p class="ps-step-desc">केवल भारत सरकार की आधिकारिक <code>pfms.gov.in</code> साइट खोलें: <a href="https://pfms.gov.in/SitePages/DBT_StatusTracker.aspx" target="_blank" rel="noopener noreferrer" style="color:#047857; font-weight:800;">सीधे खोलें ↗</a></p>
           </div>
-          <div class="ps-shot-slot" tabindex="0" role="button" data-slot-title="STEP 02 — PFMS आधिकारिक पोर्टल"
-            data-slot-note="PFMS का DBT Status Tracker पेज नए टैब में खुलेगा।">
-            <div class="ps-slot-head"><span>📷 स्क्रीनशॉट स्लॉट (02)</span><span>टैप कर देखें ⤢</span></div>
+          <div class="ps-step-tip">
+            <div class="ps-tip-head"><span>त्वरित संकेत (Step 02)</span><span>आधिकारिक URL</span></div>
             <div class="ps-slot-box-mock"><span><code>pfms.gov.in/...DBT_StatusTracker.aspx</code></span><span class="ps-red-arrow">⬅ खोलें</span></div>
           </div>
         </article>
@@ -1032,9 +1050,8 @@
             </div>
             <p class="ps-step-desc"><strong>Category</strong> ड्रॉपडाउन में नीचे आकर <strong>Any Other External System</strong> चुनें।</p>
           </div>
-          <div class="ps-shot-slot" tabindex="0" role="button" data-slot-title="STEP 03 — Category चयन"
-            data-slot-note="PFMS Category ड्रॉपडाउन में 'Any Other External System' पर क्लिक करें।">
-            <div class="ps-slot-head"><span>📷 स्क्रीनशॉट स्लॉट (03)</span><span>टैप कर देखें ⤢</span></div>
+          <div class="ps-step-tip">
+            <div class="ps-tip-head"><span>त्वरित संकेत (Step 03)</span><span>ड्रॉपडाउन चयन</span></div>
             <div class="ps-slot-box-mock"><span><strong>Category:</strong> <code>Any Other External System</code></span><span class="ps-red-arrow">⬅ चुनें</span></div>
           </div>
         </article>
@@ -1048,9 +1065,8 @@
             </div>
             <p class="ps-step-desc">पहले <strong>Beneficiary Validation</strong> से खाता/NPCI जाँचें, फिर <strong>Payment</strong> चुनकर किस्त देखें।</p>
           </div>
-          <div class="ps-shot-slot" tabindex="0" role="button" data-slot-title="STEP 04 — Validation फिर Payment"
-            data-slot-note="पहले Beneficiary Validation और सत्यापन दिखने पर Payment चुनें।">
-            <div class="ps-slot-head"><span>📷 स्क्रीनशॉट स्लॉट (04)</span><span>टैप कर देखें ⤢</span></div>
+          <div class="ps-step-tip">
+            <div class="ps-tip-head"><span>त्वरित संकेत (Step 04)</span><span>रेडियो विकल्प</span></div>
             <div class="ps-slot-box-mock"><span>1️⃣ <strong>Beneficiary Validation</strong> ➔ 2️⃣ <strong>Payment</strong></span><span class="ps-red-arrow">⬅ सही क्रम</span></div>
           </div>
         </article>
@@ -1064,9 +1080,8 @@
             </div>
             <p class="ps-step-desc"><strong>Enter Application Id</strong> बॉक्स में बिना स्पेस दिए <code>CMKAMAL...</code> संख्या लिखें।</p>
           </div>
-          <div class="ps-shot-slot" tabindex="0" role="button" data-slot-title="STEP 05 — Application ID दर्ज करें"
-            data-slot-note="Enter Application Id बॉक्स में अपनी CMKAMAL आवेदन संख्या डालें।">
-            <div class="ps-slot-head"><span>📷 स्क्रीनशॉट स्लॉट (05)</span><span>टैप कर देखें ⤢</span></div>
+          <div class="ps-step-tip">
+            <div class="ps-tip-head"><span>त्वरित संकेत (Step 05)</span><span>बिना स्पेस</span></div>
             <div class="ps-slot-box-mock"><span><strong>Application Id:</strong> <code>CMKAMALXXXXXXX</code></span><span class="ps-red-arrow">⬅ यहाँ भरें</span></div>
           </div>
         </article>
@@ -1080,9 +1095,8 @@
             </div>
             <p class="ps-step-desc"><strong>Word Verification</strong> कोड बॉक्स में टाइप करें और <strong>Search</strong> बटन पर क्लिक करें।</p>
           </div>
-          <div class="ps-shot-slot" tabindex="0" role="button" data-slot-title="STEP 06 — Captcha व Search"
-            data-slot-note="Word Verification भरकर नीले Search बटन पर क्लिक करें।">
-            <div class="ps-slot-head"><span>📷 स्क्रीनशॉट स्लॉट (06)</span><span>टैप कर देखें ⤢</span></div>
+          <div class="ps-step-tip">
+            <div class="ps-tip-head"><span>त्वरित संकेत (Step 06)</span><span>सत्यापन</span></div>
             <div class="ps-slot-box-mock"><span><code>[Captcha]</code> ➔ <strong>[ Search ]</strong></span><span class="ps-red-arrow">⬅ क्लिक करें</span></div>
           </div>
         </article>
